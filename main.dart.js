@@ -268208,7 +268208,7 @@ n.aTi()
 r=v.G
 q=r.document.createElement("iframe")
 q.id="cee-coach-engine-host-frame"
-q.src="/cee/engine_host.html?v=2"
+q.src="/ck-pv-9f42c7d1/cee/engine_host.html?v=2"
 q.setAttribute("style","position:fixed;left:-9999px;top:0;width:1px;height:1px;border:0;opacity:0;pointer-events:none;")
 p=r.document.body
 if(p==null)p=r.document.documentElement
@@ -291702,7 +291702,7 @@ $0(){var s=0,r=A.q(t.H),q=1,p=[],o,n,m
 var $async$$0=A.m(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:q=3
 s=6
-return A.h(A.eF(v.G.window.fetch("/cee/explanation-engine.wasm?v=4"),t.m),$async$$0)
+return A.h(A.eF(v.G.window.fetch("/ck-pv-9f42c7d1/cee/explanation-engine.wasm?v=4"),t.m),$async$$0)
 case 6:o=b
 s=o.ok?7:8
 break
