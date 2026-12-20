@@ -1,0 +1,746 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 30,
+  "course_slug": "accelerated-dragon-b60d7a",
+  "course_id": "d582093d-4ef6-446f-b94f-eaec351be7ef",
+  "course_url": "https://www.chessigma.com/openings/accelerated-dragon-b60d7a",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "accelerated-dragon-b60d7a",
+  "order": 30,
+  "name": "Accelerated Dragon",
+  "name_ar": "التنين المتسارع",
+  "side": "black",
+  "side_ar": "الأسود",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "B22",
+   "B23",
+   "B30",
+   "B31",
+   "B34",
+   "B36"
+  ],
+  "step_count": 11,
+  "line_step_count": 11,
+  "section_count": 7
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Old Sicilian, Open, Accelerated Dragon Variation",
+   "title_ar": "الصقلي القديم، المفتوح، تنويعة التنين المتسارع",
+   "step_from": 1,
+   "step_to": 1,
+   "step_count": 1
+  },
+  {
+   "index": 1,
+   "title": "Open, Accelerated Dragon",
+   "title_ar": "المفتوح، التنين المتسارع",
+   "step_from": 2,
+   "step_to": 6,
+   "step_count": 5
+  },
+  {
+   "index": 2,
+   "title": "Old Sicilian Variation",
+   "title_ar": "التنويعة الصقلية القديمة",
+   "step_from": 7,
+   "step_to": 7,
+   "step_count": 1
+  },
+  {
+   "index": 3,
+   "title": "Nyezhmetdinov-Rossolimo, Fianchetto Variation",
+   "title_ar": "نيجنمتيدينوف-روسوليمو، تنويعة فيانكيتو",
+   "step_from": 8,
+   "step_to": 8,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "Old Sicilian Variation",
+   "title_ar": "التنويعة الصقلية القديمة",
+   "step_from": 9,
+   "step_to": 9,
+   "step_count": 1
+  },
+  {
+   "index": 5,
+   "title": "Grand Prix Attack",
+   "title_ar": "هجوم الجائزة الكبرى",
+   "step_from": 10,
+   "step_to": 10,
+   "step_count": 1
+  },
+  {
+   "index": 6,
+   "title": "Alapin Sicilian Defense",
+   "title_ar": "الدفاع الصقلي ألابين",
+   "step_from": 11,
+   "step_to": 11,
+   "step_count": 1
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 8,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "Nxd4",
+    "g6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "c5d4",
+    "f3d4",
+    "g7g6"
+   ],
+   "fen": "r1bqkbnr/pp1ppp1p/2n3p1/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 0 5",
+   "name": "Sicilian Defense: Old Sicilian, Open, Accelerated Dragon Variation",
+   "name_ar": "الدفاع الصقلي: الصقلي القديم، المفتوح، تنويعة التنين المتسارع",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 2010,
+    "his_line_name": "Sicilian Defense: Old Sicilian, Open, Accelerated Dragon Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B36",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6",
+    "branch": null
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "Nxd4",
+    "g6",
+    "Nc3",
+    "Bg7",
+    "Be3",
+    "Nf6",
+    "Qd2",
+    "O-O",
+    "O-O-O",
+    "Ng4",
+    "Nxc6",
+    "bxc6",
+    "Bd4",
+    "Bh6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "c5d4",
+    "f3d4",
+    "g7g6",
+    "b1c3",
+    "f8g7",
+    "c1e3",
+    "g8f6",
+    "d1d2",
+    "e8g8",
+    "e1c1",
+    "f6g4",
+    "d4c6",
+    "b7c6",
+    "e3d4",
+    "g7h6"
+   ],
+   "fen": "r1bq1rk1/p2ppp1p/2p3pb/8/3BP1n1/2N5/PPPQ1PPP/2KR1B1R w - - 2 11",
+   "name": "Sicilian Defense: Open, Accelerated Dragon, Modern Variation",
+   "name_ar": "الدفاع الصقلي: المفتوح، التنين المتسارع، التنويعة الحديثة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11952,
+    "his_line_name": "Sicilian Defense: Open, Accelerated Dragon, Modern Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B34",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.Nc3 Bg7 6.Be3 Nf6",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Qd2",
+     "line_move_uci": "d1d2",
+     "his_moves": [
+      {
+       "move_san": "Bc4",
+       "lines": 114
+      },
+      {
+       "move_san": "Nxc6",
+       "lines": 17
+      },
+      {
+       "move_san": "Be2",
+       "lines": 16
+      },
+      {
+       "move_san": "f3",
+       "lines": 14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 16,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "Nxd4",
+    "g6",
+    "c4",
+    "Nf6",
+    "Nc3",
+    "d6",
+    "Be2",
+    "Nxd4",
+    "Qxd4",
+    "Bg7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "c5d4",
+    "f3d4",
+    "g7g6",
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "d7d6",
+    "f1e2",
+    "c6d4",
+    "d1d4",
+    "f8g7"
+   ],
+   "fen": "r1bqk2r/pp2ppbp/3p1np1/8/2PQP3/2N5/PP2BPPP/R1B1K2R w KQkq - 1 9",
+   "name": "Sicilian Defense: Open, Accelerated Dragon, Maróczy Bind Formation",
+   "name_ar": "الدفاع الصقلي: المفتوح، التنين المتسارع، تشكيل ارتباط ماروتشي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 12070,
+    "his_line_name": "Sicilian Defense: Open, Accelerated Dragon, Maróczy Bind Formation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B36",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.c4 Nf6 6.Nc3 d6 7.Be2 Nxd4 8.Qxd4 Bg7",
+    "branch": null
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 16,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "Nxd4",
+    "g6",
+    "Nc3",
+    "Bg7",
+    "Nb3",
+    "Nf6",
+    "Be2",
+    "O-O",
+    "O-O",
+    "d6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "c5d4",
+    "f3d4",
+    "g7g6",
+    "b1c3",
+    "f8g7",
+    "d4b3",
+    "g8f6",
+    "f1e2",
+    "e8g8",
+    "e1g1",
+    "d7d6"
+   ],
+   "fen": "r1bq1rk1/pp2ppbp/2np1np1/8/4P3/1NN5/PPP1BPPP/R1BQ1RK1 w - - 0 9",
+   "name": "Sicilian Defense: Open, Accelerated Dragon, Modern Variation",
+   "name_ar": "الدفاع الصقلي: المفتوح، التنين المتسارع، التنويعة الحديثة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 43037,
+    "his_line_name": "Sicilian Defense: Open, Accelerated Dragon, Modern Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B34",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.Nc3 Bg7 6.Nb3 Nf6 7.Be2 O-O 8.O-O",
+    "branch": {
+     "ply": 15,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 18,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "Nxd4",
+    "g6",
+    "Nxc6",
+    "bxc6",
+    "Qd4",
+    "Nf6",
+    "e5",
+    "Nd5",
+    "e6",
+    "f6",
+    "exd7+",
+    "Bxd7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "c5d4",
+    "f3d4",
+    "g7g6",
+    "d4c6",
+    "b7c6",
+    "d1d4",
+    "g8f6",
+    "e4e5",
+    "f6d5",
+    "e5e6",
+    "f7f6",
+    "e6d7",
+    "c8d7"
+   ],
+   "fen": "r2qkb1r/p2bp2p/2p2pp1/3n4/3Q4/8/PPP2PPP/RNB1KB1R w KQkq - 0 10",
+   "name": "Sicilian Defense: Open, Accelerated Dragon, Exchange Variation",
+   "name_ar": "الدفاع الصقلي: المفتوح، التنين المتسارع، تنويعة التبديل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 43351,
+    "his_line_name": "Sicilian Defense: Open, Accelerated Dragon, Exchange Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B34",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.Nxc6 bxc6 6.Qd4 Nf6 7.e5 Nd5",
+    "branch": {
+     "ply": 14,
+     "line_move_san": "e6",
+     "line_move_uci": "e5e6",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 18,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "Nxd4",
+    "g6",
+    "Nc3",
+    "Bg7",
+    "Be3",
+    "Nf6",
+    "Nxc6",
+    "bxc6",
+    "e5",
+    "Ng8",
+    "Bd4",
+    "Qa5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "c5d4",
+    "f3d4",
+    "g7g6",
+    "b1c3",
+    "f8g7",
+    "c1e3",
+    "g8f6",
+    "d4c6",
+    "b7c6",
+    "e4e5",
+    "f6g8",
+    "e3d4",
+    "d8a5"
+   ],
+   "fen": "r1b1k1nr/p2pppbp/2p3p1/q3P3/3B4/2N5/PPP2PPP/R2QKB1R w KQkq - 3 10",
+   "name": "Sicilian Defense: Open, Accelerated Dragon, Modern Variation",
+   "name_ar": "الدفاع الصقلي: المفتوح، التنين المتسارع، التنويعة الحديثة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 42861,
+    "his_line_name": "Sicilian Defense: Open, Accelerated Dragon, Modern Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B34",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.Nc3 Bg7 6.Be3 Nf6 7.Nxc6 bxc6 8.e5 Ng8 9.Bd4 Qa5",
+    "branch": null
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "g6",
+    "Bc4",
+    "Bg7",
+    "O-O",
+    "e6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g7g6",
+    "f1c4",
+    "f8g7",
+    "e1g1",
+    "e7e6"
+   ],
+   "fen": "r1bqk1nr/pp1p1pbp/2n1p1p1/2p5/2B1P3/2N2N2/PPPP1PPP/R1BQ1RK1 w kq - 0 6",
+   "name": "Sicilian Defense: Old Sicilian Variation",
+   "name_ar": "الدفاع الصقلي: التنويعة الصقلية القديمة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2208,
+    "his_line_name": "Sicilian Defense: Old Sicilian Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B30",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d4",
+       "lines": 1253
+      },
+      {
+       "move_san": "Bb5",
+       "lines": 490
+      },
+      {
+       "move_san": "d3",
+       "lines": 32
+      },
+      {
+       "move_san": "b3",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "g6",
+    "Bxc6",
+    "bxc6",
+    "O-O",
+    "Bg7",
+    "Re1",
+    "Nh6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "f1b5",
+    "g7g6",
+    "b5c6",
+    "b7c6",
+    "e1g1",
+    "f8g7",
+    "f1e1",
+    "g8h6"
+   ],
+   "fen": "r1bqk2r/p2pppbp/2p3pn/2p5/4P3/5N2/PPPP1PPP/RNBQR1K1 w kq - 4 7",
+   "name": "Sicilian Defense: Nyezhmetdinov-Rossolimo, Fianchetto Variation",
+   "name_ar": "الدفاع الصقلي: نيجنمتيدينوف-روسوليمو، تنويعة فيانكيتو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 44463,
+    "his_line_name": "Sicilian Defense: Nyezhmetdinov-Rossolimo, Fianchetto Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B31",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 g6 4.Bxc6 bxc6 5.O-O Bg7 6.Re1 Nh6",
+    "branch": null
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "b4",
+    "Nxb4",
+    "c3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "cxd4",
+    "e6",
+    "Nc3",
+    "d5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "b2b4",
+    "c6b4",
+    "c2c3",
+    "b4c6",
+    "d2d4",
+    "c5d4",
+    "c3d4",
+    "e7e6",
+    "b1c3",
+    "d7d5"
+   ],
+   "fen": "r1bqkbnr/pp3ppp/2n1p3/3p4/3PP3/2N2N2/P4PPP/R1BQKB1R w KQkq - 0 8",
+   "name": "Sicilian Defense: Old Sicilian Variation",
+   "name_ar": "الدفاع الصقلي: التنويعة الصقلية القديمة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2208,
+    "his_line_name": "Sicilian Defense: Old Sicilian Variation",
+    "his_family": "Sicilian Defense",
+    "his_eco": "B30",
+    "his_line_moves": "1.e4 c5 2.Nf3 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "b4",
+     "line_move_uci": "b2b4",
+     "his_moves": [
+      {
+       "move_san": "d4",
+       "lines": 1253
+      },
+      {
+       "move_san": "Bb5",
+       "lines": 490
+      },
+      {
+       "move_san": "d3",
+       "lines": 32
+      },
+      {
+       "move_san": "b3",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "c5",
+    "Nc3",
+    "Nc6",
+    "f4",
+    "g6",
+    "Nf3",
+    "Bg7",
+    "Bb5",
+    "Nd4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "b1c3",
+    "b8c6",
+    "f2f4",
+    "g7g6",
+    "g1f3",
+    "f8g7",
+    "f1b5",
+    "c6d4"
+   ],
+   "fen": "r1bqk1nr/pp1pppbp/6p1/1Bp5/3nPP2/2N2N2/PPPP2PP/R1BQK2R w KQkq - 4 6",
+   "name": "Closed Sicilian Defense: Grand Prix Attack",
+   "name_ar": "الصقلي المغلق: هجوم الجائزة الكبرى",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 11621,
+    "his_line_name": "Closed Sicilian Defense: Grand Prix Attack",
+    "his_family": "Closed Sicilian Defense",
+    "his_eco": "B23",
+    "his_line_moves": "1.e4 c5 2.Nc3 Nc6 3.f4 g6 4.Nf3 Bg7 5.Bb5 Nd4",
+    "branch": null
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "c5",
+    "c3",
+    "Nf6",
+    "e5",
+    "Nd5",
+    "d4",
+    "cxd4",
+    "cxd4",
+    "d6",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nb6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c5",
+    "c2c3",
+    "g8f6",
+    "e4e5",
+    "f6d5",
+    "d2d4",
+    "c5d4",
+    "c3d4",
+    "d7d6",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "d5b6"
+   ],
+   "fen": "r1bqkb1r/pp2pppp/1nnp4/4P3/2BP4/5N2/PP3PPP/RNBQK2R w KQkq - 4 8",
+   "name": "Alapin Sicilian Defense",
+   "name_ar": "الدفاع الصقلي ألابين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 11781,
+    "his_line_name": "Alapin Sicilian Defense",
+    "his_family": "Alapin Sicilian Defense",
+    "his_eco": "B22",
+    "his_line_moves": "1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.cxd4 d6 6.Nf3 Nc6 7.Bc4 Nb6",
+    "branch": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download chessKish for Android</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#fff8f5;--ink:#1f1b16;--muted:#5d554c;--brown:#8b5a2b;--brown-d:#744a22;--line:#e4daca;--card:#fffdfb;--tint:#fbf3ea;--sq-l:#f1e3cf;--sq-d:#b98a5b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+a{color:var(--brown)}
+header{height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-bottom:1px solid var(--line);background:#fffdfb;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:500;font-size:20px}
+.brand img{width:30px;height:30px;border-radius:7px}
+.back{font-size:14px;text-decoration:none;color:var(--muted)}
+.back:hover{color:var(--brown)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:64px 0 40px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--tint);border:1px solid var(--line);color:var(--brown-d);font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px}
+h1{font-size:46px;line-height:1.08;margin:18px 0 14px;font-weight:700;letter-spacing:-.02em}
+h1 span{color:var(--brown)}
+.lead{font-size:18px;color:var(--muted);margin:0 0 28px;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 32px;border-radius:999px;background:var(--brown);color:#fff;font-weight:600;font-size:18px;text-decoration:none;box-shadow:0 6px 18px rgba(139,90,43,.28);transition:transform .15s,background .15s,box-shadow .15s}
+.btn:hover{background:var(--brown-d);transform:translateY(-1px);box-shadow:0 10px 24px rgba(139,90,43,.32)}
+.btn:focus-visible{outline:3px solid #d7b48a;outline-offset:3px}
+.alt{font-size:15px;color:var(--muted);text-decoration:none}
+.alt:hover{color:var(--brown)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;padding:0;list-style:none;color:var(--muted);font-size:14px}
+.facts li{display:flex;align-items:center;gap:6px}
+.facts svg{color:var(--brown)}
+.toast{display:none;margin-top:16px;padding:12px 16px;background:#eef6ea;border:1px solid #cfe3c6;color:#2f5a22;border-radius:12px;font-size:15px}
+.toast.on{display:block}
+/* phone */
+.stage{display:flex;justify-content:center}
+.phone{width:270px;border-radius:38px;background:#1f1b16;padding:10px;box-shadow:0 30px 60px rgba(60,40,10,.25),0 0 0 2px #3a332b inset;transform:rotate(2.5deg)}
+.screen{background:var(--bg);border-radius:30px;overflow:hidden;height:520px;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:8px;padding:14px 14px 10px;background:#fffdfb;border-bottom:1px solid var(--line);font-weight:600;font-size:14px}
+.bar img{width:22px;height:22px;border-radius:6px}
+.board{margin:14px;display:grid;grid-template-columns:repeat(8,1fr);border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(60,40,10,.15)}
+.board i{aspect-ratio:1;display:block}
+.board i.d{background:var(--sq-d)}.board i.l{background:var(--sq-l)}
+.board i.h{background:#e3c26a}
+.eval{margin:0 14px;height:10px;border-radius:99px;background:#2a2520;overflow:hidden}
+.eval b{display:block;height:100%;width:62%;background:#f6efe4}
+.row{margin:12px 14px 0;padding:10px 12px;background:#fffdfb;border:1px solid var(--line);border-radius:12px;font-size:12.5px;color:var(--muted)}
+.row strong{color:var(--ink);display:block;font-size:13px}
+.chip{display:inline-block;margin-top:4px;background:var(--tint);color:var(--brown-d);border-radius:999px;padding:1px 8px;font-size:11.5px;font-weight:500}
+section{padding:36px 0}
+h2{font-size:28px;margin:0 0 20px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card .ic{width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--brown);display:grid;place-items:center;margin-bottom:12px}
+.card h3{margin:0 0 4px;font-size:16px}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px 20px 20px}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brown);color:#fff;font-weight:600;font-size:15px;margin-bottom:10px}
+.step h3{margin:0 0 4px;font-size:16px}.step p{margin:0;color:var(--muted);font-size:14.5px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:500}
+details p{margin:10px 0 0;color:var(--muted);font-size:14.5px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all;background:var(--tint);padding:2px 6px;border-radius:6px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:13.5px;text-align:center;border-top:1px solid var(--line);margin-top:20px}
+@media(max-width:860px){
+.hero{grid-template-columns:1fr;gap:32px;padding:36px 0 20px}
+h1{font-size:34px}.lead{font-size:16.5px}
+.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}
+.phone{transform:none;width:250px}.screen{height:470px}
+.btn{width:100%}.cta{flex-direction:column;align-items:stretch;text-align:center}
+}
+@media(max-width:420px){.wrap{padding:0 18px}header{padding:0 18px}h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+.stage{margin:0;display:block}
+.shot{border-radius:14px;overflow:hidden;background:#fffdfb;border:1px solid var(--line);box-shadow:0 30px 60px rgba(60,40,10,.20);transform:rotate(1.5deg)}
+.shot .dots{display:flex;gap:6px;padding:10px 12px;background:#f3ebe0;border-bottom:1px solid var(--line)}
+.shot .dots i{width:10px;height:10px;border-radius:50%;background:#d9c8b0;display:block}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:745/560;object-fit:cover;object-position:top left}
+figcaption{text-align:center;font-size:12.5px;color:var(--muted);margin-top:14px}
+@media(max-width:860px){.shot{transform:none}}
+</style></head><body>
+<header><a class="brand" href="/"><img src="/icons/Icon-192.png" alt="">chessKish</a><a class="back" href="/">Open on the web</a></header>
+<main class="wrap">
+<div class="hero">
+<div>
+<span class="eyebrow">Android app &middot; Version 0.43.17</span>
+<h1>Chess analysis, <span>in your pocket.</span></h1>
+<p class="lead">Review every game move by move, explore openings and solve puzzles. Your games, your openings and a daily puzzle, all in one app.</p>
+<div class="cta">
+<a class="btn" id="dl" href="/download.apk" download>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+Download APK</a>
+<a class="alt" href="#install">How to install</a>
+</div>
+<ul class="facts">
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>196 MB</li>
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Android 8 or newer</li>
+<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Free for now</li>
+</ul>
+<div class="toast" id="toast" role="status">Your download has started. When it finishes, open the file to install.</div>
+</div>
+<figure class="stage"><div class="shot"><div class="dots"><i></i><i></i><i></i></div><img src="img/puzzles.png" width="745" height="560" alt="Screenshot of the chessKish puzzles page" loading="eager"></div><figcaption>Screenshot of chessKish (web version)</figcaption></figure>
+</div>
+
+<section><div class="grid">
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/></svg></div><h3>Game review</h3><p>Every turning point explained, with an accuracy score.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6a3 3 0 013 3v11a2 2 0 00-2-2H4zM20 5h-6a3 3 0 00-1 .2M20 5v12h-7"/></svg></div><h3>Openings</h3><p>Explore thousands of lines and learn the ideas behind them.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.500-.5z"/></svg></div><h3>Puzzles</h3><p>Train your tactics, from quick streaks to long study.</p></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Always up to date</h3><p>Improvements reach the app by themselves, no new download.</p></div>
+</div></section>
+
+<section id="install"><h2>Install in three steps</h2>
+<div class="steps">
+<div class="step"><h3>Download</h3><p>Tap Download APK. The file is large, so Wi-Fi is best.</p></div>
+<div class="step"><h3>Allow the install</h3><p>Open the file. If Android asks, allow installs from your browser, only for this app.</p></div>
+<div class="step"><h3>Open chessKish</h3><p>Tap Install, then Open. You are ready to play and review.</p></div>
+</div></section>
+
+<section><h2>Good to know</h2>
+<details><summary>Do I need internet?</summary><p>Yes. Game review and analysis need an internet connection.</p></details>
+<details><summary>Why does Android show a warning?</summary><p>Android shows it for every app that does not come from an app store. It is normal. The file comes straight from chesskish.com.</p></details>
+<details><summary>How can I check my file is the real one?</summary><p>The SHA-256 of the file is <code>1a4e12845b5ba8cc8e387de56cbca340666abcb9b696545b8e5dda509334375a</code>. Most file manager or checksum apps can show it.</p></details>
+<details><summary>I use an iPhone or a computer</summary><p>Use chessKish in your browser at <a href="/">chesskish.com</a>. No install needed.</p></details>
+</section>
+</main>
+<footer><div class="wrap">chessKish &middot; <a href="/">chesskish.com</a></div></footer>
+<script>
+(function(){
+var dl=document.getElementById('dl'),t=document.getElementById('toast');
+dl.addEventListener('click',function(){t.classList.add('on');});
+})();
+</script>
+</body></html>

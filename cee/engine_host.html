@@ -1,0 +1,1260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <title>Offline Move Review Host</title>
+<script>
+      // Web bridge shim: replaces the Android JavascriptInterface object. The
+      // host page captures window.MoveReviewBridge when its main script runs,
+      // so this must execute first. Messages are forwarded to the embedding
+      // Flutter page via window.parent.postMessage.
+      //
+      // Only the message TYPE is ever logged here. The payloads include
+      // `reviewResult`, which carries the whole analysis document; printing
+      // them in full put the engine's complete output in the console of anyone
+      // who opened the page outside the app.
+      function parseMessageType(messageJson) {
+        try {
+          return JSON.parse(messageJson).type;
+        } catch (_) {
+          return null;
+        }
+      }
+
+      window.MoveReviewBridge = {
+        postMessage: function (messageJson) {
+          if (window.parent && window.parent !== window) {
+            window.parent.postMessage(
+              { __ceeHostBridge: true, payload: messageJson },
+              window.location.origin
+            );
+          } else {
+            console.log("[move-review-host] bridge_missing", parseMessageType(messageJson));
+          }
+        },
+      };
+    </script>
+    <script>
+      (() => {
+        const bridge = window.MoveReviewBridge;
+        const engineScriptPath = "/cee/explanation-engine.js?v=4";
+        const workerWasmPath = "/cee/explanation-engine.wasm?v=4";
+        const engineCacheName = "cee-engine-v4";
+        const engineWasmCacheStampKey = "cee-engine-v4:wasm:cachedAt";
+        const engineWasmCacheTtlMs = 7 * 24 * 60 * 60 * 1000;
+        // Upper bound on `caches.open()`. Generous: a healthy open resolves in
+        // single-digit milliseconds, so this only ever fires on a wedged backend.
+        const engineWasmCacheOpenTimeoutMs = 4000;
+        const defaultSpeechFallback = "No explanation text was returned for this move.";
+        const defaultReviewElo = 1500;
+        const verboseHostLogs = false;
+        // Labels that log even when verboseHostLogs is false. Keep this list to
+        // FAILURE paths only.
+        //
+        // The happy-path labels used to be here too, and they printed the
+        // engine's whole option list and the full analysis document into the
+        // console of every production visitor. Those are diagnostics, not
+        // monitoring: flip verboseHostLogs to true in a local build when you
+        // need them. This comment names no label on purpose — the file is
+        // served to the public, so enumerating them here would be the very
+        // disclosure the short list exists to prevent.
+        const alwaysLogLabels = new Set([
+          "engine_wasm_cache_error",
+          "engine_wasm_cache_expired",
+          "engine_wasm_cache_hit",
+          "engine_wasm_cache_miss",
+          "engine_wasm_cache_store",
+          "engine_wasm_cache_unavailable",
+          "engine_worker_created",
+          "engine_error_message",
+          "engine_worker_error",
+          // A missing bridge means the app cannot receive anything the engine
+          // produces; it is a failure, so it stays visible by type only.
+          "bridge_missing",
+        ]);
+        const baseEngineOptions = Object.freeze([
+          ["CoachAssetsV2", "true"],
+          ["ScoreWhiteToMove", "true"],
+          ["SerializeLikeCEAC", "true"],
+          ["SerializeBoardEvents", "true"],
+          ["ClassificationV3", "true"],
+          ["SpeechV3", "true"],
+          ["UCI_Variant", "chess"],
+          ["UCI_Chess960", "false"],
+          ["Chess960", "false"],
+        ]);
+        let engineWorker = null;
+        let engineWorkerUrl = null;
+        let engineWasmUrl = null;
+        let engineScriptSource = null;
+        let engineWasmBinary = null;
+        let engineWasmBinaryPromise = null;
+        let engineWasmCacheUnavailable = false;
+        let lineListener = null;
+        let initializationPromise = null;
+        let initialized = false;
+        let appliedChess960 = false;
+        let requestQueue = Promise.resolve();
+        let coachCommandQueue = Promise.resolve();
+        let queuedRequestCount = 0;
+        let deferredEngineErrorMessage = null;
+        let resetAfterQueueDrain = false;
+        let coachLineForwarding = false;
+
+        function sendMessage(message) {
+          if (bridge && typeof bridge.postMessage === "function") {
+            bridge.postMessage(JSON.stringify(message));
+          } else {
+            // No bridge: the app is not driving this frame, so nothing will
+            // consume the message. Log the TYPE only — the payloads include
+            // `reviewResult`, which carries the whole analysis document, and
+            // this used to be printed in full to whoever had the console open.
+            debugLog("bridge_missing", { type: message && message.type });
+          }
+        }
+
+        function debugLog(label, details) {
+          if (!verboseHostLogs && !alwaysLogLabels.has(label)) {
+            return;
+          }
+
+          try {
+            if (details === undefined) {
+              console.log(`[move-review-host] ${label}`);
+            } else {
+              console.log(`[move-review-host] ${label} ${JSON.stringify(details)}`);
+            }
+          } catch (_) {
+            console.log(`[move-review-host] ${label}`);
+          }
+        }
+
+        function readEngineWasmCacheStamp() {
+          try {
+            const raw = window.localStorage?.getItem(engineWasmCacheStampKey);
+            const parsed = Number.parseInt(raw ?? "", 10);
+            return Number.isFinite(parsed) ? parsed : null;
+          } catch (_) {
+            return null;
+          }
+        }
+
+        function writeEngineWasmCacheStamp() {
+          try {
+            window.localStorage?.setItem(engineWasmCacheStampKey, String(Date.now()));
+          } catch (_) {}
+        }
+
+        function clearEngineWasmCacheStamp() {
+          try {
+            window.localStorage?.removeItem(engineWasmCacheStampKey);
+          } catch (_) {}
+        }
+
+        function isEngineWasmCacheFresh() {
+          const cachedAt = readEngineWasmCacheStamp();
+          return cachedAt !== null && Date.now() - cachedAt < engineWasmCacheTtlMs;
+        }
+
+        function noteEngineWasmCacheUnavailable(error) {
+          engineWasmCacheUnavailable = true;
+          debugLog("engine_wasm_cache_unavailable", {
+            error: error && error.message ? error.message : String(error),
+          });
+        }
+
+        // CacheStorage is an OPTIMISATION, never a requirement.
+        //
+        // ⚠️ This used to be a bare `await caches.open(engineCacheName)` in the
+        // read path, and that one unguarded call could kill the whole engine.
+        // Chrome rejects `caches.open()` with an opaque
+        // `DOMException: Failed to execute 'open' on 'CacheStorage': Unexpected
+        // internal error.` once the origin's cache backend is unhappy — quota
+        // pressure, a corrupt entry, a profile directory it cannot write. The
+        // rejection propagated out of `loadEngineWasmBinary()` into
+        // `ensureInitialized()`'s catch, which reports `engineError` — so the
+        // user saw
+        //   PlatformException(ENGINE_INIT, Failed to execute 'open' on
+        //   'CacheStorage': Unexpected internal error., null, null)
+        // on every explanation, forever, even though the wasm is reachable over
+        // plain HTTP. The write path was already guarded; the read path was not.
+        //
+        // Returning null here means "no cached copy" and the caller falls back
+        // to `fetchAndStoreEngineWasmBinary`, which needs no CacheStorage at all.
+        //
+        // ⚠️ A wedged backend does not always REJECT — it can simply never answer.
+        // `caches.open()` is a mojo call into the browser process, and if that
+        // side is unresponsive the promise never settles. Awaiting it forever is
+        // just as fatal as a rejection, only slower: the engine would hang until
+        // Dart's 25 s ENGINE_INIT_TIMEOUT instead of failing over to the network.
+        // So the open is raced against a short timer. ONLY the open is raced —
+        // the 30 MB read that follows is legitimate work and must not be cut
+        // short. A false timeout costs one redundant download; a hang costs the
+        // feature.
+        async function openEngineCache() {
+          if (engineWasmCacheUnavailable || !("caches" in window) || !caches.open) {
+            return null;
+          }
+
+          let timer = null;
+          try {
+            const timeout = new Promise((_resolve, reject) => {
+              timer = setTimeout(() => {
+                reject(new Error("caches.open() did not settle."));
+              }, engineWasmCacheOpenTimeoutMs);
+            });
+            return await Promise.race([caches.open(engineCacheName), timeout]);
+          } catch (error) {
+            // One failure is enough: stop touching a backend that just refused
+            // us for the rest of this page load instead of retrying it on every
+            // miss and turning one bad state into a stream of errors.
+            noteEngineWasmCacheUnavailable(error);
+            return null;
+          } finally {
+            if (timer !== null) {
+              clearTimeout(timer);
+            }
+          }
+        }
+
+        async function loadEngineWasmBinaryFromCache(request) {
+          const cache = await openEngineCache();
+          if (!cache) {
+            return null;
+          }
+
+          try {
+            const cached = await cache.match(request);
+            if (!cached) {
+              // A miss means the stamp describes an entry that is not here —
+              // which is exactly what the per-build cache reset leaves behind,
+              // since it wipes CacheStorage but not localStorage. Drop the stamp
+              // so it can never claim freshness for a copy we do not have.
+              clearEngineWasmCacheStamp();
+              debugLog("engine_wasm_cache_miss", { reason: "empty" });
+              return null;
+            }
+
+            if (!isEngineWasmCacheFresh()) {
+              await cache.delete(request);
+              clearEngineWasmCacheStamp();
+              debugLog("engine_wasm_cache_expired", { maxAgeMs: engineWasmCacheTtlMs });
+              return null;
+            }
+
+            const buffer = await cached.arrayBuffer();
+            if (buffer.byteLength <= 0) {
+              await cache.delete(request);
+              clearEngineWasmCacheStamp();
+              debugLog("engine_wasm_cache_miss", { reason: "empty_response" });
+              return null;
+            }
+
+            debugLog("engine_wasm_cache_hit", { bytes: buffer.byteLength });
+            return buffer;
+          } catch (error) {
+            // A backend that fails mid-read (corrupt entry, evicted mid-flight)
+            // must not be fatal either — fall through to the network copy.
+            noteEngineWasmCacheUnavailable(error);
+            return null;
+          }
+        }
+
+        async function fetchAndStoreEngineWasmBinary(request) {
+          const response = await fetch(request);
+          if (!response.ok) {
+            throw new Error(
+              `Failed to load the explanation engine wasm asset: status=${response.status}`
+            );
+          }
+
+          const responseForCache = response.clone();
+          const buffer = await response.arrayBuffer();
+          if (buffer.byteLength <= 0) {
+            throw new Error("Failed to load the explanation engine wasm asset.");
+          }
+
+          const cache = await openEngineCache();
+          if (cache) {
+            try {
+              await cache.put(request, responseForCache);
+              writeEngineWasmCacheStamp();
+              debugLog("engine_wasm_cache_store", { bytes: buffer.byteLength });
+            } catch (error) {
+              // Not fatal — the binary is already in hand and is returned below.
+              // But the stamp must NOT be written: it only ever means "a fresh
+              // copy is sitting in the cache". Writing it after a failed put made
+              // the next load trust a stamp with nothing behind it, re-download
+              // 30 MB and re-attempt a failing write on every single visit.
+              clearEngineWasmCacheStamp();
+              noteEngineWasmCacheUnavailable(error);
+              debugLog("engine_wasm_cache_error", {
+                error: error && error.message ? error.message : String(error),
+              });
+            }
+          }
+
+          return buffer;
+        }
+
+        function hasActiveEngineOperation() {
+          return lineListener !== null || queuedRequestCount > 0;
+        }
+
+        function deferRecoverableEngineError(errorMessage, details) {
+          deferredEngineErrorMessage = firstNonEmptyString(
+            errorMessage,
+            "The explanation engine worker failed."
+          );
+          resetAfterQueueDrain = true;
+          debugLog("engine_error_deferred", {
+            error: deferredEngineErrorMessage,
+            ...(details ?? {}),
+          });
+        }
+
+        function firstNonEmptyString(...values) {
+          for (const value of values) {
+            if (typeof value === "string" && value.trim().length > 0) {
+              return value.trim();
+            }
+          }
+          return "";
+        }
+
+        function flattenSpeechValue(value) {
+          if (typeof value === "string") {
+            return value.trim();
+          }
+
+          if (Array.isArray(value)) {
+            return value
+              .map((item) => flattenSpeechValue(item))
+              .filter(Boolean)
+              .join(" ")
+              .trim();
+          }
+
+          if (!value || typeof value !== "object") {
+            return "";
+          }
+
+          if (typeof value.impersonal === "string" && value.impersonal.trim().length > 0) {
+            return value.impersonal.trim();
+          }
+
+          if (typeof value.personal === "string" && value.personal.trim().length > 0) {
+            return value.personal.trim();
+          }
+
+          if (Array.isArray(value.sentence)) {
+            return flattenSpeechValue(value.sentence);
+          }
+
+          for (const nestedValue of Object.values(value)) {
+            const text = flattenSpeechValue(nestedValue);
+            if (text) {
+              return text;
+            }
+          }
+
+          return "";
+        }
+
+        function normalizeClassification(value) {
+          const normalized = String(value ?? "unknown")
+            .trim()
+            .replace(/[\s_-]+/g, "")
+            .toLowerCase();
+
+          if (normalized === "greatfind") {
+            return "great";
+          }
+
+          return normalized || "unknown";
+        }
+
+        function fenSideToMove(fen) {
+          if (typeof fen !== "string") {
+            return null;
+          }
+
+          const parts = fen.trim().split(/\s+/);
+          if (parts.length < 2) {
+            return null;
+          }
+
+          return parts[1] === "b" ? "b" : "w";
+        }
+
+        function orientLinesForExplanationEngine(lines) {
+          return Array.isArray(lines) ? lines : [];
+        }
+
+        function buildSetOptionCommand(name, value) {
+          return `setoption name ${name} value ${value}`;
+        }
+
+        function normalizeReviewElo(value) {
+          const parsed = Number.parseInt(value, 10);
+          return Number.isFinite(parsed) && parsed > 0 ? parsed : defaultReviewElo;
+        }
+
+        function summarizeVariationLines(lines) {
+          return (Array.isArray(lines) ? lines : []).map((line) => ({
+            multipv: line?.multipv ?? null,
+            depth: line?.depth ?? null,
+            cp: line?.cp ?? null,
+            mate: line?.mate ?? null,
+            pv: Array.isArray(line?.pv) ? line.pv.slice(0, 6) : [],
+          }));
+        }
+
+        function summarizeAnalysisPositions(analysis) {
+          const positions = Array.isArray(analysis?.positions) ? analysis.positions : [];
+          return positions.map((position, index) => ({
+            index,
+            classificationName: firstNonEmptyString(position?.classificationName) || null,
+            playedMove: firstNonEmptyString(position?.playedMove?.moveLan) || null,
+            playedMoveClassification:
+              firstNonEmptyString(position?.playedMove?.classification) || null,
+            bestMove: firstNonEmptyString(position?.bestMove?.moveLan) || null,
+            bestMoveClassification:
+              firstNonEmptyString(position?.bestMove?.classification) || null,
+          }));
+        }
+
+        function truncateText(value, limit = 4000) {
+          if (typeof value !== "string") {
+            return value;
+          }
+          if (value.length <= limit) {
+            return value;
+          }
+          return `${value.slice(0, limit)}...<truncated>`;
+        }
+
+        function summarizeRawAnalysis(analysis) {
+          const topLevelKeys =
+            analysis && typeof analysis === "object" ? Object.keys(analysis).slice(0, 30) : [];
+          const positions = Array.isArray(analysis?.positions) ? analysis.positions : [];
+          const firstPosition =
+            positions.length > 0 && positions[0] && typeof positions[0] === "object"
+              ? positions[0]
+              : null;
+
+          let jsonPreview = null;
+          try {
+            jsonPreview = truncateText(JSON.stringify(analysis), 6000);
+          } catch (error) {
+            jsonPreview = `JSON.stringify failed: ${error?.message ?? String(error)}`;
+          }
+
+          return {
+            topLevelKeys,
+            positionsType:
+              analysis == null
+                ? typeof analysis
+                : Array.isArray(analysis?.positions)
+                  ? "array"
+                  : typeof analysis?.positions,
+            positionsLength: positions.length,
+            firstPositionKeys: firstPosition ? Object.keys(firstPosition).slice(0, 30) : [],
+            classificationName: firstNonEmptyString(analysis?.classificationName) || null,
+            playedMoveLan: firstNonEmptyString(analysis?.playedMove?.moveLan) || null,
+            bestMoveLan: firstNonEmptyString(analysis?.bestMove?.moveLan) || null,
+            jsonPreview,
+          };
+        }
+
+        function findReviewedPosition(positions, playedMove) {
+          for (let index = positions.length - 1; index >= 0; index -= 1) {
+            if (positions[index]?.playedMove?.moveLan === playedMove) {
+              return { index, position: positions[index] };
+            }
+          }
+
+          return { index: -1, position: null };
+        }
+
+        function selectClassification(reviewedPosition) {
+          const playedMoveClassification = firstNonEmptyString(
+            reviewedPosition?.playedMove?.classification
+          );
+          if (playedMoveClassification) {
+            return {
+              value: playedMoveClassification,
+              source: "playedMove.classification",
+              usedFallback: false,
+            };
+          }
+
+          const classificationName = firstNonEmptyString(reviewedPosition?.classificationName);
+          if (classificationName) {
+            return {
+              value: classificationName,
+              source: "classificationName",
+              usedFallback: true,
+            };
+          }
+
+          return {
+            value: "unknown",
+            source: "fallback.unknown",
+            usedFallback: true,
+          };
+        }
+
+        function selectPlayedMoveSpeech(playedMove) {
+          const explicitSpeech = flattenSpeechValue(playedMove?.speech);
+          if (explicitSpeech) {
+            return {
+              value: explicitSpeech,
+              source: "playedMove.speech",
+              usedFallback: false,
+            };
+          }
+
+          for (const key of ["comment", "text", "explanation", "description"]) {
+            const value = flattenSpeechValue(playedMove?.[key]);
+            if (value) {
+              return {
+                value,
+                source: `playedMove.${key}`,
+                usedFallback: true,
+              };
+            }
+          }
+
+          return {
+            value: defaultSpeechFallback,
+            source: "fallback.defaultSpeech",
+            usedFallback: true,
+          };
+        }
+
+        function normalizeMoveReviewAnalysis(analysis, playedMove) {
+          const positions = Array.isArray(analysis?.positions) ? analysis.positions : [];
+          const { index: matchedPositionIndex, position: reviewedPosition } = findReviewedPosition(
+            positions,
+            playedMove
+          );
+
+          if (!reviewedPosition) {
+            throw new Error("Explanation engine output did not contain the played move review.");
+          }
+
+          const resultMove = firstNonEmptyString(reviewedPosition?.playedMove?.moveLan, playedMove);
+          const moveSource = firstNonEmptyString(reviewedPosition?.playedMove?.moveLan)
+            ? "playedMove.moveLan"
+            : "request.playedMove";
+          const classificationSelection = selectClassification(reviewedPosition);
+          const speechSelection = selectPlayedMoveSpeech(reviewedPosition?.playedMove);
+
+          return {
+            result: {
+              move: resultMove,
+              classification: normalizeClassification(classificationSelection.value),
+              speech: speechSelection.value,
+            },
+            diagnostics: {
+              matchedPositionIndex,
+              totalPositions: positions.length,
+              moveSource,
+              classificationSource: classificationSelection.source,
+              speechSource: speechSelection.source,
+              usedClassificationFallback: classificationSelection.usedFallback,
+              usedSpeechFallback: speechSelection.usedFallback,
+              matchedPlayedMove:
+                firstNonEmptyString(reviewedPosition?.playedMove?.moveLan) || null,
+              bestMove: firstNonEmptyString(reviewedPosition?.bestMove?.moveLan) || null,
+              rawClassificationName:
+                firstNonEmptyString(reviewedPosition?.classificationName) || null,
+              rawPlayedMoveClassification:
+                firstNonEmptyString(reviewedPosition?.playedMove?.classification) || null,
+            },
+          };
+        }
+
+        function variationCommand(line) {
+          const pv = Array.isArray(line?.pv) ? line.pv.filter(Boolean) : [];
+          if (pv.length === 0) {
+            throw new Error("Each top line must include at least one PV move.");
+          }
+
+          const scorePart =
+            line?.mate !== null && line?.mate !== undefined
+              ? `mate ${line.mate}`
+              : `cp ${line.cp}`;
+
+          return `variation ${pv.join(" ")} ${scorePart} depth ${line.depth}`;
+        }
+
+        function parseAnalysisMessage(line) {
+          if (typeof line !== "string") {
+            return null;
+          }
+
+          const trimmed = line.trim();
+          const jsonPayload = trimmed.startsWith("json ")
+            ? trimmed.slice(5)
+            : trimmed.startsWith("{")
+              ? trimmed
+              : null;
+          if (!jsonPayload) {
+            return null;
+          }
+
+          try {
+            return JSON.parse(jsonPayload);
+          } catch (_) {
+            return null;
+          }
+        }
+
+        function debugLogLargeText(label, requestId, text, chunkSize = 3000) {
+          const value = typeof text === "string" ? text : JSON.stringify(text);
+          if (!value) {
+            debugLog(label, { requestId, chunkIndex: 1, totalChunks: 1, text: "" });
+            return;
+          }
+
+          const totalChunks = Math.max(1, Math.ceil(value.length / chunkSize));
+          for (let i = 0; i < totalChunks; i += 1) {
+            debugLog(label, {
+              requestId,
+              chunkIndex: i + 1,
+              totalChunks,
+              text: value.slice(i * chunkSize, (i + 1) * chunkSize),
+            });
+          }
+        }
+
+        async function applyRequestSpecificOptions(requestId, isChess960) {
+          if (appliedChess960 === isChess960) {
+            return [];
+          }
+
+          const requestOptionCommands = [
+            buildSetOptionCommand("Chess960", isChess960 ? "true" : "false"),
+            buildSetOptionCommand("UCI_Chess960", isChess960 ? "true" : "false"),
+            "isready",
+          ];
+          debugLog("request_options", {
+            requestId,
+            commands: requestOptionCommands,
+          });
+          await runUntil(
+            requestOptionCommands,
+            (line) => typeof line === "string" && line.trim() === "readyok",
+            10000
+          );
+          appliedChess960 = isChess960;
+          return requestOptionCommands;
+        }
+
+        const referenceVariationLimit = 2;
+
+        function firstMoveOfLine(line) {
+          return Array.isArray(line?.pv) && line.pv.length > 0 ? line.pv[0] : null;
+        }
+
+        function moveFromSquare(move) {
+          return typeof move === "string" && move.length >= 4 ? move.slice(0, 2) : null;
+        }
+
+        function buildCurrentPositionLines(playedMove, topLines, resultingTopLines) {
+          const currentLines = Array.isArray(topLines) ? topLines.filter(Boolean) : [];
+          if (currentLines.length === 0) {
+            return [];
+          }
+
+          const playedMoveLine =
+            currentLines.find((line) => firstMoveOfLine(line) === playedMove) ?? null;
+          const alternativeCandidates = currentLines.filter(
+            (line) => firstMoveOfLine(line) !== playedMove
+          );
+          const playedMoveFrom = moveFromSquare(playedMove);
+          const selectedAlternativeLine =
+            alternativeCandidates.find(
+              (line) => moveFromSquare(firstMoveOfLine(line)) !== playedMoveFrom
+            ) ??
+            alternativeCandidates[0] ??
+            null;
+
+          const resultingPrimaryLine =
+            (Array.isArray(resultingTopLines) ? resultingTopLines : []).find(
+              (line) => Array.isArray(line?.pv) && line.pv.length > 0
+            ) ?? null;
+
+          const selectedPlayedMoveLine =
+            playedMoveLine ??
+            (playedMove && resultingPrimaryLine
+              ? {
+                  ...resultingPrimaryLine,
+                  multipv: 1,
+                  pv: [playedMove, ...resultingPrimaryLine.pv],
+                }
+              : null);
+
+          return [selectedPlayedMoveLine, selectedAlternativeLine]
+            .filter(Boolean)
+            .slice(0, referenceVariationLimit);
+        }
+
+        function buildPerRequestSetupCommands() {
+          return ["fetch set-coach-asset text_id Generic_coach locale en-US"];
+        }
+
+        function buildReferenceRequestCommands(request, contextTopLines, topLines, resultingTopLines) {
+          const limitedContextTopLines = Array.isArray(contextTopLines)
+            ? contextTopLines.slice(0, referenceVariationLimit)
+            : [];
+          const limitedResultingTopLines = Array.isArray(resultingTopLines)
+            ? resultingTopLines.slice(0, referenceVariationLimit)
+            : [];
+          const limitedTopLines = buildCurrentPositionLines(
+            request?.playedMove,
+            topLines,
+            limitedResultingTopLines
+          );
+          const commands = buildPerRequestSetupCommands(request);
+          const hasContextPacket =
+            typeof request?.contextFenBefore === "string" &&
+            request.contextFenBefore.trim().length > 0 &&
+            typeof request?.contextMove === "string" &&
+            request.contextMove.trim().length > 0 &&
+            limitedContextTopLines.length > 0;
+
+          if (hasContextPacket) {
+            commands.push(`position fen ${request.contextFenBefore}`);
+            commands.push(...limitedContextTopLines.map((line) => variationCommand(line)));
+            commands.push(`push ${request.contextMove}`);
+            commands.push(...limitedTopLines.map((line) => variationCommand(line)));
+            commands.push(`push ${request.playedMove}`);
+          } else {
+            commands.push(`position fen ${request.fenBefore}`);
+            commands.push(...limitedTopLines.map((line) => variationCommand(line)));
+            commands.push(`push ${request.playedMove}`);
+          }
+
+          commands.push(...limitedResultingTopLines.map((line) => variationCommand(line)));
+          commands.push("fetch analysis");
+          return {
+            commands,
+            hasContextPacket,
+            limitedContextTopLines,
+            limitedTopLines,
+            limitedResultingTopLines,
+          };
+        }
+
+        function loadEngineScriptSource() {
+          if (typeof engineScriptSource === "string" && engineScriptSource.length > 0) {
+            return engineScriptSource;
+          }
+
+          const xhr = new XMLHttpRequest();
+          xhr.open("GET", engineScriptPath, false);
+          xhr.send(null);
+
+          if ((xhr.status === 200 || xhr.status === 0) && typeof xhr.responseText === "string") {
+            engineScriptSource = xhr.responseText;
+            return engineScriptSource;
+          }
+
+          throw new Error(
+            `Failed to load the explanation engine script asset: status=${xhr.status}`
+          );
+        }
+
+        async function loadEngineWasmBinary() {
+          if (engineWasmBinary instanceof ArrayBuffer && engineWasmBinary.byteLength > 0) {
+            return engineWasmBinary.slice(0);
+          }
+
+          engineWasmBinaryPromise ??= (async () => {
+            const request = new Request(workerWasmPath, {
+              cache: "force-cache",
+              credentials: "same-origin",
+            });
+            const cachedBinary = await loadEngineWasmBinaryFromCache(request);
+            return cachedBinary ?? fetchAndStoreEngineWasmBinary(request);
+          })();
+
+          try {
+            const loadedBinary = await engineWasmBinaryPromise;
+            engineWasmBinary = loadedBinary;
+            return loadedBinary.slice(0);
+          } catch (error) {
+            engineWasmBinaryPromise = null;
+            throw error;
+          }
+        }
+
+        async function ensureEngineInstance() {
+          if (engineWorker) {
+            return;
+          }
+
+          const engineSource = loadEngineScriptSource();
+          const wasmBinary = await loadEngineWasmBinary();
+          engineWorkerUrl = URL.createObjectURL(
+            new Blob([engineSource], { type: "application/javascript" })
+          );
+          engineWasmUrl = URL.createObjectURL(new Blob([wasmBinary], { type: "application/wasm" }));
+          engineWorker = new Worker(`${engineWorkerUrl}#${engineWasmUrl}`);
+          engineWorker.onmessage = (event) => {
+            const data = event.data;
+            if (typeof data === "string") {
+              debugLog("engine_line", { line: data });
+              if (coachLineForwarding) {
+                sendMessage({ type: "coachLine", line: data });
+              }
+            } else if (data && typeof data === "object" && data.error) {
+              debugLog("engine_error_message", data);
+              sendMessage({
+                type: "hostError",
+                error: firstNonEmptyString(data.error, "The explanation engine worker failed."),
+              });
+              return;
+            } else {
+              debugLog("engine_message", data);
+            }
+
+            if (lineListener) {
+              lineListener(data);
+            }
+          };
+          engineWorker.onerror = (event) => {
+            const errorMessage = firstNonEmptyString(
+              event?.message,
+              event?.error?.message,
+              "The explanation engine worker failed."
+            );
+            debugLog("engine_worker_error", {
+              message: errorMessage,
+              filename: event?.filename ?? null,
+              lineno: event?.lineno ?? null,
+            });
+            if (hasActiveEngineOperation()) {
+              deferRecoverableEngineError(errorMessage, {
+                filename: event?.filename ?? null,
+                lineno: event?.lineno ?? null,
+              });
+              return;
+            }
+
+            sendMessage({ type: "hostError", error: errorMessage });
+          };
+          debugLog("engine_worker_created", {
+            engineScriptPath,
+            workerWasmPath,
+            engineWorkerUrl,
+            engineWasmUrl,
+            wasmBytes: wasmBinary.byteLength,
+          });
+        }
+
+        function postEngineCommand(command) {
+          if (!engineWorker) {
+            throw new Error("The explanation engine worker is not available.");
+          }
+
+          debugLog("engine_command", { command });
+          engineWorker.postMessage(command);
+        }
+
+        function runUntil(commands, predicate, timeoutMs) {
+          return new Promise((resolve, reject) => {
+            const lines = [];
+
+            const cleanup = () => {
+              clearTimeout(timeoutId);
+              lineListener = null;
+            };
+
+            const finish = (error, value) => {
+              cleanup();
+              if (error) {
+                reject(error);
+              } else {
+                resolve(value);
+              }
+            };
+
+            const timeoutId = setTimeout(() => {
+              finish(new Error("Timed out waiting for explanation engine output."));
+            }, timeoutMs);
+
+            lineListener = (line) => {
+              lines.push(line);
+              if (predicate(line, lines)) {
+                finish(null, lines);
+              }
+            };
+
+            try {
+              for (const command of commands) {
+                postEngineCommand(command);
+              }
+            } catch (error) {
+              finish(error);
+            }
+          });
+        }
+
+        async function ensureInitialized() {
+          if (initialized) {
+            return;
+          }
+
+          if (initializationPromise) {
+            return initializationPromise;
+          }
+
+          initializationPromise = (async () => {
+            await ensureEngineInstance();
+
+            await runUntil(
+              ["uci", "isready"],
+              (line) => typeof line === "string" && line.trim() === "readyok",
+              20000
+            );
+
+            const optionCommands = [
+              ...baseEngineOptions.map(([name, value]) => buildSetOptionCommand(name, value)),
+              "isready",
+            ];
+            debugLog("engine_init_options", { commands: optionCommands });
+            await runUntil(
+              optionCommands,
+              (line) => typeof line === "string" && line.trim() === "readyok",
+              15000
+            );
+
+            initialized = true;
+            appliedChess960 = false;
+            debugLog("engine_initialized", {
+              options: Object.fromEntries(baseEngineOptions),
+            });
+            sendMessage({ type: "engineReady" });
+          })().catch((error) => {
+            initialized = false;
+            initializationPromise = null;
+            sendMessage({
+              type: "engineError",
+              error: error && error.message ? error.message : String(error),
+            });
+            throw error;
+          });
+
+          return initializationPromise;
+        }
+
+        function enqueueCoachCommands(commands) {
+          const safeCommands = (Array.isArray(commands) ? commands : [])
+            .map((command) => (typeof command === "string" ? command.trim() : ""))
+            .filter(Boolean);
+
+          if (safeCommands.length === 0) {
+            return;
+          }
+
+          coachCommandQueue = coachCommandQueue
+            .then(async () => {
+              await ensureInitialized();
+              for (const command of safeCommands) {
+                postEngineCommand(command);
+              }
+            })
+            .catch((error) => {
+              sendMessage({
+                type: "hostError",
+                error: error && error.message ? error.message : String(error),
+              });
+            });
+        }
+
+        function resetEngineHost() {
+          lineListener = null;
+          requestQueue = Promise.resolve();
+          coachCommandQueue = Promise.resolve();
+          coachLineForwarding = false;
+          deferredEngineErrorMessage = null;
+          resetAfterQueueDrain = false;
+          try {
+            if (engineWorker) {
+              engineWorker.terminate();
+            }
+          } catch (_) {}
+          if (engineWorkerUrl) {
+            URL.revokeObjectURL(engineWorkerUrl);
+          }
+          if (engineWasmUrl) {
+            URL.revokeObjectURL(engineWasmUrl);
+          }
+          engineWorker = null;
+          engineWorkerUrl = null;
+          engineWasmUrl = null;
+          initialized = false;
+          initializationPromise = null;
+          appliedChess960 = false;
+          sendMessage({ type: "engineReset" });
+        }
+
+        async function analyzeRequest(envelope) {
+          const requestId = firstNonEmptyString(envelope?.requestId);
+          if (!requestId) {
+            throw new Error("Missing requestId.");
+          }
+
+          const request = envelope?.payload;
+          if (!request || typeof request !== "object") {
+            throw new Error("Missing move review request payload.");
+          }
+
+          deferredEngineErrorMessage = null;
+
+          await ensureInitialized();
+
+          const isChess960 = request?.isChess960 === true;
+          const rawContextTopLines = Array.isArray(request.contextTopLines)
+            ? request.contextTopLines
+            : [];
+          const rawTopLines = Array.isArray(request.topLines) ? request.topLines : [];
+          const rawResultingTopLines = Array.isArray(request.resultingTopLines)
+            ? request.resultingTopLines
+            : [];
+          const contextTopLines = orientLinesForExplanationEngine(
+            rawContextTopLines,
+            request.contextFenBefore ?? request.fenBefore
+          );
+          const topLines = orientLinesForExplanationEngine(rawTopLines, request.fenBefore);
+          const resultingTopLines = orientLinesForExplanationEngine(
+            rawResultingTopLines,
+            request.fenAfter
+          );
+          await applyRequestSpecificOptions(requestId, isChess960);
+          const {
+            commands,
+            hasContextPacket,
+            limitedContextTopLines,
+            limitedTopLines,
+            limitedResultingTopLines,
+          } = buildReferenceRequestCommands(
+            request,
+            contextTopLines,
+            topLines,
+            resultingTopLines
+          );
+
+          debugLog("request_start", {
+            requestId,
+            playedMove: request.playedMove,
+            contextFenBefore: request.contextFenBefore ?? null,
+            contextMove: request.contextMove ?? null,
+            fenBefore: request.fenBefore,
+            fenAfter: request.fenAfter ?? null,
+            hasContextPacket,
+            contextTopLines: summarizeVariationLines(rawContextTopLines),
+            topLines: summarizeVariationLines(rawTopLines),
+            resultingTopLines: summarizeVariationLines(rawResultingTopLines),
+            orientedContextTopLines: summarizeVariationLines(contextTopLines),
+            orientedTopLines: summarizeVariationLines(topLines),
+            orientedResultingTopLines: summarizeVariationLines(resultingTopLines),
+            limitedContextTopLines: summarizeVariationLines(limitedContextTopLines),
+            limitedTopLines: summarizeVariationLines(limitedTopLines),
+            limitedResultingTopLines: summarizeVariationLines(limitedResultingTopLines),
+          });
+          debugLog("request_commands", { requestId, commands });
+
+          const lines = await runUntil(
+            commands,
+            (line) => {
+              const parsed = parseAnalysisMessage(line);
+              if (!parsed || typeof parsed !== "object") {
+                return false;
+              }
+
+              if (Array.isArray(parsed.positions) && parsed.positions.length > 0) {
+                return true;
+              }
+
+              return parsed.error !== null && parsed.error !== undefined;
+            },
+            45000
+          );
+
+          const analysisEntry = [...lines]
+            .reverse()
+            .map((line) => ({
+              rawLine: typeof line === "string" ? line.trim() : String(line),
+              parsed: parseAnalysisMessage(line),
+            }))
+            .find(({ parsed }) => {
+              if (!parsed || typeof parsed !== "object") {
+                return false;
+              }
+              if (Array.isArray(parsed.positions) && parsed.positions.length > 0) {
+                return true;
+              }
+              return parsed.error !== null && parsed.error !== undefined;
+            });
+
+          if (!analysisEntry) {
+            throw new Error("Explanation engine did not return completed analysis JSON.");
+          }
+
+          debugLogLargeText("request_raw_json", requestId, analysisEntry.rawLine);
+          const analysis = analysisEntry.parsed;
+
+          let normalized;
+          try {
+            normalized = normalizeMoveReviewAnalysis(analysis, request.playedMove);
+          } catch (error) {
+            debugLog("request_error", {
+              requestId,
+              error: error && error.message ? error.message : String(error),
+              positions: summarizeAnalysisPositions(analysis),
+              analysis: summarizeRawAnalysis(analysis),
+            });
+            throw error;
+          }
+          debugLog("request_response", {
+            requestId,
+            positions: summarizeAnalysisPositions(analysis),
+            analysis: summarizeRawAnalysis(analysis),
+            diagnostics: normalized.diagnostics,
+            result: normalized.result,
+          });
+
+          return {
+            ok: true,
+            result: normalized.result,
+            diagnostics: normalized.diagnostics,
+            analysis,
+          };
+        }
+
+        window.moveReviewHost = {
+          initialize() {
+            requestQueue = requestQueue
+              .then(() => ensureInitialized())
+              .catch(() => undefined);
+          },
+          reset() {
+            resetEngineHost();
+          },
+          enqueueRequest(requestEnvelopeJson) {
+            let envelope;
+            try {
+              envelope =
+                typeof requestEnvelopeJson === "string"
+                  ? JSON.parse(requestEnvelopeJson)
+                  : requestEnvelopeJson;
+            } catch (error) {
+              sendMessage({
+                type: "reviewResult",
+                requestId: "",
+                ok: false,
+                error: `Invalid move review request JSON: ${error.message}`,
+              });
+              return;
+            }
+
+            queuedRequestCount += 1;
+            debugLog("request_enqueued", {
+              requestId: firstNonEmptyString(envelope?.requestId),
+              queuedRequestCount,
+            });
+            requestQueue = requestQueue
+              .then(async () => {
+                const requestId = firstNonEmptyString(envelope?.requestId);
+                try {
+                  const response = await analyzeRequest(envelope);
+                  sendMessage({ type: "reviewResult", requestId, ...response });
+                } catch (error) {
+                  sendMessage({
+                    type: "reviewResult",
+                    requestId,
+                    ok: false,
+                    error: error && error.message ? error.message : String(error),
+                  });
+                } finally {
+                  queuedRequestCount = Math.max(0, queuedRequestCount - 1);
+                  debugLog("request_queue_drain", {
+                    requestId,
+                    queuedRequestCount,
+                  });
+                  if (resetAfterQueueDrain && queuedRequestCount === 0 && lineListener === null) {
+                    resetAfterQueueDrain = false;
+                    window.moveReviewHost.reset();
+                  }
+                }
+              })
+              .catch(() => undefined);
+          },
+        };
+
+        window.playCoachHost = {
+          initialize() {
+            coachLineForwarding = true;
+            requestQueue = requestQueue
+              .then(() => ensureInitialized())
+              .catch(() => undefined);
+          },
+          reset() {
+            resetEngineHost();
+          },
+          sendCommand(command) {
+            enqueueCoachCommands([command]);
+          },
+          sendCommands(commands) {
+            let normalizedCommands = commands;
+            try {
+              if (typeof commands === "string") {
+                normalizedCommands = JSON.parse(commands);
+              }
+            } catch (error) {
+              sendMessage({
+                type: "hostError",
+                error: `Invalid Play Coach command payload: ${error.message}`,
+              });
+              return;
+            }
+            enqueueCoachCommands(normalizedCommands);
+          },
+        };
+
+        window.onerror = (message, _source, _line, _column, error) => {
+          if (hasActiveEngineOperation()) {
+            deferRecoverableEngineError(
+              error && error.message ? error.message : String(message),
+              {
+                source: _source ?? null,
+                line: _line ?? null,
+                column: _column ?? null,
+              }
+            );
+            return;
+          }
+
+          sendMessage({
+            type: "hostError",
+            error: error && error.message ? error.message : String(message),
+          });
+        };
+
+        document.addEventListener("DOMContentLoaded", () => {
+          sendMessage({ type: "pageReady" });
+        });
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

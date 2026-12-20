@@ -1,0 +1,1245 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 44,
+  "course_slug": "stockfish-s-queen-s-gambit-2c8be2",
+  "course_id": "b0afe380-5e56-4d64-9d79-4779b0df8a05",
+  "course_url": "https://www.chessigma.com/openings/stockfish-s-queen-s-gambit-2c8be2",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "stockfish-s-queen-s-gambit-2c8be2",
+  "order": 44,
+  "name": "Queen's Gambit Accepted: Central Variation",
+  "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "A40",
+   "A80",
+   "C00",
+   "D06",
+   "D10",
+   "D20",
+   "D35"
+  ],
+  "step_count": 18,
+  "line_step_count": 18,
+  "section_count": 7
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Central Variation",
+   "title_ar": "التنويعة المركزية",
+   "step_from": 1,
+   "step_to": 7,
+   "step_count": 7
+  },
+  {
+   "index": 1,
+   "title": "Englund Gambit",
+   "title_ar": "غامبيت إنغلوند",
+   "step_from": 8,
+   "step_to": 9,
+   "step_count": 2
+  },
+  {
+   "index": 2,
+   "title": "Exchange, Positional Line",
+   "title_ar": "التبديل، الخط الموضعي",
+   "step_from": 10,
+   "step_to": 10,
+   "step_count": 1
+  },
+  {
+   "index": 3,
+   "title": "Marshall Defense",
+   "title_ar": "دفاع مارشال",
+   "step_from": 11,
+   "step_to": 11,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "Hopton Attack",
+   "title_ar": "هجوم هوبتون",
+   "step_from": 12,
+   "step_to": 16,
+   "step_count": 5
+  },
+  {
+   "index": 5,
+   "title": "Normal Variation",
+   "title_ar": "التنويعة العادية",
+   "step_from": 17,
+   "step_to": 17,
+   "step_count": 1
+  },
+  {
+   "index": 6,
+   "title": "Exchange Variation",
+   "title_ar": "تنويعة التبديل",
+   "step_from": 18,
+   "step_to": 18,
+   "step_count": 1
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 5,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "e4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "d5c4",
+    "e2e4"
+   ],
+   "fen": "rnbqkbnr/ppp1pppp/8/8/2pPP3/8/PP3PPP/RNBQKBNR b KQkq - 0 3",
+   "name": "Queen's Gambit Accepted: Central Variation",
+   "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 1669,
+    "his_line_name": "Queen's Gambit Accepted: Central Variation",
+    "his_family": "Queen's Gambit Accepted",
+    "his_eco": "D20",
+    "his_line_moves": "1.d4 d5 2.c4 dxc4 3.e4",
+    "branch": null
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "e4",
+    "b5",
+    "a4",
+    "c6",
+    "axb5",
+    "cxb5",
+    "Nc3",
+    "Qb6",
+    "Nd5",
+    "Qd6",
+    "Bf4",
+    "Qc6",
+    "Nc7+"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "d5c4",
+    "e2e4",
+    "b7b5",
+    "a2a4",
+    "c7c6",
+    "a4b5",
+    "c6b5",
+    "b1c3",
+    "d8b6",
+    "c3d5",
+    "b6d6",
+    "c1f4",
+    "d6c6",
+    "d5c7"
+   ],
+   "fen": "rnb1kbnr/p1N1pppp/2q5/1p6/2pPPB2/8/1P3PPP/R2QKBNR b KQkq - 7 9",
+   "name": "Queen's Gambit Accepted: Central Variation, Greco Variation",
+   "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية، تنويعة غريكو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 21171,
+    "his_line_name": "Queen's Gambit Accepted: Central Variation, Greco Variation",
+    "his_family": "Queen's Gambit Accepted",
+    "his_eco": "D20",
+    "his_line_moves": "1.d4 d5 2.c4 dxc4 3.e4 b5 4.a4 c6 5.axb5 cxb5",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "e4",
+    "b5",
+    "a4",
+    "c6",
+    "axb5",
+    "cxb5",
+    "Nc3",
+    "Bd7",
+    "d5",
+    "e6",
+    "dxe6",
+    "fxe6",
+    "Nxb5",
+    "Bxb5",
+    "Qh5+",
+    "g6",
+    "Qxb5+"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "d5c4",
+    "e2e4",
+    "b7b5",
+    "a2a4",
+    "c7c6",
+    "a4b5",
+    "c6b5",
+    "b1c3",
+    "c8d7",
+    "d4d5",
+    "e7e6",
+    "d5e6",
+    "f7e6",
+    "c3b5",
+    "d7b5",
+    "d1h5",
+    "g7g6",
+    "h5b5"
+   ],
+   "fen": "rn1qkbnr/p6p/4p1p1/1Q6/2p1P3/8/1P3PPP/R1B1KBNR b KQkq - 0 11",
+   "name": "Queen's Gambit Accepted: Central Variation, Greco Variation",
+   "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية، تنويعة غريكو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 21171,
+    "his_line_name": "Queen's Gambit Accepted: Central Variation, Greco Variation",
+    "his_family": "Queen's Gambit Accepted",
+    "his_eco": "D20",
+    "his_line_moves": "1.d4 d5 2.c4 dxc4 3.e4 b5 4.a4 c6 5.axb5 cxb5",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "e4",
+    "b5",
+    "a4",
+    "c6",
+    "axb5",
+    "cxb5",
+    "Nc3",
+    "a6",
+    "Nxb5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "d5c4",
+    "e2e4",
+    "b7b5",
+    "a2a4",
+    "c7c6",
+    "a4b5",
+    "c6b5",
+    "b1c3",
+    "a7a6",
+    "c3b5"
+   ],
+   "fen": "rnbqkbnr/4pppp/p7/1N6/2pPP3/8/1P3PPP/R1BQKBNR b KQkq - 0 7",
+   "name": "Queen's Gambit Accepted: Central Variation, Greco Variation",
+   "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية، تنويعة غريكو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 21171,
+    "his_line_name": "Queen's Gambit Accepted: Central Variation, Greco Variation",
+    "his_family": "Queen's Gambit Accepted",
+    "his_eco": "D20",
+    "his_line_moves": "1.d4 d5 2.c4 dxc4 3.e4 b5 4.a4 c6 5.axb5 cxb5",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "e4",
+    "e5",
+    "Nf3",
+    "exd4",
+    "Bxc4",
+    "Nf6",
+    "Qb3",
+    "Qd7",
+    "Ne5",
+    "Qe7",
+    "Bxf7+"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "d5c4",
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "e5d4",
+    "f1c4",
+    "g8f6",
+    "d1b3",
+    "d8d7",
+    "f3e5",
+    "d7e7",
+    "c4f7"
+   ],
+   "fen": "rnb1kb1r/ppp1qBpp/5n2/4N3/3pP3/1Q6/PP3PPP/RNB1K2R b KQkq - 0 8",
+   "name": "Queen's Gambit Accepted: Central Variation, McDonnell Defense",
+   "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية، دفاع ماكدونيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 7880,
+    "his_line_name": "Queen's Gambit Accepted: Central Variation, McDonnell Defense",
+    "his_family": "Queen's Gambit Accepted",
+    "his_eco": "D20",
+    "his_line_moves": "1.d4 d5 2.c4 dxc4 3.e4 e5 4.Nf3 exd4 5.Bxc4",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Nc6",
+       "lines": 21
+      },
+      {
+       "move_san": "Bb4+",
+       "lines": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "e4",
+    "e5",
+    "Nf3",
+    "exd4",
+    "Bxc4",
+    "Nc6",
+    "O-O",
+    "Bg4",
+    "Qb3",
+    "Qe7",
+    "Qxb7",
+    "Rb8",
+    "Qxc6+"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "d5c4",
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "e5d4",
+    "f1c4",
+    "b8c6",
+    "e1g1",
+    "c8g4",
+    "d1b3",
+    "d8e7",
+    "b3b7",
+    "a8b8",
+    "b7c6"
+   ],
+   "fen": "1r2kbnr/p1p1qppp/2Q5/8/2BpP1b1/5N2/PP3PPP/RNB2RK1 b k - 0 9",
+   "name": "Queen's Gambit Accepted: Central Variation, McDonnell Defense",
+   "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية، دفاع ماكدونيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 21203,
+    "his_line_name": "Queen's Gambit Accepted: Central Variation, McDonnell Defense",
+    "his_family": "Queen's Gambit Accepted",
+    "his_eco": "D20",
+    "his_line_moves": "1.d4 d5 2.c4 dxc4 3.e4 e5 4.Nf3 exd4 5.Bxc4 Nc6 6.O-O",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "Bg4",
+     "line_move_uci": "c8g4",
+     "his_moves": [
+      {
+       "move_san": "Be6",
+       "lines": 19
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "dxc4",
+    "e4",
+    "Nf6",
+    "e5",
+    "Nd5",
+    "Bxc4",
+    "e6",
+    "Nf3"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "d5c4",
+    "e2e4",
+    "g8f6",
+    "e4e5",
+    "f6d5",
+    "f1c4",
+    "e7e6",
+    "g1f3"
+   ],
+   "fen": "rnbqkb1r/ppp2ppp/4p3/3nP3/2BP4/5N2/PP3PPP/RNBQK2R b KQkq - 1 6",
+   "name": "Queen's Gambit Accepted: Central Variation, Alekhine System",
+   "name_ar": "غامبيت الوزير المقبول: التنويعة المركزية، نظام أليخين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 7886,
+    "his_line_name": "Queen's Gambit Accepted: Central Variation, Alekhine System",
+    "his_family": "Queen's Gambit Accepted",
+    "his_eco": "D20",
+    "his_line_moves": "1.d4 d5 2.c4 dxc4 3.e4 Nf6 4.e5 Nd5 5.Bxc4",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "e6",
+     "line_move_uci": "e7e6",
+     "his_moves": [
+      {
+       "move_san": "Nb6",
+       "lines": 31
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 25,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bg5",
+    "Qb4+",
+    "Nc3",
+    "Qxb2",
+    "Bd2",
+    "Nb4",
+    "Nd4",
+    "c5",
+    "Rb1",
+    "Qa3",
+    "Ndb5",
+    "Qa5",
+    "a3",
+    "Nc6",
+    "Nd5",
+    "Qd8",
+    "Nbc7+",
+    "Qxc7",
+    "Nxc7+"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1g5",
+    "e7b4",
+    "b1c3",
+    "b4b2",
+    "g5d2",
+    "c6b4",
+    "f3d4",
+    "c7c5",
+    "a1b1",
+    "b2a3",
+    "d4b5",
+    "a3a5",
+    "a2a3",
+    "b4c6",
+    "c3d5",
+    "a5d8",
+    "b5c7",
+    "d8c7",
+    "d5c7"
+   ],
+   "fen": "r1b1kbnr/ppNp1ppp/2n5/2p1P3/8/P7/2PBPPPP/1R1QKB1R b Kkq - 0 13",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bg5",
+     "line_move_uci": "c1g5",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 19,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bg5",
+    "Qb4+",
+    "Nc3",
+    "Qxb2",
+    "Bd2",
+    "Bb4",
+    "Rb1",
+    "Qa3",
+    "Nd5",
+    "Qa5",
+    "Nxb4",
+    "Nxb4",
+    "Bxb4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1g5",
+    "e7b4",
+    "b1c3",
+    "b4b2",
+    "g5d2",
+    "f8b4",
+    "a1b1",
+    "b2a3",
+    "c3d5",
+    "a3a5",
+    "d5b4",
+    "c6b4",
+    "d2b4"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/8/q3P3/1B6/5N2/P1P1PPPP/1R1QKB1R b Kkq - 0 10",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bg5",
+     "line_move_uci": "c1g5",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 13,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "e6",
+    "Nc3",
+    "Nf6",
+    "cxd5",
+    "exd5",
+    "Bg5",
+    "Be7",
+    "e3",
+    "O-O",
+    "Bd3"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "e7e6",
+    "b1c3",
+    "g8f6",
+    "c4d5",
+    "e6d5",
+    "c1g5",
+    "f8e7",
+    "e2e3",
+    "e8g8",
+    "f1d3"
+   ],
+   "fen": "rnbq1rk1/ppp1bppp/5n2/3p2B1/3P4/2NBP3/PP3PPP/R2QK1NR b KQ - 2 7",
+   "name": "Queen's Gambit Declined: Exchange, Positional Line",
+   "name_ar": "غامبيت الوزير المرفوض: التبديل، الخط الموضعي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 8497,
+    "his_line_name": "Queen's Gambit Declined: Exchange, Positional Line",
+    "his_family": "Queen's Gambit Declined",
+    "his_eco": "D35",
+    "his_line_moves": "1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.cxd5 exd5 5.Bg5 Be7 6.e3 O-O 7.Bd3",
+    "branch": null
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 27,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "Nf6",
+    "cxd5",
+    "Nxd5",
+    "Nf3",
+    "Nc6",
+    "e4",
+    "Nf6",
+    "Nc3",
+    "Bg4",
+    "d5",
+    "Ne5",
+    "Nxe5",
+    "Bxd1",
+    "Bb5+",
+    "c6",
+    "dxc6",
+    "bxc6",
+    "Bxc6+",
+    "Qd7",
+    "Bxd7+",
+    "Nxd7",
+    "Nxd7",
+    "Kxd7",
+    "Kxd1"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "g8f6",
+    "c4d5",
+    "f6d5",
+    "g1f3",
+    "b8c6",
+    "e2e4",
+    "d5f6",
+    "b1c3",
+    "c8g4",
+    "d4d5",
+    "c6e5",
+    "f3e5",
+    "g4d1",
+    "f1b5",
+    "c7c6",
+    "d5c6",
+    "b7c6",
+    "b5c6",
+    "d8d7",
+    "c6d7",
+    "f6d7",
+    "e5d7",
+    "e8d7",
+    "e1d1"
+   ],
+   "fen": "r4b1r/p2kpppp/8/8/4P3/2N5/PP3PPP/R1BK3R b - - 0 14",
+   "name": "Queen's Gambit Declined: Marshall Defense",
+   "name_ar": "غامبيت الوزير المرفوض: دفاع مارشال",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 8784,
+    "his_line_name": "Queen's Gambit Declined: Marshall Defense",
+    "his_family": "Queen's Gambit Declined",
+    "his_eco": "D06",
+    "his_line_moves": "1.d4 d5 2.c4 Nf6 3.cxd5 Nxd5 4.Nf3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nc6",
+     "line_move_uci": "b8c6",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 11,
+   "moves_san": [
+    "d4",
+    "f5",
+    "Bg5",
+    "h6",
+    "Bh4",
+    "g5",
+    "Bg3",
+    "f4",
+    "e3",
+    "fxg3",
+    "Qh5#"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "f7f5",
+    "c1g5",
+    "h7h6",
+    "g5h4",
+    "g7g5",
+    "h4g3",
+    "f5f4",
+    "e2e3",
+    "f4g3",
+    "d1h5"
+   ],
+   "fen": "rnbqkbnr/ppppp3/7p/6pQ/3P4/4P1p1/PPP2PPP/RN2KBNR b KQkq - 1 6",
+   "name": "Dutch Defense: Hopton Attack",
+   "name_ar": "الدفاع الهولندي: هجوم هوبتون",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 25746,
+    "his_line_name": "Dutch Defense: Hopton Attack",
+    "his_family": "Dutch Defense",
+    "his_eco": "A80",
+    "his_line_moves": "1.d4 f5 2.Bg5 h6 3.Bh4 g5 4.Bg3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "f4",
+     "line_move_uci": "f5f4",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 13,
+   "moves_san": [
+    "d4",
+    "f5",
+    "Bg5",
+    "Nf6",
+    "Bxf6",
+    "exf6",
+    "e3",
+    "d5",
+    "c4",
+    "Be6",
+    "cxd5",
+    "Bxd5",
+    "Ne2"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "f7f5",
+    "c1g5",
+    "g8f6",
+    "g5f6",
+    "e7f6",
+    "e2e3",
+    "d7d5",
+    "c2c4",
+    "c8e6",
+    "c4d5",
+    "e6d5",
+    "g1e2"
+   ],
+   "fen": "rn1qkb1r/ppp3pp/5p2/3b1p2/3P4/4P3/PP2NPPP/RN1QKB1R b KQkq - 1 7",
+   "name": "Dutch Defense: Hopton Attack",
+   "name_ar": "الدفاع الهولندي: هجوم هوبتون",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 25736,
+    "his_line_name": "Dutch Defense: Hopton Attack",
+    "his_family": "Dutch Defense",
+    "his_eco": "A80",
+    "his_line_moves": "1.d4 f5 2.Bg5 Nf6 3.Bxf6 exf6 4.e3 d5 5.c4",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Be6",
+     "line_move_uci": "c8e6",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 9,
+   "moves_san": [
+    "d4",
+    "f5",
+    "Bg5",
+    "Nf6",
+    "Bxf6",
+    "gxf6",
+    "e4",
+    "h5",
+    "Be2"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "f7f5",
+    "c1g5",
+    "g8f6",
+    "g5f6",
+    "g7f6",
+    "e2e4",
+    "h7h5",
+    "f1e2"
+   ],
+   "fen": "rnbqkb1r/ppppp3/5p2/5p1p/3PP3/8/PPP1BPPP/RN1QK1NR b KQkq - 1 5",
+   "name": "Dutch Defense: Hopton Attack",
+   "name_ar": "الدفاع الهولندي: هجوم هوبتون",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 25732,
+    "his_line_name": "Dutch Defense: Hopton Attack",
+    "his_family": "Dutch Defense",
+    "his_eco": "A80",
+    "his_line_moves": "1.d4 f5 2.Bg5 Nf6 3.Bxf6",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "gxf6",
+     "line_move_uci": "g7f6",
+     "his_moves": [
+      {
+       "move_san": "exf6",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 19,
+   "moves_san": [
+    "d4",
+    "f5",
+    "Bg5",
+    "g6",
+    "Nc3",
+    "Bg7",
+    "e3",
+    "Nf6",
+    "h4",
+    "O-O",
+    "h5",
+    "Nxh5",
+    "Rxh5",
+    "gxh5",
+    "Bc4+",
+    "Kh8",
+    "Qxh5",
+    "Qe8",
+    "Qh4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "f7f5",
+    "c1g5",
+    "g7g6",
+    "b1c3",
+    "f8g7",
+    "e2e3",
+    "g8f6",
+    "h2h4",
+    "e8g8",
+    "h4h5",
+    "f6h5",
+    "h1h5",
+    "g6h5",
+    "f1c4",
+    "g8h8",
+    "d1h5",
+    "d8e8",
+    "h5h4"
+   ],
+   "fen": "rnb1qr1k/ppppp1bp/8/5pB1/2BP3Q/2N1P3/PPP2PP1/R3K1N1 b Q - 2 10",
+   "name": "Dutch Defense: Hopton Attack",
+   "name_ar": "الدفاع الهولندي: هجوم هوبتون",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 25718,
+    "his_line_name": "Dutch Defense: Hopton Attack",
+    "his_family": "Dutch Defense",
+    "his_eco": "A80",
+    "his_line_moves": "1.d4 f5 2.Bg5 g6 3.Nc3 Bg7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "e3",
+     "line_move_uci": "e2e3",
+     "his_moves": [
+      {
+       "move_san": "e4",
+       "lines": 4
+      },
+      {
+       "move_san": "h4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 15,
+   "moves_san": [
+    "d4",
+    "f5",
+    "Bg5",
+    "Nf6",
+    "Bxf6",
+    "exf6",
+    "e3",
+    "Bd6",
+    "Bd3",
+    "f4",
+    "Qh5+",
+    "g6",
+    "Bxg6+",
+    "Ke7",
+    "Be4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "f7f5",
+    "c1g5",
+    "g8f6",
+    "g5f6",
+    "e7f6",
+    "e2e3",
+    "f8d6",
+    "f1d3",
+    "f5f4",
+    "d1h5",
+    "g7g6",
+    "d3g6",
+    "e8e7",
+    "g6e4"
+   ],
+   "fen": "rnbq3r/ppppk2p/3b1p2/7Q/3PBp2/4P3/PPP2PPP/RN2K1NR b KQ - 2 8",
+   "name": "Dutch Defense: Hopton Attack",
+   "name_ar": "الدفاع الهولندي: هجوم هوبتون",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 25734,
+    "his_line_name": "Dutch Defense: Hopton Attack",
+    "his_family": "Dutch Defense",
+    "his_eco": "A80",
+    "his_line_moves": "1.d4 f5 2.Bg5 Nf6 3.Bxf6 exf6 4.e3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Bd6",
+     "line_move_uci": "f8d6",
+     "his_moves": [
+      {
+       "move_san": "d5",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 21,
+   "moves_san": [
+    "d4",
+    "e6",
+    "e4",
+    "d5",
+    "Nc3",
+    "dxe4",
+    "Nxe4",
+    "Nf6",
+    "Nxf6+",
+    "Qxf6",
+    "Nf3",
+    "Nc6",
+    "Bg5",
+    "Qf5",
+    "Bd3",
+    "Qd5",
+    "c3",
+    "Be7",
+    "Bxe7",
+    "Nxe7",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e6",
+    "e2e4",
+    "d7d5",
+    "b1c3",
+    "d5e4",
+    "c3e4",
+    "g8f6",
+    "e4f6",
+    "d8f6",
+    "g1f3",
+    "b8c6",
+    "c1g5",
+    "f6f5",
+    "f1d3",
+    "f5d5",
+    "c2c3",
+    "f8e7",
+    "g5e7",
+    "c6e7",
+    "e1g1"
+   ],
+   "fen": "r1b1k2r/ppp1nppp/4p3/3q4/3P4/2PB1N2/PP3PPP/R2Q1RK1 b kq - 1 11",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 13616,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.d4 e6 2.e4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "d5",
+     "line_move_uci": "d7d5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 17,
+   "moves_san": [
+    "d4",
+    "d5",
+    "c4",
+    "c6",
+    "cxd5",
+    "cxd5",
+    "Bf4",
+    "Nc6",
+    "Nc3",
+    "e6",
+    "e3",
+    "Nf6",
+    "Bd3",
+    "Bb4",
+    "Nf3",
+    "O-O",
+    "Qc2"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c2c4",
+    "c7c6",
+    "c4d5",
+    "c6d5",
+    "c1f4",
+    "b8c6",
+    "b1c3",
+    "e7e6",
+    "e2e3",
+    "g8f6",
+    "f1d3",
+    "f8b4",
+    "g1f3",
+    "e8g8",
+    "d1c2"
+   ],
+   "fen": "r1bq1rk1/pp3ppp/2n1pn2/3p4/1b1P1B2/2NBPN2/PPQ2PPP/R3K2R b KQ - 6 9",
+   "name": "Slav Defense: Exchange Variation",
+   "name_ar": "الدفاع السلافي: تنويعة التبديل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 19016,
+    "his_line_name": "Slav Defense: Exchange Variation",
+    "his_family": "Slav Defense",
+    "his_eco": "D10",
+    "his_line_moves": "1.d4 d5 2.c4 c6 3.cxd5 cxd5 4.Bf4 Nc6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

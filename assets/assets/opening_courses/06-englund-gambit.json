@@ -1,0 +1,1911 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 6,
+  "course_slug": "englund-gambit",
+  "course_id": "a52744b4-daed-42e3-9b02-9e86ee2d5f93",
+  "course_url": "https://www.chessigma.com/openings/englund-gambit",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "englund-gambit",
+  "order": 6,
+  "name": "Englund Gambit",
+  "name_ar": "غامبيت إنغلوند",
+  "side": "black",
+  "side_ar": "الأسود",
+  "eco_catalogue": "A40",
+  "eco_his_book": [
+   "A40"
+  ],
+  "step_count": 30,
+  "line_step_count": 29,
+  "section_count": 1
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Englund Gambit",
+   "title_ar": "غامبيت إنغلوند",
+   "step_from": 1,
+   "step_to": 30,
+   "step_count": 30
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Bc3",
+    "Bb4",
+    "Bxb4",
+    "Nxb4",
+    "Nbd2",
+    "Nxc2+",
+    "Qxc2",
+    "Qxc2"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "d2c3",
+    "f8b4",
+    "c3b4",
+    "c6b4",
+    "b1d2",
+    "b4c2",
+    "d1c2",
+    "b2c2"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/8/4P3/8/5N2/P1qNPPPP/R3KB1R w KQkq - 0 10",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 16,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Bc3",
+    "Bb4",
+    "Qd2",
+    "Bxc3",
+    "Qxc3",
+    "Qc1#"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "d2c3",
+    "f8b4",
+    "d1d2",
+    "b4c3",
+    "d2c3",
+    "b2c1"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/4P3/8/2Q2N2/P1P1PPPP/RNq1KB1R w KQkq - 1 9",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Bc3",
+    "Bb4",
+    "Qd2",
+    "Bxc3",
+    "Nxc3",
+    "Qxa1+",
+    "Qd1",
+    "Qxc3+"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "d2c3",
+    "f8b4",
+    "d1d2",
+    "b4c3",
+    "b1c3",
+    "b2a1",
+    "d2d1",
+    "a1c3"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/4P3/8/2q2N2/P1P1PPPP/3QKB1R w Kkq - 0 10",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 16,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Qd2",
+    "Qxb2",
+    "Qc3",
+    "Bb4",
+    "Bd2",
+    "Bxc3",
+    "Bxc3",
+    "Qc1#"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "d1d2",
+    "b4b2",
+    "d2c3",
+    "f8b4",
+    "f4d2",
+    "b4c3",
+    "d2c3",
+    "b2c1"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/4P3/8/2B2N2/P1P1PPPP/RNq1KB1R w KQkq - 1 9",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Nc3",
+    "Qxf4",
+    "e3",
+    "Qb4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "b1c3",
+    "b4f4",
+    "e2e3",
+    "f4b4"
+   ],
+   "fen": "r1b1kbnr/pppp1ppp/2n5/4P3/1q6/2N1PN2/PPP2PPP/R2QKB1R w KQkq - 1 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Nbd2",
+    "Qxf4",
+    "e3",
+    "Qb4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "b1d2",
+    "b4f4",
+    "e2e3",
+    "f4b4"
+   ],
+   "fen": "r1b1kbnr/pppp1ppp/2n5/4P3/1q6/4PN2/PPPN1PPP/R2QKB1R w KQkq - 1 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "c3",
+    "Qxf4",
+    "e3",
+    "Qf5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "c2c3",
+    "b4f4",
+    "e2e3",
+    "f4f5"
+   ],
+   "fen": "r1b1kbnr/pppp1ppp/2n5/4Pq2/8/2P1PN2/PP3PPP/RN1QKB1R w KQkq - 1 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Nc3",
+    "Qxf4",
+    "Nd5",
+    "Qe4",
+    "Nxc7+",
+    "Kd8",
+    "Nxa8",
+    "Nxe5",
+    "Nxe5",
+    "Qxe5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "b1c3",
+    "b4f4",
+    "c3d5",
+    "f4e4",
+    "d5c7",
+    "e8d8",
+    "c7a8",
+    "c6e5",
+    "f3e5",
+    "e4e5"
+   ],
+   "fen": "N1bk1bnr/pp1p1ppp/8/4q3/8/8/PPP1PPPP/R2QKB1R w KQ - 0 10",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bg5",
+    "Qb4+",
+    "Nc3",
+    "Qxb2",
+    "Nd5",
+    "Bb4+",
+    "Nd2",
+    "Qxe5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1g5",
+    "e7b4",
+    "b1c3",
+    "b4b2",
+    "c3d5",
+    "f8b4",
+    "f3d2",
+    "b2e5"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/3Nq1B1/1b6/8/P1PNPPPP/R2QKB1R w KQkq - 0 8",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bg5",
+     "line_move_uci": "c1g5",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Nc3",
+    "Nxe5",
+    "Nxe5",
+    "Qxe5",
+    "e4",
+    "Bb4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "b1c3",
+    "c6e5",
+    "f3e5",
+    "e7e5",
+    "e2e4",
+    "f8b4"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/8/4q3/1b2P3/2N5/PPP2PPP/R1BQKB1R w KQkq - 1 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "e3",
+    "Nxe5",
+    "Nxe5",
+    "Qxe5",
+    "Nc3",
+    "Bb4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "e2e3",
+    "c6e5",
+    "f3e5",
+    "e7e5",
+    "b1c3",
+    "f8b4"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/8/4q3/1b6/2N1P3/PPP2PPP/R1BQKB1R w KQkq - 2 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "e3",
+     "line_move_uci": "e2e3",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Nc3",
+    "Nxe5",
+    "Bf4",
+    "Nxf3+",
+    "gxf3",
+    "d6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "b1c3",
+    "c6e5",
+    "c1f4",
+    "e5f3",
+    "g2f3",
+    "d7d6"
+   ],
+   "fen": "r1b1kbnr/ppp1qppp/3p4/8/5B2/2N2P2/PPP1PP1P/R2QKB1R w KQkq - 0 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Bf4",
+    "Qe7",
+    "e3",
+    "Nxe5",
+    "Bxe5",
+    "Qxe5",
+    "c3",
+    "Nf6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "c1f4",
+    "d8e7",
+    "e2e3",
+    "c6e5",
+    "f4e5",
+    "e7e5",
+    "c2c3",
+    "g8f6"
+   ],
+   "fen": "r1b1kb1r/pppp1ppp/5n2/4q3/8/2P1P3/PP3PPP/RN1QKBNR w KQkq - 1 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3960,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 6
+      },
+      {
+       "move_san": "e4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "f4",
+    "d6",
+    "exd6",
+    "Bxd6",
+    "g3",
+    "Nf6",
+    "Bg2",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "f2f4",
+    "d7d6",
+    "e5d6",
+    "f8d6",
+    "g2g3",
+    "g8f6",
+    "f1g2",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/ppp2ppp/2nb1n2/8/5P2/6P1/PPP1P1BP/RNBQK1NR w KQ - 3 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3960,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f4",
+     "line_move_uci": "f2f4",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 6
+      },
+      {
+       "move_san": "e4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 4,
+   "moves_san": [
+    "d4",
+    "e5",
+    "Bf4",
+    "exf4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "c1f4",
+    "e5f4"
+   ],
+   "fen": "rnbqkbnr/pppp1ppp/8/8/3P1p2/8/PPP1PPPP/RN1QKBNR w KQkq - 0 3",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "e3",
+    "exd4",
+    "exd4",
+    "d5",
+    "Nf3",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "Bd2",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "e2e3",
+    "e5d4",
+    "e3d4",
+    "d7d5",
+    "g1f3",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "c1d2",
+    "e8g8"
+   ],
+   "fen": "rnbq1rk1/ppp2ppp/5n2/3p4/1b1P4/2N2N2/PPPB1PPP/R2QKB1R w KQ - 6 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "e3",
+     "line_move_uci": "e2e3",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "c3",
+    "exd4",
+    "cxd4",
+    "d5",
+    "Nc3",
+    "Nf6",
+    "Bg5",
+    "Be7",
+    "e3",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "c2c3",
+    "e5d4",
+    "c3d4",
+    "d7d5",
+    "b1c3",
+    "g8f6",
+    "c1g5",
+    "f8e7",
+    "e2e3",
+    "e8g8"
+   ],
+   "fen": "rnbq1rk1/ppp1bppp/5n2/3p2B1/3P4/2N1P3/PP3PPP/R2QKBNR w KQ - 1 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "c4",
+    "exd4",
+    "Qxd4",
+    "Nc6",
+    "Qd1",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "Bd2",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "c2c4",
+    "e5d4",
+    "d1d4",
+    "b8c6",
+    "d4d1",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "c1d2",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/pppp1ppp/2n2n2/8/1bP5/2N5/PP1BPPPP/R2QKBNR w KQ - 7 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "c4",
+     "line_move_uci": "c2c4",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "Nc3",
+    "exd4",
+    "Qxd4",
+    "Nc6",
+    "Qd1",
+    "Nf6",
+    "Bf4",
+    "Bb4",
+    "e3",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "b1c3",
+    "e5d4",
+    "d1d4",
+    "b8c6",
+    "d4d1",
+    "g8f6",
+    "c1f4",
+    "f8b4",
+    "e2e3",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/pppp1ppp/2n2n2/8/1b3B2/2N1P3/PPP2PPP/R2QKBNR w KQ - 1 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "e3",
+    "exd4",
+    "Qxd4",
+    "Nc6",
+    "Qe4+",
+    "Be7",
+    "Bb5",
+    "Nf6",
+    "Qf3",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "e2e3",
+    "e5d4",
+    "d1d4",
+    "b8c6",
+    "d4e4",
+    "f8e7",
+    "f1b5",
+    "g8f6",
+    "e4f3",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/ppppbppp/2n2n2/1B6/8/4PQ2/PPP2PPP/RNB1K1NR w KQ - 7 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "e3",
+     "line_move_uci": "e2e3",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "Nf3",
+    "e4",
+    "Ne5",
+    "d6",
+    "Nc4",
+    "d5",
+    "Ne5",
+    "f6",
+    "Ng4",
+    "Bxg4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "g1f3",
+    "e5e4",
+    "f3e5",
+    "d7d6",
+    "e5c4",
+    "d6d5",
+    "c4e5",
+    "f7f6",
+    "e5g4",
+    "c8g4"
+   ],
+   "fen": "rn1qkbnr/ppp3pp/5p2/3p4/3Pp1b1/8/PPP1PPPP/RNBQKB1R w KQkq - 0 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "e4",
+     "line_move_uci": "e5e4",
+     "his_moves": [
+      {
+       "move_san": "f5",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "Nf3",
+    "e4",
+    "Nfd2",
+    "d5",
+    "e3",
+    "Nf6",
+    "c4",
+    "c6",
+    "Nc3",
+    "Bd6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "g1f3",
+    "e5e4",
+    "f3d2",
+    "d7d5",
+    "e2e3",
+    "g8f6",
+    "c2c4",
+    "c7c6",
+    "b1c3",
+    "f8d6"
+   ],
+   "fen": "rnbqk2r/pp3ppp/2pb1n2/3p4/2PPp3/2N1P3/PP1N1PPP/R1BQKB1R w KQkq - 2 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "e4",
+     "line_move_uci": "e5e4",
+     "his_moves": [
+      {
+       "move_san": "f5",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 24,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "d5",
+    "Nf6",
+    "c4",
+    "Bb4+",
+    "Bd2",
+    "Bxd2+",
+    "Qxd2",
+    "d6",
+    "Nc3",
+    "O-O"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4d5",
+    "g8f6",
+    "c2c4",
+    "f8b4",
+    "c1d2",
+    "b4d2",
+    "d1d2",
+    "d7d6",
+    "b1c3",
+    "e8g8"
+   ],
+   "fen": "rnbq1rk1/ppp2ppp/3p1n2/3Pp3/2P5/2N5/PP1QPPPP/R3KBNR w KQ - 2 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "d5",
+     "line_move_uci": "d4d5",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 25,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "e5",
+    "d5",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "Bd2",
+    "O-O",
+    "e4",
+    "Bxc3",
+    "Bxc3",
+    "Nxe4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4d5",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "c1d2",
+    "e8g8",
+    "e2e4",
+    "b4c3",
+    "d2c3",
+    "f6e4"
+   ],
+   "fen": "rnbq1rk1/pppp1ppp/8/3Pp3/4n3/2B5/PPP2PPP/R2QKBNR w KQ - 0 7",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 538,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "d5",
+     "line_move_uci": "d4d5",
+     "his_moves": [
+      {
+       "move_san": "dxe5",
+       "lines": 11
+      },
+      {
+       "move_san": "f4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 26,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 16,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Nc3",
+    "Bb4",
+    "Rb1",
+    "Qa3",
+    "Rb3",
+    "Qa5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "b1c3",
+    "f8b4",
+    "a1b1",
+    "b2a3",
+    "b1b3",
+    "a3a5"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/q3P3/1b6/1RN2N2/P1PBPPPP/3QKB1R w Kkq - 6 9",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 27,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Nc3",
+    "Bb4",
+    "Rb1",
+    "Qa3",
+    "Nb5",
+    "Bxd2+",
+    "Qxd2",
+    "Qxa2"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "b1c3",
+    "f8b4",
+    "a1b1",
+    "b2a3",
+    "c3b5",
+    "b4d2",
+    "d1d2",
+    "a3a2"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/1N2P3/8/5N2/q1PQPPPP/1R2KB1R w Kkq - 0 10",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 28,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 16,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Nc3",
+    "Bb4",
+    "Rb1",
+    "Qa3",
+    "Nd5",
+    "Ba5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "b1c3",
+    "f8b4",
+    "a1b1",
+    "b2a3",
+    "c3d5",
+    "b4a5"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/b2NP3/8/q4N2/P1PBPPPP/1R1QKB1R w Kkq - 6 9",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 29,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Nc3",
+    "Bb4",
+    "Nd5",
+    "Bxd2+",
+    "Nxd2",
+    "Nb4",
+    "Nxb4",
+    "Qxb4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "b1c3",
+    "f8b4",
+    "c3d5",
+    "b4d2",
+    "f3d2",
+    "c6b4",
+    "d5b4",
+    "b2b4"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/8/4P3/1q6/8/P1PNPPPP/R2QKB1R w KQkq - 0 10",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 30,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 22,
+   "moves_san": [
+    "d4",
+    "e5",
+    "dxe5",
+    "Nc6",
+    "Nf3",
+    "Qe7",
+    "Bf4",
+    "Qb4+",
+    "Bd2",
+    "Qxb2",
+    "Nc3",
+    "Bb4",
+    "Nd5",
+    "Bxd2+",
+    "Nxd2",
+    "Nb4",
+    "Nxc7+",
+    "Kd8",
+    "Nxa8",
+    "Nxc2+",
+    "Qxc2",
+    "Qxc2"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "e7e5",
+    "d4e5",
+    "b8c6",
+    "g1f3",
+    "d8e7",
+    "c1f4",
+    "e7b4",
+    "f4d2",
+    "b4b2",
+    "b1c3",
+    "f8b4",
+    "c3d5",
+    "b4d2",
+    "f3d2",
+    "c6b4",
+    "d5c7",
+    "e8d8",
+    "c7a8",
+    "b4c2",
+    "d1c2",
+    "b2c2"
+   ],
+   "fen": "N1bk2nr/pp1p1ppp/8/4P3/8/8/P1qNPPPP/R3KB1R w KQ - 0 12",
+   "name": "Englund Gambit",
+   "name_ar": "غامبيت إنغلوند",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 536,
+    "his_line_name": "Englund Gambit",
+    "his_family": "Englund Gambit",
+    "his_eco": "A40",
+    "his_line_moves": "1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Qd5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1100 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 33,
+  "course_slug": "caro-kann-defense-fdb7a9",
+  "course_id": "7eb7452d-375f-4185-a096-0c05ea265e32",
+  "course_url": "https://www.chessigma.com/openings/caro-kann-defense-fdb7a9",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "caro-kann-defense-fdb7a9",
+  "order": 33,
+  "name": "Caro-Kann Defense",
+  "name_ar": "دفاع كارو-كان",
+  "side": "black",
+  "side_ar": "الأسود",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "B10",
+   "B12",
+   "B13",
+   "B14",
+   "B15",
+   "B18"
+  ],
+  "step_count": 21,
+  "line_step_count": 21,
+  "section_count": 9
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Advance",
+   "title_ar": "التقدم",
+   "step_from": 1,
+   "step_to": 8,
+   "step_count": 8
+  },
+  {
+   "index": 1,
+   "title": "Classical Variation",
+   "title_ar": "التنويعة الكلاسيكية",
+   "step_from": 9,
+   "step_to": 9,
+   "step_count": 1
+  },
+  {
+   "index": 2,
+   "title": "Tartakower Variation",
+   "title_ar": "تنويعة تارتاكاور",
+   "step_from": 10,
+   "step_to": 10,
+   "step_count": 1
+  },
+  {
+   "index": 3,
+   "title": "Modern Variation",
+   "title_ar": "التنويعة الحديثة",
+   "step_from": 11,
+   "step_to": 11,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "Panov Attack",
+   "title_ar": "هجوم بانون",
+   "step_from": 12,
+   "step_to": 13,
+   "step_count": 2
+  },
+  {
+   "index": 5,
+   "title": "Exchange Variation",
+   "title_ar": "تنويعة التبديل",
+   "step_from": 14,
+   "step_to": 16,
+   "step_count": 3
+  },
+  {
+   "index": 6,
+   "title": "Fantasy Variation",
+   "title_ar": "التنويعة الخيالية",
+   "step_from": 17,
+   "step_to": 18,
+   "step_count": 2
+  },
+  {
+   "index": 7,
+   "title": "Caro-Kann Defense",
+   "title_ar": "دفاع كارو-كان",
+   "step_from": 19,
+   "step_to": 20,
+   "step_count": 2
+  },
+  {
+   "index": 8,
+   "title": "Goldman Variation",
+   "title_ar": "تنويعة غولدمان",
+   "step_from": 21,
+   "step_to": 21,
+   "step_count": 1
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "c5",
+    "c3",
+    "Nc6",
+    "Nf3",
+    "Bg4",
+    "Be2",
+    "e6",
+    "O-O",
+    "Nge7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c6c5",
+    "c2c3",
+    "b8c6",
+    "g1f3",
+    "c8g4",
+    "f1e2",
+    "e7e6",
+    "e1g1",
+    "g8e7"
+   ],
+   "fen": "r2qkb1r/pp2nppp/2n1p3/2ppP3/3P2b1/2P2N2/PP2BPPP/RNBQ1RK1 w kq - 2 8",
+   "name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+   "name_ar": "دفاع كارو-كان: التقدم، دفاع بوتفينيك-كارلس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 52737,
+    "his_line_name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Bg4",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Be2",
+     "line_move_uci": "f1e2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "c5",
+    "dxc5",
+    "Nc6",
+    "Nf3",
+    "Bg4",
+    "Bf4",
+    "e6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c6c5",
+    "d4c5",
+    "b8c6",
+    "g1f3",
+    "c8g4",
+    "c1f4",
+    "e7e6"
+   ],
+   "fen": "r2qkbnr/pp3ppp/2n1p3/2PpP3/5Bb1/5N2/PPP2PPP/RN1QKB1R w KQkq - 0 7",
+   "name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+   "name_ar": "دفاع كارو-كان: التقدم، دفاع بوتفينيك-كارلس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 52755,
+    "his_line_name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 c5 4.dxc5 Nc6 5.Nf3 Bg4",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Bf4",
+     "line_move_uci": "c1f4",
+     "his_moves": [
+      {
+       "move_san": "Bb5",
+       "lines": 5
+      },
+      {
+       "move_san": "c3",
+       "lines": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 9,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "c5",
+    "dxc5",
+    "e6",
+    "Be3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c6c5",
+    "d4c5",
+    "e7e6",
+    "c1e3"
+   ],
+   "fen": "rnbqkbnr/pp3ppp/4p3/2PpP3/8/4B3/PPP2PPP/RN1QKBNR b KQkq - 1 5",
+   "name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+   "name_ar": "دفاع كارو-كان: التقدم، دفاع بوتفينيك-كارلس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 52780,
+    "his_line_name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 c5 4.dxc5 e6 5.Be3",
+    "branch": null
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "c5",
+    "Nf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c6c5",
+    "g1f3"
+   ],
+   "fen": "rnbqkbnr/pp2pppp/8/2ppP3/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq - 1 4",
+   "name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+   "name_ar": "دفاع كارو-كان: التقدم، دفاع بوتفينيك-كارلس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 52792,
+    "his_line_name": "Caro-Kann Defense: Advance, Botvinnik-Carls Defense",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 c5 4.Nf3",
+    "branch": null
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "Bf5",
+    "Nf3",
+    "e6",
+    "Be2",
+    "c5",
+    "O-O",
+    "Nc6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c8f5",
+    "g1f3",
+    "e7e6",
+    "f1e2",
+    "c6c5",
+    "e1g1",
+    "b8c6"
+   ],
+   "fen": "r2qkbnr/pp3ppp/2n1p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQ1RK1 w kq - 2 7",
+   "name": "Caro-Kann Defense: Advance, Short Variation with 4.Nf3",
+   "name_ar": "دفاع كارو-كان: التقدم، تنويعة شورت مع 4.Nf3",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 52960,
+    "his_line_name": "Caro-Kann Defense: Advance, Short Variation with 4.Nf3",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 c5 6.O-O Nc6",
+    "branch": null
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "Bf5",
+    "h4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c8f5",
+    "h2h4"
+   ],
+   "fen": "rn1qkbnr/pp2pppp/2p5/3pPb2/3P3P/8/PPP2PP1/RNBQKBNR b KQkq - 0 4",
+   "name": "Caro-Kann Defense: Advance, Tal Variation",
+   "name_ar": "دفاع كارو-كان: التقدم، تنويعة تال",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 252,
+    "his_line_name": "Caro-Kann Defense: Advance, Tal Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.h4",
+    "branch": null
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "Bf5",
+    "c4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c8f5",
+    "c2c4"
+   ],
+   "fen": "rn1qkbnr/pp2pppp/2p5/3pPb2/2PP4/8/PP3PPP/RNBQKBNR b KQkq - 0 4",
+   "name": "Caro-Kann Defense: Advance Variation",
+   "name_ar": "دفاع كارو-كان: تنويعة التقدم",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 52866,
+    "his_line_name": "Caro-Kann Defense: Advance Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.c4",
+    "branch": null
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "e5",
+    "Bf5",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c8f5",
+    "b1c3"
+   ],
+   "fen": "rn1qkbnr/pp2pppp/2p5/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR b KQkq - 2 4",
+   "name": "Caro-Kann Defense: Advance, Van der Wiel Attack",
+   "name_ar": "دفاع كارو-كان: التقدم، هجوم فان دير فيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 253,
+    "his_line_name": "Caro-Kann Defense: Advance, Van der Wiel Attack",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nc3",
+    "branch": null
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "Nc3",
+    "dxe4",
+    "Nxe4",
+    "Bf5",
+    "Ng3",
+    "Bg6",
+    "h4",
+    "h6",
+    "h5",
+    "Bh7",
+    "Nf3",
+    "Nd7",
+    "Bd3",
+    "Bxd3",
+    "Qxd3",
+    "e6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "b1c3",
+    "d5e4",
+    "c3e4",
+    "c8f5",
+    "e4g3",
+    "f5g6",
+    "h2h4",
+    "h7h6",
+    "h4h5",
+    "g6h7",
+    "g1f3",
+    "b8d7",
+    "f1d3",
+    "h7d3",
+    "d1d3",
+    "e7e6"
+   ],
+   "fen": "r2qkbnr/pp1n1pp1/2p1p2p/7P/3P4/3Q1NN1/PPP2PP1/R1B1K2R w KQkq - 0 11",
+   "name": "Caro-Kann Defense: Classical Variation",
+   "name_ar": "دفاع كارو-كان: التنويعة الكلاسيكية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 52160,
+    "his_line_name": "Caro-Kann Defense: Classical Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B18",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6 6.h4 h6 7.h5 Bh7 8.Nf3",
+    "branch": {
+     "ply": 15,
+     "line_move_san": "Nd7",
+     "line_move_uci": "b8d7",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "Nc3",
+    "dxe4",
+    "Nxe4",
+    "Nf6",
+    "Nxf6+",
+    "exf6",
+    "Nf3",
+    "Bd6",
+    "Bd3",
+    "O-O",
+    "O-O",
+    "Re8",
+    "Be3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "b1c3",
+    "d5e4",
+    "c3e4",
+    "g8f6",
+    "e4f6",
+    "e7f6",
+    "g1f3",
+    "f8d6",
+    "f1d3",
+    "e8g8",
+    "e1g1",
+    "f8e8",
+    "c1e3"
+   ],
+   "fen": "rnbqr1k1/pp3ppp/2pb1p2/8/3P4/3BBN2/PPP2PPP/R2Q1RK1 b - - 7 9",
+   "name": "Caro-Kann Defense: Tartakower Variation",
+   "name_ar": "دفاع كارو-كان: تنويعة تارتاكاور",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 52202,
+    "his_line_name": "Caro-Kann Defense: Tartakower Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B15",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nf6 5.Nxf6+ exf6 6.Nf3 Bd6 7.Bd3 O-O 8.O-O",
+    "branch": {
+     "ply": 15,
+     "line_move_san": "Re8",
+     "line_move_uci": "f8e8",
+     "his_moves": [
+      {
+       "move_san": "Bg4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 5,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "Nd2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "b1d2"
+   ],
+   "fen": "rnbqkbnr/pp2pppp/2p5/3p4/3PP3/8/PPPN1PPP/R1BQKBNR b KQkq - 1 3",
+   "name": "Caro-Kann Defense: Modern Variation",
+   "name_ar": "دفاع كارو-كان: التنويعة الحديثة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 294,
+    "his_line_name": "Caro-Kann Defense: Modern Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.Nd2",
+    "branch": null
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "exd5",
+    "cxd5",
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4d5",
+    "c6d5",
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6"
+   ],
+   "fen": "rnbqkb1r/pp3ppp/4pn2/3p4/2PP4/2N5/PP3PPP/R1BQKBNR w KQkq - 0 6",
+   "name": "Caro-Kann Defense: Panov Attack",
+   "name_ar": "دفاع كارو-كان: هجوم بانون",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 295,
+    "his_line_name": "Caro-Kann Defense: Panov Attack",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B14",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Nf6 5.Nc3 e6",
+    "branch": null
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "exd5",
+    "cxd5",
+    "c4",
+    "Nf6",
+    "Nc3",
+    "g6",
+    "Qb3",
+    "Bg7",
+    "cxd5",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4d5",
+    "c6d5",
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "g7g6",
+    "d1b3",
+    "f8g7",
+    "c4d5",
+    "e8g8"
+   ],
+   "fen": "rnbq1rk1/pp2ppbp/5np1/3P4/3P4/1QN5/PP3PPP/R1B1KBNR w KQ - 1 8",
+   "name": "Caro-Kann Defense: Panov, Fianchetto Defense",
+   "name_ar": "دفاع كارو-كان: بانون، دفاع فيانكيتو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 4454,
+    "his_line_name": "Caro-Kann Defense: Panov, Fianchetto Defense",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B14",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Nf6 5.Nc3 g6 6.Qb3 Bg7 7.cxd5 O-O",
+    "branch": null
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 8,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "exd5",
+    "cxd5",
+    "Nf3",
+    "Nc6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4d5",
+    "c6d5",
+    "g1f3",
+    "b8c6"
+   ],
+   "fen": "r1bqkbnr/pp2pppp/2n5/3p4/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq - 2 5",
+   "name": "Caro-Kann Defense: Exchange Variation",
+   "name_ar": "دفاع كارو-كان: تنويعة التبديل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 52729,
+    "his_line_name": "Caro-Kann Defense: Exchange Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B13",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.Nf3 Nc6",
+    "branch": null
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 8,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "exd5",
+    "cxd5",
+    "Nf3",
+    "g6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4d5",
+    "c6d5",
+    "g1f3",
+    "g7g6"
+   ],
+   "fen": "rnbqkbnr/pp2pp1p/6p1/3p4/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
+   "name": "Caro-Kann Defense: Exchange Variation",
+   "name_ar": "دفاع كارو-كان: تنويعة التبديل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 4468,
+    "his_line_name": "Caro-Kann Defense: Exchange Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B13",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.Nf3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "g6",
+     "line_move_uci": "g7g6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 3
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 8,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "exd5",
+    "cxd5",
+    "Bd3",
+    "Nc6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4d5",
+    "c6d5",
+    "f1d3",
+    "b8c6"
+   ],
+   "fen": "r1bqkbnr/pp2pppp/2n5/3p4/3P4/3B4/PPP2PPP/RNBQK1NR w KQkq - 2 5",
+   "name": "Caro-Kann Defense: Exchange Variation",
+   "name_ar": "دفاع كارو-كان: تنويعة التبديل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 4459,
+    "his_line_name": "Caro-Kann Defense: Exchange Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B13",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.Bd3 Nc6",
+    "branch": null
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "f3",
+    "g6",
+    "Nc3",
+    "Bg7",
+    "Be3",
+    "Qb6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "g7g6",
+    "b1c3",
+    "f8g7",
+    "c1e3",
+    "d8b6"
+   ],
+   "fen": "rnb1k1nr/pp2ppbp/1qp3p1/3p4/3PP3/2N1BP2/PPP3PP/R2QKBNR w KQkq - 4 6",
+   "name": "Caro-Kann Defense: Fantasy Variation",
+   "name_ar": "دفاع كارو-كان: التنويعة الخيالية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 53071,
+    "his_line_name": "Caro-Kann Defense: Fantasy Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.f3 g6 4.Nc3 Bg7 5.Be3 Qb6",
+    "branch": null
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "c6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "fxe4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "f3e4"
+   ],
+   "fen": "rnbqkbnr/pp2pppp/2p5/8/3PP3/8/PPP3PP/RNBQKBNR b KQkq - 0 4",
+   "name": "Caro-Kann Defense: Fantasy Variation",
+   "name_ar": "دفاع كارو-كان: التنويعة الخيالية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 4502,
+    "his_line_name": "Caro-Kann Defense: Fantasy Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B12",
+    "his_line_moves": "1.e4 c6 2.d4 d5 3.f3 dxe4 4.fxe4",
+    "branch": null
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "c6",
+    "Nf3",
+    "d5",
+    "Nc3",
+    "Bg4",
+    "h3",
+    "Bxf3",
+    "Qxf3",
+    "e6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "g1f3",
+    "d7d5",
+    "b1c3",
+    "c8g4",
+    "h2h3",
+    "g4f3",
+    "d1f3",
+    "e7e6"
+   ],
+   "fen": "rn1qkbnr/pp3ppp/2p1p3/3p4/4P3/2N2Q1P/PPPP1PP1/R1B1KB1R w KQkq - 0 6",
+   "name": "Caro-Kann Defense",
+   "name_ar": "دفاع كارو-كان",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 4516,
+    "his_line_name": "Caro-Kann Defense",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B10",
+    "his_line_moves": "1.e4 c6 2.Nf3 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "exd5",
+       "lines": 15
+      },
+      {
+       "move_san": "d3",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 8,
+   "moves_san": [
+    "e4",
+    "c6",
+    "Nf3",
+    "d5",
+    "Nc3",
+    "a6",
+    "d4",
+    "Bg4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "g1f3",
+    "d7d5",
+    "b1c3",
+    "a7a6",
+    "d2d4",
+    "c8g4"
+   ],
+   "fen": "rn1qkbnr/1p2pppp/p1p5/3p4/3PP1b1/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 1 5",
+   "name": "Caro-Kann Defense",
+   "name_ar": "دفاع كارو-كان",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 4516,
+    "his_line_name": "Caro-Kann Defense",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B10",
+    "his_line_moves": "1.e4 c6 2.Nf3 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "exd5",
+       "lines": 15
+      },
+      {
+       "move_san": "d3",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 8,
+   "plies": 5,
+   "moves_san": [
+    "e4",
+    "c6",
+    "Nc3",
+    "d5",
+    "Qf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "c7c6",
+    "b1c3",
+    "d7d5",
+    "d1f3"
+   ],
+   "fen": "rnbqkbnr/pp2pppp/2p5/3p4/4P3/2N2Q2/PPPP1PPP/R1B1KBNR b KQkq - 1 3",
+   "name": "Caro-Kann Defense: Goldman Variation",
+   "name_ar": "دفاع كارو-كان: تنويعة غولدمان",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 274,
+    "his_line_name": "Caro-Kann Defense: Goldman Variation",
+    "his_family": "Caro-Kann Defense",
+    "his_eco": "B10",
+    "his_line_moves": "1.e4 c6 2.Nc3 d5 3.Qf3",
+    "branch": null
+   }
+  }
+ ]
+}

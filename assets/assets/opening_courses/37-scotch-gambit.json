@@ -1,0 +1,383 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 37,
+  "course_slug": "scotch-gambit-38fb7c",
+  "course_id": "50f5e803-1a69-4919-bb99-47a99750ab4b",
+  "course_url": "https://www.chessigma.com/openings/scotch-gambit-38fb7c",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "scotch-gambit-38fb7c",
+  "order": 37,
+  "name": "Scotch Gambit",
+  "name_ar": "الغامبيت الإسكتلندي",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "C45"
+  ],
+  "step_count": 5,
+  "line_step_count": 5,
+  "section_count": 4
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Scotch Game",
+   "title_ar": "الافتتاح الإسكتلندي",
+   "step_from": 1,
+   "step_to": 1,
+   "step_count": 1
+  },
+  {
+   "index": 1,
+   "title": "Schmidt Variation",
+   "title_ar": "تنويعة شميدت",
+   "step_from": 2,
+   "step_to": 2,
+   "step_count": 1
+  },
+  {
+   "index": 2,
+   "title": "Classical Variation",
+   "title_ar": "التنويعة الكلاسيكية",
+   "step_from": 3,
+   "step_to": 3,
+   "step_count": 1
+  },
+  {
+   "index": 3,
+   "title": "Scotch Game",
+   "title_ar": "الافتتاح الإسكتلندي",
+   "step_from": 4,
+   "step_to": 5,
+   "step_count": 2
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Ng5",
+    "h6",
+    "Nxf7",
+    "Kxf7",
+    "Bc4+",
+    "Ke8",
+    "Qh5+",
+    "Ke7",
+    "Qf7+",
+    "Kd6",
+    "e5+",
+    "Nxe5",
+    "Qd5+",
+    "Ke7",
+    "Qxe5#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3g5",
+    "h7h6",
+    "g5f7",
+    "e8f7",
+    "f1c4",
+    "f7e8",
+    "d1h5",
+    "e8e7",
+    "h5f7",
+    "e7d6",
+    "e4e5",
+    "c6e5",
+    "f7d5",
+    "d6e7",
+    "d5e5"
+   ],
+   "fen": "r1bq1bnr/ppppk1p1/7p/4Q3/2Bp4/8/PPP2PPP/RNB1K2R b KQ - 0 11",
+   "name": "Scotch Game",
+   "name_ar": "الافتتاح الإسكتلندي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3485,
+    "his_line_name": "Scotch Game",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Ng5",
+     "line_move_uci": "f3g5",
+     "his_moves": [
+      {
+       "move_san": "Nxd4",
+       "lines": 242
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 48
+      },
+      {
+       "move_san": "c3",
+       "lines": 40
+      },
+      {
+       "move_san": "Bb5",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Nxd4",
+    "Nf6",
+    "Nc3",
+    "Nxd4",
+    "Qxd4",
+    "d6",
+    "Bg5",
+    "Be7",
+    "O-O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3d4",
+    "g8f6",
+    "b1c3",
+    "c6d4",
+    "d1d4",
+    "d7d6",
+    "c1g5",
+    "f8e7",
+    "e1c1"
+   ],
+   "fen": "r1bqk2r/ppp1bppp/3p1n2/6B1/3QP3/2N5/PPP2PPP/2KR1B1R b kq - 3 8",
+   "name": "Scotch Game: Schmidt Variation",
+   "name_ar": "الافتتاح الإسكتلندي: تنويعة شميدت",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1946,
+    "his_line_name": "Scotch Game: Schmidt Variation",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "Nxc6",
+       "lines": 82
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Nxd4",
+    "Bc5",
+    "Be3",
+    "Qf6",
+    "c3",
+    "Nge7",
+    "Bc4",
+    "Ne5",
+    "Bb3",
+    "O-O",
+    "Nd2",
+    "d6",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3d4",
+    "f8c5",
+    "c1e3",
+    "d8f6",
+    "c2c3",
+    "g8e7",
+    "f1c4",
+    "c6e5",
+    "c4b3",
+    "e8g8",
+    "b1d2",
+    "d7d6",
+    "e1g1"
+   ],
+   "fen": "r1b2rk1/ppp1nppp/3p1q2/2b1n3/3NP3/1BP1B3/PP1N1PPP/R2Q1RK1 b - - 1 10",
+   "name": "Scotch Game: Classical Variation",
+   "name_ar": "الافتتاح الإسكتلندي: التنويعة الكلاسيكية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 55257,
+    "his_line_name": "Scotch Game: Classical Variation",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5",
+    "branch": {
+     "ply": 14,
+     "line_move_san": "Bb3",
+     "line_move_uci": "c4b3",
+     "his_moves": [
+      {
+       "move_san": "Be2",
+       "lines": 8
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Nxd4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3d4"
+   ],
+   "fen": "r1bqkbnr/pppp1ppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+   "name": "Scotch Game",
+   "name_ar": "الافتتاح الإسكتلندي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 1930,
+    "his_line_name": "Scotch Game",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4",
+    "branch": null
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "Nf6",
+    "dxe5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "g8f6",
+    "d4e5"
+   ],
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/4P3/4P3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+   "name": "Scotch Game",
+   "name_ar": "الافتتاح الإسكتلندي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1929,
+    "his_line_name": "Scotch Game",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 333
+      },
+      {
+       "move_san": "d6",
+       "lines": 2
+      },
+      {
+       "move_san": "Nxd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

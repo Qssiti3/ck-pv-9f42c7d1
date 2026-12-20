@@ -1,0 +1,2905 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 25,
+  "course_slug": "open-game",
+  "course_id": "8054ab8c-5c34-49a6-ad9a-99a752c017fd",
+  "course_url": "https://www.chessigma.com/openings/open-game",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "open-game",
+  "order": 25,
+  "name": "The Open Game",
+  "name_ar": "اللعبة المفتوحة",
+  "side": "black",
+  "side_ar": "الأسود",
+  "eco_catalogue": "C44",
+  "eco_his_book": [
+   "C20",
+   "C22",
+   "C23",
+   "C24",
+   "C25",
+   "C36",
+   "C44",
+   "C45",
+   "C47",
+   "C55",
+   "C57",
+   "C65",
+   "C67"
+  ],
+  "step_count": 41,
+  "line_step_count": 40,
+  "section_count": 20
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Knight Attack, Fritz Variation",
+   "title_ar": "هجوم الفرس، تنويعة فريتز",
+   "step_from": 1,
+   "step_to": 7,
+   "step_count": 7
+  },
+  {
+   "index": 1,
+   "title": "Berlin Defense",
+   "title_ar": "دفاع برلين",
+   "step_from": 8,
+   "step_to": 8,
+   "step_count": 1
+  },
+  {
+   "index": 2,
+   "title": "Max Lange Defense",
+   "title_ar": "دفاع ماكس لانغه",
+   "step_from": 9,
+   "step_to": 10,
+   "step_count": 2
+  },
+  {
+   "index": 3,
+   "title": "Ponziani Opening",
+   "title_ar": "افتتاح بونزياتي",
+   "step_from": 11,
+   "step_to": 11,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "Malaniuk Variation",
+   "title_ar": "تنويعة مالانيوك",
+   "step_from": 12,
+   "step_to": 13,
+   "step_count": 2
+  },
+  {
+   "index": 5,
+   "title": "Scotch Variation Accepted",
+   "title_ar": "التنويعة الإسكتلندية المقبولة",
+   "step_from": 14,
+   "step_to": 14,
+   "step_count": 1
+  },
+  {
+   "index": 6,
+   "title": "Italian Variation",
+   "title_ar": "التنويعة الإيطالية",
+   "step_from": 15,
+   "step_to": 18,
+   "step_count": 4
+  },
+  {
+   "index": 7,
+   "title": "Four Knights Game",
+   "title_ar": "لعبة الفرسان الأربعة",
+   "step_from": 19,
+   "step_to": 19,
+   "step_count": 1
+  },
+  {
+   "index": 8,
+   "title": "Berlin Defense",
+   "title_ar": "دفاع برلين",
+   "step_from": 20,
+   "step_to": 20,
+   "step_count": 1
+  },
+  {
+   "index": 9,
+   "title": "Two Knights, Modern Bishop's Opening",
+   "title_ar": "الفرسان الاثنان، افتتاح الفيل الحديث",
+   "step_from": 21,
+   "step_to": 21,
+   "step_count": 1
+  },
+  {
+   "index": 10,
+   "title": "King's Pawn Opening",
+   "title_ar": "افتتاح بيدق الملك",
+   "step_from": 22,
+   "step_to": 24,
+   "step_count": 3
+  },
+  {
+   "index": 11,
+   "title": "Bishop's Opening",
+   "title_ar": "افتتاح الفيل",
+   "step_from": 25,
+   "step_to": 25,
+   "step_count": 1
+  },
+  {
+   "index": 12,
+   "title": "King's Pawn Opening",
+   "title_ar": "افتتاح بيدق الملك",
+   "step_from": 26,
+   "step_to": 26,
+   "step_count": 1
+  },
+  {
+   "index": 13,
+   "title": "Malaniuk Variation",
+   "title_ar": "تنويعة مالانيوك",
+   "step_from": 27,
+   "step_to": 28,
+   "step_count": 2
+  },
+  {
+   "index": 14,
+   "title": "Berlin",
+   "title_ar": "برلين",
+   "step_from": 29,
+   "step_to": 32,
+   "step_count": 4
+  },
+  {
+   "index": 15,
+   "title": "Paulsen, Berger Variation",
+   "title_ar": "بولسن، تنويعة بيرغر",
+   "step_from": 33,
+   "step_to": 33,
+   "step_count": 1
+  },
+  {
+   "index": 16,
+   "title": "Modern, Abbazia Defense",
+   "title_ar": "الحديث، دفاع أباتسيا",
+   "step_from": 34,
+   "step_to": 34,
+   "step_count": 1
+  },
+  {
+   "index": 17,
+   "title": "Scotch Gambit, Dubois Réti, Advance Variation",
+   "title_ar": "غامبيت إسكتلندي، دوبوا ريتي، تنويعة التقدم",
+   "step_from": 35,
+   "step_to": 35,
+   "step_count": 1
+  },
+  {
+   "index": 18,
+   "title": "King's Pawn Opening",
+   "title_ar": "افتتاح بيدق الملك",
+   "step_from": 36,
+   "step_to": 36,
+   "step_count": 1
+  },
+  {
+   "index": 19,
+   "title": "Traxler",
+   "title_ar": "تراكسلر",
+   "step_from": 37,
+   "step_to": 41,
+   "step_count": 5
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nd4",
+    "d6",
+    "Qxd6",
+    "Nxf7",
+    "Qc6",
+    "Nxh8",
+    "Qxg2",
+    "Rf1",
+    "Qe4+",
+    "Qe2",
+    "Nxe2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "d5d6",
+    "d8d6",
+    "g5f7",
+    "d6c6",
+    "f7h8",
+    "c6g2",
+    "h1f1",
+    "g2e4",
+    "d1e2",
+    "d4e2"
+   ],
+   "fen": "r1b1kb1N/ppp3pp/5n2/4p3/2B1q3/8/PPPPnP1P/RNB1KR2 w Qq - 0 11",
+   "name": "Italian Game: Knight Attack, Fritz Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، تنويعة فريتز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 929,
+    "his_line_name": "Italian Game: Knight Attack, Fritz Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "d6",
+     "line_move_uci": "d5d6",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nd4",
+    "c3",
+    "b5",
+    "cxd4",
+    "bxc4",
+    "dxe5",
+    "Qxd5",
+    "exf6",
+    "Qxg5",
+    "fxg7",
+    "Bxg7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "c2c3",
+    "b7b5",
+    "c3d4",
+    "b5c4",
+    "d4e5",
+    "d8d5",
+    "e5f6",
+    "d5g5",
+    "f6g7",
+    "f8g7"
+   ],
+   "fen": "r1b1k2r/p1p2pbp/8/6q1/2p5/8/PP1P1PPP/RNBQK2R w KQkq - 0 11",
+   "name": "Italian Game: Knight Attack, Fritz Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، تنويعة فريتز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11272,
+    "his_line_name": "Italian Game: Knight Attack, Fritz Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "cxd4",
+     "line_move_uci": "c3d4",
+     "his_moves": [
+      {
+       "move_san": "Bf1",
+       "lines": 13
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nd4",
+    "c3",
+    "b5",
+    "cxd4",
+    "bxc4",
+    "dxe5",
+    "Qxd5",
+    "O-O",
+    "Bb7",
+    "Nf3",
+    "Nd7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "c2c3",
+    "b7b5",
+    "c3d4",
+    "b5c4",
+    "d4e5",
+    "d8d5",
+    "e1g1",
+    "c8b7",
+    "g5f3",
+    "f6d7"
+   ],
+   "fen": "r3kb1r/pbpn1ppp/8/3qP3/2p5/5N2/PP1P1PPP/RNBQ1RK1 w kq - 4 11",
+   "name": "Italian Game: Knight Attack, Fritz Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، تنويعة فريتز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11272,
+    "his_line_name": "Italian Game: Knight Attack, Fritz Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "cxd4",
+     "line_move_uci": "c3d4",
+     "his_moves": [
+      {
+       "move_san": "Bf1",
+       "lines": 13
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nd4",
+    "c3",
+    "b5",
+    "Bf1",
+    "Nxd5",
+    "cxd4",
+    "Qxg5",
+    "Bxb5+",
+    "Kd8",
+    "O-O",
+    "Bb7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "c2c3",
+    "b7b5",
+    "c4f1",
+    "f6d5",
+    "c3d4",
+    "d8g5",
+    "f1b5",
+    "e8d8",
+    "e1g1",
+    "c8b7"
+   ],
+   "fen": "r2k1b1r/pbp2ppp/8/1B1np1q1/3P4/8/PP1P1PPP/RNBQ1RK1 w - - 3 11",
+   "name": "Italian Game: Knight Attack, Fritz Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، تنويعة فريتز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 58463,
+    "his_line_name": "Italian Game: Knight Attack, Fritz Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5 7.Bf1 Nxd5 8.cxd4 Qxg5 9.Bxb5+ Kd8",
+    "branch": {
+     "ply": 18,
+     "line_move_san": "O-O",
+     "line_move_uci": "e1g1",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nd4",
+    "d6",
+    "Qxd6",
+    "Nxf7",
+    "Qc6",
+    "Nxh8",
+    "Qxg2",
+    "Rf1",
+    "Qe4+",
+    "Be2",
+    "Nf3#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "d5d6",
+    "d8d6",
+    "g5f7",
+    "d6c6",
+    "f7h8",
+    "c6g2",
+    "h1f1",
+    "g2e4",
+    "c4e2",
+    "d4f3"
+   ],
+   "fen": "r1b1kb1N/ppp3pp/5n2/4p3/4q3/5n2/PPPPBP1P/RNBQKR2 w Qq - 4 11",
+   "name": "Italian Game: Knight Attack, Fritz Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، تنويعة فريتز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 929,
+    "his_line_name": "Italian Game: Knight Attack, Fritz Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "d6",
+     "line_move_uci": "d5d6",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 16,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nd4",
+    "d6",
+    "Qxd6",
+    "Bxf7+",
+    "Ke7",
+    "O-O",
+    "h6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "d5d6",
+    "d8d6",
+    "c4f7",
+    "e8e7",
+    "e1g1",
+    "h7h6"
+   ],
+   "fen": "r1b2b1r/ppp1kBp1/3q1n1p/4p1N1/3n4/8/PPPP1PPP/RNBQ1RK1 w - - 0 9",
+   "name": "Italian Game: Knight Attack, Fritz Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، تنويعة فريتز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 929,
+    "his_line_name": "Italian Game: Knight Attack, Fritz Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "d6",
+     "line_move_uci": "d5d6",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "c6",
+    "Nf3",
+    "d5",
+    "exd5",
+    "cxd5",
+    "Bb3",
+    "Nc6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "c7c6",
+    "g1f3",
+    "d7d5",
+    "e4d5",
+    "c6d5",
+    "c4b3",
+    "b8c6"
+   ],
+   "fen": "r1bqkb1r/pp3ppp/2n2n2/3pp3/8/1B1P1N2/PPP2PPP/RNBQK2R w KQkq - 2 7",
+   "name": "Bishop's Opening: Berlin Defense",
+   "name_ar": "افتتاح الفيل: دفاع برلين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54769,
+    "his_line_name": "Bishop's Opening: Berlin Defense",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d3 c6 4.Nf3 d5",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "exd5",
+     "line_move_uci": "e4d5",
+     "his_moves": [
+      {
+       "move_san": "Bb3",
+       "lines": 19
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 27,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bb4",
+    "Ne2",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "O-O",
+    "Nxc3",
+    "bxc3",
+    "Bd6",
+    "a4",
+    "O-O",
+    "Ng3",
+    "Kh8",
+    "Ne4",
+    "f5",
+    "Nxd6",
+    "cxd6",
+    "f4",
+    "Qb6+",
+    "Rf2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8b4",
+    "g1e2",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "e1g1",
+    "d5c3",
+    "b2c3",
+    "b4d6",
+    "a2a4",
+    "e8g8",
+    "e2g3",
+    "g8h8",
+    "g3e4",
+    "f7f5",
+    "e4d6",
+    "c7d6",
+    "f2f4",
+    "d8b6",
+    "f1f2"
+   ],
+   "fen": "r1b2r1k/pp4pp/1qnp4/4pp2/P1B2P2/2PP4/2P2RPP/R1BQ2K1 b - - 2 14",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 29,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bb4",
+    "Ne2",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "O-O",
+    "Be6",
+    "Bxd5",
+    "Bxd5",
+    "f4",
+    "f6",
+    "fxe5",
+    "Nxe5",
+    "d4",
+    "Ng6",
+    "Nxd5",
+    "Qxd5",
+    "Nf4",
+    "Nxf4",
+    "Bxf4",
+    "O-O-O",
+    "c3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8b4",
+    "g1e2",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "e1g1",
+    "c8e6",
+    "c4d5",
+    "e6d5",
+    "f2f4",
+    "f7f6",
+    "f4e5",
+    "c6e5",
+    "d3d4",
+    "e5g6",
+    "c3d5",
+    "d8d5",
+    "e2f4",
+    "g6f4",
+    "c1f4",
+    "e8c8",
+    "c2c3"
+   ],
+   "fen": "2kr3r/ppp3pp/5p2/3q4/1b1P1B2/2P5/PP4PP/R2Q1RK1 b - - 0 15",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "c3",
+    "d5",
+    "exd5",
+    "Qxd5",
+    "d4",
+    "Bf5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "c2c3",
+    "d7d5",
+    "e4d5",
+    "d8d5",
+    "d2d4",
+    "c8f5"
+   ],
+   "fen": "r3kbnr/ppp2ppp/2n5/3qpb2/3P4/2P2N2/PP3PPP/RNBQKB1R w KQkq - 1 6",
+   "name": "Ponziani Opening",
+   "name_ar": "افتتاح بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 10195,
+    "his_line_name": "Ponziani Opening",
+    "his_family": "Ponziani Opening",
+    "his_eco": "C44",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.c3 d5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "exd5",
+     "line_move_uci": "e4d5",
+     "his_moves": [
+      {
+       "move_san": "Qa4",
+       "lines": 12
+      },
+      {
+       "move_san": "Bb5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 16,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Nxd4",
+    "Bb4+",
+    "c3",
+    "Bc5",
+    "Be3",
+    "Bb6",
+    "Nxc6",
+    "bxc6",
+    "Bxb6",
+    "axb6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3d4",
+    "f8b4",
+    "c2c3",
+    "b4c5",
+    "c1e3",
+    "c5b6",
+    "d4c6",
+    "b7c6",
+    "e3b6",
+    "a7b6"
+   ],
+   "fen": "r1bqk1nr/2pp1ppp/1pp5/8/4P3/2P5/PP3PPP/RN1QKB1R w KQkq - 0 9",
+   "name": "Scotch Game: Malaniuk Variation",
+   "name_ar": "الافتتاح الإسكتلندي: تنويعة مالانيوك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 55239,
+    "his_line_name": "Scotch Game: Malaniuk Variation",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Bb4+ 5.c3 Bc5 6.Be3 Bb6",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Nxc6",
+     "line_move_uci": "d4c6",
+     "his_moves": [
+      {
+       "move_san": "Nf5",
+       "lines": 9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 16,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Nxd4",
+    "Bb4+",
+    "c3",
+    "Bc5",
+    "Be3",
+    "Bb6",
+    "Bc4",
+    "Nf6",
+    "Nd2",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3d4",
+    "f8b4",
+    "c2c3",
+    "b4c5",
+    "c1e3",
+    "c5b6",
+    "f1c4",
+    "g8f6",
+    "b1d2",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/pppp1ppp/1bn2n2/8/2BNP3/2P1B3/PP1N1PPP/R2QK2R w KQ - 7 9",
+   "name": "Scotch Game: Malaniuk Variation",
+   "name_ar": "الافتتاح الإسكتلندي: تنويعة مالانيوك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 55239,
+    "his_line_name": "Scotch Game: Malaniuk Variation",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Bb4+ 5.c3 Bc5 6.Be3 Bb6",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Bc4",
+     "line_move_uci": "f1c4",
+     "his_moves": [
+      {
+       "move_san": "Nf5",
+       "lines": 9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "Nxd4",
+    "Bb4",
+    "Nxc6",
+    "bxc6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "f3d4",
+    "f8b4",
+    "d4c6",
+    "b7c6"
+   ],
+   "fen": "r1bqk2r/p1pp1ppp/2p2n2/8/1b2P3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 7",
+   "name": "Four Knights Game: Scotch Variation Accepted",
+   "name_ar": "لعبة الفرسان الأربعة: التنويعة الإسكتلندية المقبولة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 10076,
+    "his_line_name": "Four Knights Game: Scotch Variation Accepted",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4 exd4 5.Nxd4 Bb4 6.Nxc6 bxc6",
+    "branch": null
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Bc4",
+    "Nxe4",
+    "Nxe4",
+    "d5",
+    "Bxd5",
+    "Qxd5",
+    "Nc3",
+    "Qd6",
+    "d3",
+    "Bg4",
+    "O-O",
+    "O-O-O",
+    "h3",
+    "Bh5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f1c4",
+    "f6e4",
+    "c3e4",
+    "d7d5",
+    "c4d5",
+    "d8d5",
+    "e4c3",
+    "d5d6",
+    "d2d3",
+    "c8g4",
+    "e1g1",
+    "e8c8",
+    "h2h3",
+    "g4h5"
+   ],
+   "fen": "2kr1b1r/ppp2ppp/2nq4/4p2b/8/2NP1N1P/PPP2PP1/R1BQ1RK1 w - - 1 11",
+   "name": "Four Knights Game: Italian Variation",
+   "name_ar": "لعبة الفرسان الأربعة: التنويعة الإيطالية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 58209,
+    "his_line_name": "Four Knights Game: Italian Variation",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bc4 Nxe4 5.Nxe4 d5",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Bxd5",
+     "line_move_uci": "c4d5",
+     "his_moves": [
+      {
+       "move_san": "Bd3",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 22,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Bc4",
+    "Nxe4",
+    "Nxe4",
+    "d5",
+    "Bd3",
+    "dxe4",
+    "Bxe4",
+    "Bd6",
+    "O-O",
+    "O-O",
+    "d3",
+    "Bg4",
+    "h3",
+    "Bh5",
+    "Bg5",
+    "Bxf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f1c4",
+    "f6e4",
+    "c3e4",
+    "d7d5",
+    "c4d3",
+    "d5e4",
+    "d3e4",
+    "f8d6",
+    "e1g1",
+    "e8g8",
+    "d2d3",
+    "c8g4",
+    "h2h3",
+    "g4h5",
+    "c1g5",
+    "h5f3"
+   ],
+   "fen": "r2q1rk1/ppp2ppp/2nb4/4p1B1/4B3/3P1b1P/PPP2PP1/R2Q1RK1 w - - 0 12",
+   "name": "Four Knights Game: Italian Variation",
+   "name_ar": "لعبة الفرسان الأربعة: التنويعة الإيطالية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 58213,
+    "his_line_name": "Four Knights Game: Italian Variation",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bc4 Nxe4 5.Nxe4 d5 6.Bd3 dxe4 7.Bxe4 Bd6",
+    "branch": {
+     "ply": 14,
+     "line_move_san": "O-O",
+     "line_move_uci": "e1g1",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 28,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Bc4",
+    "Nxe4",
+    "Nxe4",
+    "d5",
+    "Bb5",
+    "dxe4",
+    "Bxc6+",
+    "bxc6",
+    "Nxe5",
+    "Qg5",
+    "Nxc6",
+    "Qxg2",
+    "Rf1",
+    "Bg4",
+    "f3",
+    "Bxf3",
+    "Rxf3",
+    "exf3",
+    "d4",
+    "f2+",
+    "Ke2",
+    "f1=Q+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f1c4",
+    "f6e4",
+    "c3e4",
+    "d7d5",
+    "c4b5",
+    "d5e4",
+    "b5c6",
+    "b7c6",
+    "f3e5",
+    "d8g5",
+    "e5c6",
+    "g5g2",
+    "h1f1",
+    "c8g4",
+    "f2f3",
+    "g4f3",
+    "f1f3",
+    "e4f3",
+    "d2d4",
+    "f3f2",
+    "e1e2",
+    "f2f1q"
+   ],
+   "fen": "r3kb1r/p1p2ppp/2N5/8/3P4/8/PPP1K1qP/R1BQ1q2 w kq - 0 15",
+   "name": "Four Knights Game: Italian Variation",
+   "name_ar": "لعبة الفرسان الأربعة: التنويعة الإيطالية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 58209,
+    "his_line_name": "Four Knights Game: Italian Variation",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bc4 Nxe4 5.Nxe4 d5",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Bb5",
+     "line_move_uci": "c4b5",
+     "his_moves": [
+      {
+       "move_san": "Bd3",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Bc4",
+    "Nxe4",
+    "Bxf7+",
+    "Kxf7",
+    "Nxe4",
+    "d5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f1c4",
+    "f6e4",
+    "c4f7",
+    "e8f7",
+    "c3e4",
+    "d7d5"
+   ],
+   "fen": "r1bq1b1r/ppp2kpp/2n5/3pp3/4N3/5N2/PPPP1PPP/R1BQK2R w KQ - 0 7",
+   "name": "Four Knights Game: Italian, Noa Gambit",
+   "name_ar": "لعبة الفرسان الأربعة: الإيطالي، غامبيت نوا",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 58217,
+    "his_line_name": "Four Knights Game: Italian, Noa Gambit",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bc4 Nxe4 5.Bxf7+ Kxf7 6.Nxe4 d5",
+    "branch": null
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 18,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Nxe5",
+    "Nxe5",
+    "d4",
+    "Ng6",
+    "e5",
+    "Ng8",
+    "Bc4",
+    "c6",
+    "Qf3",
+    "d5",
+    "exd6",
+    "Nf6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f3e5",
+    "c6e5",
+    "d2d4",
+    "e5g6",
+    "e4e5",
+    "f6g8",
+    "f1c4",
+    "c7c6",
+    "d1f3",
+    "d7d5",
+    "e5d6",
+    "g8f6"
+   ],
+   "fen": "r1bqkb1r/pp3ppp/2pP1nn1/8/2BP4/2N2Q2/PPP2PPP/R1B1K2R w KQkq - 1 10",
+   "name": "Four Knights Game",
+   "name_ar": "لعبة الفرسان الأربعة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 548,
+    "his_line_name": "Four Knights Game",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nxe5",
+     "line_move_uci": "f3e5",
+     "his_moves": [
+      {
+       "move_san": "Bb5",
+       "lines": 141
+      },
+      {
+       "move_san": "d4",
+       "lines": 117
+      },
+      {
+       "move_san": "g3",
+       "lines": 30
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 11
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 8,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "O-O",
+    "O-O",
+    "d3",
+    "d6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1b5",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "e1g1",
+    "e8g8",
+    "d2d3",
+    "d7d6"
+   ],
+   "fen": "r1bq1rk1/ppp2ppp/2np1n2/1B2p3/1b2P3/2NP1N2/PPP2PPP/R1BQ1RK1 w - - 0 7",
+   "name": "Ruy López Opening: Berlin Defense",
+   "name_ar": "افتتاح روي لوبيز: دفاع برلين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3290,
+    "his_line_name": "Ruy López Opening: Berlin Defense",
+    "his_family": "Ruy López Opening",
+    "his_eco": "C65",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "O-O",
+       "lines": 231
+      },
+      {
+       "move_san": "d3",
+       "lines": 110
+      },
+      {
+       "move_san": "Qe2",
+       "lines": 7
+      },
+      {
+       "move_san": "d4",
+       "lines": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 9,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "c3",
+    "d6",
+    "O-O",
+    "O-O",
+    "Re1",
+    "a6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "c2c3",
+    "d7d6",
+    "e1g1",
+    "e8g8",
+    "f1e1",
+    "a7a6"
+   ],
+   "fen": "r1bq1rk1/1pp2ppp/p1np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQR1K1 w - - 0 8",
+   "name": "Italian Game: Two Knights, Modern Bishop's Opening",
+   "name_ar": "الافتتاح الإيطالي: الفرسان الاثنان، افتتاح الفيل الحديث",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 934,
+    "his_line_name": "Italian Game: Two Knights, Modern Bishop's Opening",
+    "his_family": "Italian Game",
+    "his_eco": "C55",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Bc5",
+     "line_move_uci": "f8c5",
+     "his_moves": [
+      {
+       "move_san": "Be7",
+       "lines": 99
+      },
+      {
+       "move_san": "h6",
+       "lines": 29
+      },
+      {
+       "move_san": "d5",
+       "lines": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Qh5",
+    "Nc6",
+    "Bc4",
+    "g6",
+    "Qf3",
+    "Nf6",
+    "g4",
+    "Nd4",
+    "Qd1",
+    "d5",
+    "exd5",
+    "Bxg4",
+    "f3",
+    "Ne4",
+    "fxg4",
+    "Qh4+",
+    "Kf1",
+    "Qf2#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "d1h5",
+    "b8c6",
+    "f1c4",
+    "g7g6",
+    "h5f3",
+    "g8f6",
+    "g2g4",
+    "c6d4",
+    "f3d1",
+    "d7d5",
+    "e4d5",
+    "c8g4",
+    "f2f3",
+    "f6e4",
+    "f3g4",
+    "d8h4",
+    "e1f1",
+    "h4f2"
+   ],
+   "fen": "r3kb1r/ppp2p1p/6p1/3Pp3/2Bnn1P1/8/PPPP1q1P/RNBQ1KNR w kq - 3 11",
+   "name": "King's Pawn Opening",
+   "name_ar": "افتتاح بيدق الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 971,
+    "his_line_name": "King's Pawn Opening",
+    "his_family": "King's Pawn Opening",
+    "his_eco": "C20",
+    "his_line_moves": "1.e4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "Qh5",
+     "line_move_uci": "d1h5",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 5136
+      },
+      {
+       "move_san": "f4",
+       "lines": 303
+      },
+      {
+       "move_san": "Nc3",
+       "lines": 153
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 103
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Qh5",
+    "Nc6",
+    "Bc4",
+    "g6",
+    "Qf3",
+    "Nf6",
+    "Nc3",
+    "Nd4",
+    "Qe3",
+    "Nxc2+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "d1h5",
+    "b8c6",
+    "f1c4",
+    "g7g6",
+    "h5f3",
+    "g8f6",
+    "b1c3",
+    "c6d4",
+    "f3e3",
+    "d4c2"
+   ],
+   "fen": "r1bqkb1r/pppp1p1p/5np1/4p3/2B1P3/2N1Q3/PPnP1PPP/R1B1K1NR w KQkq - 0 7",
+   "name": "King's Pawn Opening",
+   "name_ar": "افتتاح بيدق الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 971,
+    "his_line_name": "King's Pawn Opening",
+    "his_family": "King's Pawn Opening",
+    "his_eco": "C20",
+    "his_line_moves": "1.e4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "Qh5",
+     "line_move_uci": "d1h5",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 5136
+      },
+      {
+       "move_san": "f4",
+       "lines": 303
+      },
+      {
+       "move_san": "Nc3",
+       "lines": 153
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 103
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 24,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Qh5",
+    "Nc6",
+    "Bc4",
+    "g6",
+    "Qg4",
+    "d5",
+    "Bxd5",
+    "Bxg4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "d1h5",
+    "b8c6",
+    "f1c4",
+    "g7g6",
+    "h5g4",
+    "d7d5",
+    "c4d5",
+    "c8g4"
+   ],
+   "fen": "r2qkbnr/ppp2p1p/2n3p1/3Bp3/4P1b1/8/PPPP1PPP/RNB1K1NR w KQkq - 0 6",
+   "name": "King's Pawn Opening",
+   "name_ar": "افتتاح بيدق الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 971,
+    "his_line_name": "King's Pawn Opening",
+    "his_family": "King's Pawn Opening",
+    "his_eco": "C20",
+    "his_line_moves": "1.e4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "Qh5",
+     "line_move_uci": "d1h5",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 5136
+      },
+      {
+       "move_san": "f4",
+       "lines": 303
+      },
+      {
+       "move_san": "Nc3",
+       "lines": 153
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 103
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 25,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 11,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Qf3",
+    "f5",
+    "Qxf5",
+    "d5",
+    "Bxd5",
+    "Bxf5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "d1f3",
+    "f7f5",
+    "f3f5",
+    "d7d5",
+    "c4d5",
+    "c8f5"
+   ],
+   "fen": "r2qkbnr/ppp3pp/2n5/3Bpb2/4P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 6",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Qf3",
+     "line_move_uci": "d1f3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 26,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 12,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Qh5",
+    "Nc6",
+    "Bc4",
+    "g6",
+    "Qf3",
+    "Nf6",
+    "c3",
+    "Bg7",
+    "d3",
+    "d6",
+    "Ne2",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "d1h5",
+    "b8c6",
+    "f1c4",
+    "g7g6",
+    "h5f3",
+    "g8f6",
+    "c2c3",
+    "f8g7",
+    "d2d3",
+    "d7d6",
+    "g1e2",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/ppp2pbp/2np1np1/4p3/2B1P3/2PP1Q2/PP2NPPP/RNB1K2R w KQ - 2 8",
+   "name": "King's Pawn Opening",
+   "name_ar": "افتتاح بيدق الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 971,
+    "his_line_name": "King's Pawn Opening",
+    "his_family": "King's Pawn Opening",
+    "his_eco": "C20",
+    "his_line_moves": "1.e4 e5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "Qh5",
+     "line_move_uci": "d1h5",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 5136
+      },
+      {
+       "move_san": "f4",
+       "lines": 303
+      },
+      {
+       "move_san": "Nc3",
+       "lines": 153
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 103
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 27,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 13,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Nxd4",
+    "Bb4+",
+    "c3",
+    "Bc5",
+    "Nxc6",
+    "bxc6",
+    "Bc4",
+    "Qh4",
+    "O-O",
+    "Nf6",
+    "e5",
+    "Ng4",
+    "h3",
+    "Nxf2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3d4",
+    "f8b4",
+    "c2c3",
+    "b4c5",
+    "d4c6",
+    "b7c6",
+    "f1c4",
+    "d8h4",
+    "e1g1",
+    "g8f6",
+    "e4e5",
+    "f6g4",
+    "h2h3",
+    "g4f2"
+   ],
+   "fen": "r1b1k2r/p1pp1ppp/2p5/2b1P3/2B4q/2P4P/PP3nP1/RNBQ1RK1 w kq - 0 11",
+   "name": "Scotch Game: Malaniuk Variation",
+   "name_ar": "الافتتاح الإسكتلندي: تنويعة مالانيوك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 55250,
+    "his_line_name": "Scotch Game: Malaniuk Variation",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Bb4+ 5.c3 Bc5 6.Nxc6 bxc6",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Bc4",
+     "line_move_uci": "f1c4",
+     "his_moves": [
+      {
+       "move_san": "Bd3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 28,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 13,
+   "plies": 22,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Nxd4",
+    "Bb4+",
+    "c3",
+    "Bc5",
+    "Nxc6",
+    "bxc6",
+    "Qg4",
+    "Nf6",
+    "Qxg7",
+    "Rg8",
+    "Qh6",
+    "Bxf2+",
+    "Kxf2",
+    "Ng4+",
+    "Ke1",
+    "Nxh6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f3d4",
+    "f8b4",
+    "c2c3",
+    "b4c5",
+    "d4c6",
+    "b7c6",
+    "d1g4",
+    "g8f6",
+    "g4g7",
+    "h8g8",
+    "g7h6",
+    "c5f2",
+    "e1f2",
+    "f6g4",
+    "f2e1",
+    "g4h6"
+   ],
+   "fen": "r1bqk1r1/p1pp1p1p/2p4n/8/4P3/2P5/PP4PP/RNB1KB1R w q - 0 12",
+   "name": "Scotch Game: Malaniuk Variation",
+   "name_ar": "الافتتاح الإسكتلندي: تنويعة مالانيوك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 55250,
+    "his_line_name": "Scotch Game: Malaniuk Variation",
+    "his_family": "Scotch Game",
+    "his_eco": "C45",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Bb4+ 5.c3 Bc5 6.Nxc6 bxc6",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Qg4",
+     "line_move_uci": "d1g4",
+     "his_moves": [
+      {
+       "move_san": "Bd3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 29,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 14,
+   "plies": 18,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "O-O",
+    "Nxe4",
+    "d4",
+    "Nd6",
+    "Bxc6",
+    "dxc6",
+    "dxe5",
+    "Nf5",
+    "Qxd8+",
+    "Kxd8",
+    "Nc3",
+    "Ke8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1b5",
+    "g8f6",
+    "e1g1",
+    "f6e4",
+    "d2d4",
+    "e4d6",
+    "b5c6",
+    "d7c6",
+    "d4e5",
+    "d6f5",
+    "d1d8",
+    "e8d8",
+    "b1c3",
+    "d8e8"
+   ],
+   "fen": "r1b1kb1r/ppp2ppp/2p5/4Pn2/8/2N2N2/PPP2PPP/R1B2RK1 w - - 2 10",
+   "name": "Ruy López Opening: Berlin, l'Hermet, Berlin Wall Defense",
+   "name_ar": "افتتاح روي لوبيز: برلين، ليرميه، دفاع جدار برلين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 11014,
+    "his_line_name": "Ruy López Opening: Berlin, l'Hermet, Berlin Wall Defense",
+    "his_family": "Ruy López Opening",
+    "his_eco": "C67",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8 9.Nc3 Ke8",
+    "branch": null
+   }
+  },
+  {
+   "step": 30,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 14,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "O-O",
+    "Nxe4",
+    "Re1",
+    "Nd6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1b5",
+    "g8f6",
+    "e1g1",
+    "f6e4",
+    "f1e1",
+    "e4d6"
+   ],
+   "fen": "r1bqkb1r/pppp1ppp/2nn4/1B2p3/8/5N2/PPPP1PPP/RNBQR1K1 w kq - 2 6",
+   "name": "Ruy López Opening: Berlin, Rio Gambit Accepted",
+   "name_ar": "افتتاح روي لوبيز: برلين، غامبيت ريو المقبول",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 11036,
+    "his_line_name": "Ruy López Opening: Berlin, Rio Gambit Accepted",
+    "his_family": "Ruy López Opening",
+    "his_eco": "C67",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.O-O Nxe4 5.Re1 Nd6",
+    "branch": null
+   }
+  },
+  {
+   "step": 31,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 14,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "Bxc6",
+    "dxc6",
+    "O-O",
+    "Bd6",
+    "d3",
+    "Be6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1b5",
+    "g8f6",
+    "b5c6",
+    "d7c6",
+    "e1g1",
+    "f8d6",
+    "d2d3",
+    "c8e6"
+   ],
+   "fen": "r2qk2r/ppp2ppp/2pbbn2/4p3/4P3/3P1N2/PPP2PPP/RNBQ1RK1 w kq - 1 7",
+   "name": "Ruy López Opening: Berlin Defense",
+   "name_ar": "افتتاح روي لوبيز: دفاع برلين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 57290,
+    "his_line_name": "Ruy López Opening: Berlin Defense",
+    "his_family": "Ruy López Opening",
+    "his_eco": "C65",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.Bxc6 dxc6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "O-O",
+     "line_move_uci": "e1g1",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 32,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 14,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bb5",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "c3",
+    "O-O",
+    "O-O",
+    "d6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1b5",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "c2c3",
+    "e8g8",
+    "e1g1",
+    "d7d6"
+   ],
+   "fen": "r1bq1rk1/ppp2ppp/2np1n2/1Bb1p3/4P3/2PP1N2/PP3PPP/RNBQ1RK1 w - - 0 7",
+   "name": "Ruy López Opening: Berlin Defense",
+   "name_ar": "افتتاح روي لوبيز: دفاع برلين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 57365,
+    "his_line_name": "Ruy López Opening: Berlin Defense",
+    "his_family": "Ruy López Opening",
+    "his_eco": "C65",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.d3 Bc5 5.c3 O-O 6.O-O d6",
+    "branch": null
+   }
+  },
+  {
+   "step": 33,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 15,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "d4",
+    "exd4",
+    "Qxd4",
+    "Nc6",
+    "Qe3",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "Bd2",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "d2d4",
+    "e5d4",
+    "d1d4",
+    "b8c6",
+    "d4e3",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "c1d2",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/pppp1ppp/2n2n2/8/1b2P3/2N1Q3/PPPB1PPP/R3KBNR w KQ - 7 7",
+   "name": "Center Game Accepted: Paulsen, Berger Variation",
+   "name_ar": "لعبة المركز المقبولة: بولسن، تنويعة بيرغر",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 9718,
+    "his_line_name": "Center Game Accepted: Paulsen, Berger Variation",
+    "his_family": "Center Game Accepted",
+    "his_eco": "C22",
+    "his_line_moves": "1.e4 e5 2.d4 exd4 3.Qxd4 Nc6 4.Qe3 Nf6 5.Nc3 Bb4 6.Bd2 O-O",
+    "branch": null
+   }
+  },
+  {
+   "step": 34,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 16,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d5",
+    "exd5",
+    "Nf6",
+    "Bc4",
+    "Nxd5",
+    "O-O",
+    "Be7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "d7d5",
+    "e4d5",
+    "g8f6",
+    "f1c4",
+    "f6d5",
+    "e1g1",
+    "f8e7"
+   ],
+   "fen": "rnbqk2r/ppp1bppp/8/3n4/2B2p2/5N2/PPPP2PP/RNBQ1RK1 w kq - 2 7",
+   "name": "King's Gambit Accepted: Modern, Abbazia Defense",
+   "name_ar": "غامبيت الملك المقبول: الحديث، دفاع أباتسيا",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 54837,
+    "his_line_name": "King's Gambit Accepted: Modern, Abbazia Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C36",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 d5 4.exd5 Nf6 5.Bc4 Nxd5 6.O-O Be7",
+    "branch": null
+   }
+  },
+  {
+   "step": 35,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 17,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "exd4",
+    "Bc4",
+    "Nf6",
+    "e5",
+    "d5",
+    "Bb5",
+    "Ne4",
+    "Nxd4",
+    "Bc5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "e5d4",
+    "f1c4",
+    "g8f6",
+    "e4e5",
+    "d7d5",
+    "c4b5",
+    "f6e4",
+    "f3d4",
+    "f8c5"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/2n5/1BbpP3/3Nn3/8/PPP2PPP/RNBQK2R w KQkq - 1 8",
+   "name": "Scotch Game: Scotch Gambit, Dubois Réti, Advance Variation",
+   "name_ar": "الافتتاح الإسكتلندي: غامبيت إسكتلندي، دوبوا ريتي، تنويعة التقدم",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 10282,
+    "his_line_name": "Scotch Game: Scotch Gambit, Dubois Réti, Advance Variation",
+    "his_family": "Scotch Game",
+    "his_eco": "C55",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 Nf6 5.e5 d5",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Bb5",
+     "line_move_uci": "c4b5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 36,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 18,
+   "plies": 8,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "d7d6"
+   ],
+   "fen": "r1bqkbnr/ppp2ppp/2np4/8/4Pp2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 5",
+   "name": "King's Pawn Opening",
+   "name_ar": "افتتاح بيدق الملك",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 971,
+    "his_line_name": "King's Pawn Opening",
+    "his_family": "King's Pawn Opening",
+    "his_eco": "C20",
+    "his_line_moves": "1.e4 e5",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": [
+      {
+       "move_san": "g5",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 37,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 19,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Bc5",
+    "Nxf7",
+    "Bxf2+",
+    "Kxf2",
+    "Nxe4+",
+    "Ke3",
+    "Qh4",
+    "Nxh8",
+    "Qf4+",
+    "Kd3",
+    "Nb4+",
+    "Ke2",
+    "Qf2#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f8c5",
+    "g5f7",
+    "c5f2",
+    "e1f2",
+    "f6e4",
+    "f2e3",
+    "d8h4",
+    "f7h8",
+    "h4f4",
+    "e3d3",
+    "c6b4",
+    "d3e2",
+    "f4f2"
+   ],
+   "fen": "r1b1k2N/pppp2pp/8/4p3/1nB1n3/8/PPPPKqPP/RNBQ3R w q - 5 11",
+   "name": "Italian Game: Traxler, Knight Sacrifice, King March Line",
+   "name_ar": "الافتتاح الإيطالي: تراكسلر، تضحية الفرس، خط زحف الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 947,
+    "his_line_name": "Italian Game: Traxler, Knight Sacrifice, King March Line",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Nxf7 Bxf2+ 6.Kxf2 Nxe4+ 7.Ke3",
+    "branch": {
+     "ply": 13,
+     "line_move_san": "Qh4",
+     "line_move_uci": "d8h4",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 38,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 19,
+   "plies": 22,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Bc5",
+    "Nxf7",
+    "Bxf2+",
+    "Kxf2",
+    "Nxe4+",
+    "Ke1",
+    "Qh4+",
+    "g3",
+    "Nxg3",
+    "hxg3",
+    "Qxh1+",
+    "Ke2",
+    "Nd4+",
+    "Kd3",
+    "Qxd1"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f8c5",
+    "g5f7",
+    "c5f2",
+    "e1f2",
+    "f6e4",
+    "f2e1",
+    "d8h4",
+    "g2g3",
+    "e4g3",
+    "h2g3",
+    "h4h1",
+    "e1e2",
+    "c6d4",
+    "e2d3",
+    "h1d1"
+   ],
+   "fen": "r1b1k2r/pppp1Npp/8/4p3/2Bn4/3K2P1/PPPP4/RNBq4 w kq - 0 12",
+   "name": "Italian Game: Traxler, Knight Sacrifice Line",
+   "name_ar": "الافتتاح الإيطالي: تراكسلر، خط تضحية الفرس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11308,
+    "his_line_name": "Italian Game: Traxler, Knight Sacrifice Line",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Nxf7 Bxf2+ 6.Kxf2 Nxe4+",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Ke1",
+     "line_move_uci": "f2e1",
+     "his_moves": [
+      {
+       "move_san": "Ke3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 39,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 19,
+   "plies": 10,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Bc5",
+    "Bxf7+",
+    "Ke7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f8c5",
+    "c4f7",
+    "e8e7"
+   ],
+   "fen": "r1bq3r/ppppkBpp/2n2n2/2b1p1N1/4P3/8/PPPP1PPP/RNBQK2R w KQ - 1 6",
+   "name": "Italian Game: Traxler, Bishop Sacrifice Line",
+   "name_ar": "الافتتاح الإيطالي: تراكسلر، خط تضحية الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 11294,
+    "his_line_name": "Italian Game: Traxler, Bishop Sacrifice Line",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7",
+    "branch": null
+   }
+  },
+  {
+   "step": 40,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 19,
+   "plies": 24,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Bc5",
+    "Nxf7",
+    "Bxf2+",
+    "Kxf2",
+    "Nxe4+",
+    "Ke2",
+    "Nd4+",
+    "Ke3",
+    "Qh4",
+    "g3",
+    "Nxg3",
+    "hxg3",
+    "Qxg3+",
+    "Ke4",
+    "d5+",
+    "Bxd5",
+    "Bf5#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f8c5",
+    "g5f7",
+    "c5f2",
+    "e1f2",
+    "f6e4",
+    "f2e2",
+    "c6d4",
+    "e2e3",
+    "d8h4",
+    "g2g3",
+    "e4g3",
+    "h2g3",
+    "h4g3",
+    "e3e4",
+    "d7d5",
+    "c4d5",
+    "c8f5"
+   ],
+   "fen": "r3k2r/ppp2Npp/8/3Bpb2/3nK3/6q1/PPPP4/RNBQ3R w kq - 1 13",
+   "name": "Italian Game: Traxler, Knight Sacrifice Line",
+   "name_ar": "الافتتاح الإيطالي: تراكسلر، خط تضحية الفرس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11308,
+    "his_line_name": "Italian Game: Traxler, Knight Sacrifice Line",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Nxf7 Bxf2+ 6.Kxf2 Nxe4+",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Ke2",
+     "line_move_uci": "f2e2",
+     "his_moves": [
+      {
+       "move_san": "Ke3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 41,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 19,
+   "plies": 24,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Bc5",
+    "Nxf7",
+    "Bxf2+",
+    "Kf1",
+    "Qe7",
+    "Nxh8",
+    "d5",
+    "exd5",
+    "Nd4",
+    "c3",
+    "Bg4",
+    "Qa4+",
+    "Nd7",
+    "cxd4",
+    "Qf6",
+    "dxe5",
+    "Qf4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f8c5",
+    "g5f7",
+    "c5f2",
+    "e1f1",
+    "d8e7",
+    "f7h8",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "c2c3",
+    "c8g4",
+    "d1a4",
+    "f6d7",
+    "c3d4",
+    "e7f6",
+    "d4e5",
+    "f6f4"
+   ],
+   "fen": "r3k2N/pppn2pp/8/3PP3/Q1B2qb1/8/PP1P1bPP/RNB2K1R w q - 1 13",
+   "name": "Italian Game: Traxler, Knight Sacrifice Line",
+   "name_ar": "الافتتاح الإيطالي: تراكسلر، خط تضحية الفرس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11304,
+    "his_line_name": "Italian Game: Traxler, Knight Sacrifice Line",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Nxf7 Bxf2+ 6.Kf1 Qe7 7.Nxh8 d5 8.exd5 Nd4",
+    "branch": {
+     "ply": 16,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": [
+      {
+       "move_san": "d6",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

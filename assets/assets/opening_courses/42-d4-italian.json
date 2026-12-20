@@ -1,0 +1,641 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 42,
+  "course_slug": "d4-italian-d6da84",
+  "course_id": "21d828b2-9e7d-4f5e-9e08-1c42a60cd2b1",
+  "course_url": "https://www.chessigma.com/openings/d4-italian-d6da84",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "d4-italian-d6da84",
+  "order": 42,
+  "name": "Italian Game: Kerkhof Attack (4...Nxd4)",
+  "name_ar": "الافتتاح الإيطالي: هجوم كيرخوف (4...Nxd4)",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "C50"
+  ],
+  "step_count": 7,
+  "line_step_count": 7,
+  "section_count": 1
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Giuoco Piano Game",
+   "title_ar": "لعبة جوكو بيانو",
+   "step_from": 1,
+   "step_to": 7,
+   "step_count": 7
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Nxd4",
+    "Nxe5",
+    "Qe7",
+    "Bxf7+",
+    "Kf8",
+    "Bxg8",
+    "Kxg8",
+    "Ng4",
+    "Qxe4+",
+    "Ne3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c6d4",
+    "f3e5",
+    "d8e7",
+    "c4f7",
+    "e8f8",
+    "f7g8",
+    "f8g8",
+    "e5g4",
+    "e7e4",
+    "g4e3"
+   ],
+   "fen": "r1b3kr/pppp2pp/8/2b5/3nq3/4N3/PPP2PPP/RNBQK2R b KQ - 1 9",
+   "name": "Giuoco Piano Game",
+   "name_ar": "لعبة جوكو بيانو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 911,
+    "his_line_name": "Giuoco Piano Game",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 233
+      },
+      {
+       "move_san": "O-O",
+       "lines": 166
+      },
+      {
+       "move_san": "b4",
+       "lines": 112
+      },
+      {
+       "move_san": "d3",
+       "lines": 33
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 25,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Nxd4",
+    "Nxe5",
+    "Qe7",
+    "Bxf7+",
+    "Kf8",
+    "Bxg8",
+    "Qxe5",
+    "Bd5",
+    "c6",
+    "c3",
+    "cxd5",
+    "cxd4",
+    "Qxe4+",
+    "Be3",
+    "Qxg2",
+    "Kd2",
+    "Bb4+",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c6d4",
+    "f3e5",
+    "d8e7",
+    "c4f7",
+    "e8f8",
+    "f7g8",
+    "e7e5",
+    "g8d5",
+    "c7c6",
+    "c2c3",
+    "c6d5",
+    "c3d4",
+    "e5e4",
+    "c1e3",
+    "e4g2",
+    "e1d2",
+    "c5b4",
+    "b1c3"
+   ],
+   "fen": "r1b2k1r/pp1p2pp/8/3p4/1b1P4/2N1B3/PP1K1PqP/R2Q3R b - - 3 13",
+   "name": "Giuoco Piano Game",
+   "name_ar": "لعبة جوكو بيانو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 911,
+    "his_line_name": "Giuoco Piano Game",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 233
+      },
+      {
+       "move_san": "O-O",
+       "lines": 166
+      },
+      {
+       "move_san": "b4",
+       "lines": 112
+      },
+      {
+       "move_san": "d3",
+       "lines": 33
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Nxd4",
+    "Nxe5",
+    "d5",
+    "Bxd5",
+    "Be6",
+    "Bxb7",
+    "Rb8",
+    "Nc6",
+    "Nxc6",
+    "Bxc6+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c6d4",
+    "f3e5",
+    "d7d5",
+    "c4d5",
+    "c8e6",
+    "d5b7",
+    "a8b8",
+    "e5c6",
+    "d4c6",
+    "b7c6"
+   ],
+   "fen": "1r1qk1nr/p1p2ppp/2B1b3/2b5/4P3/8/PPP2PPP/RNBQK2R b KQk - 0 9",
+   "name": "Giuoco Piano Game",
+   "name_ar": "لعبة جوكو بيانو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 911,
+    "his_line_name": "Giuoco Piano Game",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 233
+      },
+      {
+       "move_san": "O-O",
+       "lines": 166
+      },
+      {
+       "move_san": "b4",
+       "lines": 112
+      },
+      {
+       "move_san": "d3",
+       "lines": 33
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Nxd4",
+    "Nxe5",
+    "Ne6",
+    "Bxe6",
+    "dxe6",
+    "Qxd8+",
+    "Kxd8",
+    "Nxf7+",
+    "Ke7",
+    "Nxh8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c6d4",
+    "f3e5",
+    "d4e6",
+    "c4e6",
+    "d7e6",
+    "d1d8",
+    "e8d8",
+    "e5f7",
+    "d8e7",
+    "f7h8"
+   ],
+   "fen": "r1b3nN/ppp1k1pp/4p3/2b5/4P3/8/PPP2PPP/RNB1K2R b KQ - 0 9",
+   "name": "Giuoco Piano Game",
+   "name_ar": "لعبة جوكو بيانو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 911,
+    "his_line_name": "Giuoco Piano Game",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 233
+      },
+      {
+       "move_san": "O-O",
+       "lines": 166
+      },
+      {
+       "move_san": "b4",
+       "lines": 112
+      },
+      {
+       "move_san": "d3",
+       "lines": 33
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 27,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Nxd4",
+    "Nxe5",
+    "Ne6",
+    "Bxe6",
+    "fxe6",
+    "Qh5+",
+    "g6",
+    "Nxg6",
+    "Nf6",
+    "Qxc5",
+    "hxg6",
+    "Qc3",
+    "Rf8",
+    "Qg3",
+    "Kf7",
+    "Bh6",
+    "Rh8",
+    "Bg5",
+    "Rh5",
+    "e5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c6d4",
+    "f3e5",
+    "d4e6",
+    "c4e6",
+    "f7e6",
+    "d1h5",
+    "g7g6",
+    "e5g6",
+    "g8f6",
+    "h5c5",
+    "h7g6",
+    "c5c3",
+    "h8f8",
+    "c3g3",
+    "e8f7",
+    "c1h6",
+    "f8h8",
+    "h6g5",
+    "h8h5",
+    "e4e5"
+   ],
+   "fen": "r1bq4/pppp1k2/4pnp1/4P1Br/8/6Q1/PPP2PPP/RN2K2R b KQ - 0 14",
+   "name": "Giuoco Piano Game",
+   "name_ar": "لعبة جوكو بيانو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 911,
+    "his_line_name": "Giuoco Piano Game",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 233
+      },
+      {
+       "move_san": "O-O",
+       "lines": 166
+      },
+      {
+       "move_san": "b4",
+       "lines": 112
+      },
+      {
+       "move_san": "d3",
+       "lines": 33
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Nxd4",
+    "Nxe5",
+    "Qf6",
+    "Bxf7+",
+    "Kf8",
+    "Nd3",
+    "Bb6",
+    "Bc4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c6d4",
+    "f3e5",
+    "d8f6",
+    "c4f7",
+    "e8f8",
+    "e5d3",
+    "c5b6",
+    "f7c4"
+   ],
+   "fen": "r1b2knr/pppp2pp/1b3q2/8/2BnP3/3N4/PPP2PPP/RNBQK2R b KQ - 4 8",
+   "name": "Giuoco Piano Game",
+   "name_ar": "لعبة جوكو بيانو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 911,
+    "his_line_name": "Giuoco Piano Game",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 233
+      },
+      {
+       "move_san": "O-O",
+       "lines": 166
+      },
+      {
+       "move_san": "b4",
+       "lines": 112
+      },
+      {
+       "move_san": "d3",
+       "lines": 33
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Nxd4",
+    "Nxe5",
+    "Qf6",
+    "Bxf7+",
+    "Kf8",
+    "Nd3",
+    "Qxf7",
+    "Nxc5",
+    "Qc4",
+    "Nc3",
+    "Qxc5",
+    "Be3",
+    "Nxc2+",
+    "Qxc2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c6d4",
+    "f3e5",
+    "d8f6",
+    "c4f7",
+    "e8f8",
+    "e5d3",
+    "f6f7",
+    "d3c5",
+    "f7c4",
+    "b1c3",
+    "c4c5",
+    "c1e3",
+    "d4c2",
+    "d1c2"
+   ],
+   "fen": "r1b2knr/pppp2pp/8/2q5/4P3/2N1B3/PPQ2PPP/R3K2R b KQ - 0 11",
+   "name": "Giuoco Piano Game",
+   "name_ar": "لعبة جوكو بيانو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 911,
+    "his_line_name": "Giuoco Piano Game",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 233
+      },
+      {
+       "move_san": "O-O",
+       "lines": 166
+      },
+      {
+       "move_san": "b4",
+       "lines": 112
+      },
+      {
+       "move_san": "d3",
+       "lines": 33
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

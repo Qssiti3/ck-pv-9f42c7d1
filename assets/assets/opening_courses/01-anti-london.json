@@ -1,0 +1,2546 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 1,
+  "course_slug": "anti-london",
+  "course_id": "eb42d86c-a56a-431b-855f-14f305d1edd3",
+  "course_url": "https://www.chessigma.com/openings/anti-london",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "anti-london",
+  "order": 1,
+  "name": "Anti-London",
+  "name_ar": "اللندن المضاد",
+  "side": "black",
+  "side_ar": "الأسود",
+  "eco_catalogue": "D02",
+  "eco_his_book": [
+   "D00",
+   "D02"
+  ],
+  "step_count": 41,
+  "line_step_count": 40,
+  "section_count": 9
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Accelerated London, Steinitz Countergambit",
+   "title_ar": "لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "step_from": 1,
+   "step_to": 17,
+   "step_count": 17
+  },
+  {
+   "index": 1,
+   "title": "London System",
+   "title_ar": "نظام لندن",
+   "step_from": 18,
+   "step_to": 21,
+   "step_count": 4
+  },
+  {
+   "index": 2,
+   "title": "Accelerated London, Steinitz Countergambit",
+   "title_ar": "لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "step_from": 22,
+   "step_to": 32,
+   "step_count": 11
+  },
+  {
+   "index": 3,
+   "title": "London System",
+   "title_ar": "نظام لندن",
+   "step_from": 33,
+   "step_to": 33,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "Accelerated London, Steinitz Countergambit",
+   "title_ar": "لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "step_from": 34,
+   "step_to": 36,
+   "step_count": 3
+  },
+  {
+   "index": 5,
+   "title": "London System",
+   "title_ar": "نظام لندن",
+   "step_from": 37,
+   "step_to": 37,
+   "step_count": 1
+  },
+  {
+   "index": 6,
+   "title": "Accelerated London, Steinitz Countergambit",
+   "title_ar": "لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "step_from": 38,
+   "step_to": 38,
+   "step_count": 1
+  },
+  {
+   "index": 7,
+   "title": "London System",
+   "title_ar": "نظام لندن",
+   "step_from": 39,
+   "step_to": 39,
+   "step_count": 1
+  },
+  {
+   "index": 8,
+   "title": "Accelerated London, Steinitz",
+   "title_ar": "لندن المتسارع، شتاينيتس",
+   "step_from": 40,
+   "step_to": 41,
+   "step_count": 2
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Nxd4",
+    "Nd7",
+    "e3",
+    "e5",
+    "Bxe5",
+    "Nxe5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "f3d4",
+    "b8d7",
+    "e2e3",
+    "e7e5",
+    "f4e5",
+    "d7e5"
+   ],
+   "fen": "r1bqkbnr/pp3ppp/8/3pn3/3N4/4P3/PPP2PPP/RN1QKB1R w KQkq - 0 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 16,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Nxd4",
+    "Nd7",
+    "Nf3",
+    "Qb6",
+    "b3",
+    "Qf6",
+    "Qd4",
+    "Qxd4",
+    "Nxd4",
+    "e5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "f3d4",
+    "b8d7",
+    "d4f3",
+    "d8b6",
+    "b2b3",
+    "b6f6",
+    "d1d4",
+    "f6d4",
+    "f3d4",
+    "e7e5"
+   ],
+   "fen": "r1b1kbnr/pp1n1ppp/8/3pp3/3N1B2/1P6/P1P1PPPP/RN2KB1R w KQkq - 0 9",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Nxd4",
+    "Nd7",
+    "Bg3",
+    "Ngf6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "f3d4",
+    "b8d7",
+    "f4g3",
+    "g8f6"
+   ],
+   "fen": "r1bqkb1r/pp1npppp/5n2/3p4/3N4/6B1/PPP1PPPP/RN1QKB1R w KQkq - 3 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Nxd4",
+    "Nd7",
+    "Nc3",
+    "e5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "f3d4",
+    "b8d7",
+    "b1c3",
+    "e7e5"
+   ],
+   "fen": "r1bqkbnr/pp1n1ppp/8/3pp3/3N1B2/2N5/PPP1PPPP/R2QKB1R w KQkq - 0 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Nxd4",
+    "Nd7",
+    "Nb5",
+    "e5",
+    "Bg3",
+    "Qa5+",
+    "N5c3",
+    "d4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "f3d4",
+    "b8d7",
+    "d4b5",
+    "e7e5",
+    "f4g3",
+    "d8a5",
+    "b5c3",
+    "d5d4"
+   ],
+   "fen": "r1b1kbnr/pp1n1ppp/8/q3p3/3p4/2N3B1/PPP1PPPP/RN1QKB1R w KQkq - 0 8",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Qxd4",
+    "Nc6",
+    "Qd1",
+    "Bg4",
+    "e3",
+    "e5",
+    "Bg3",
+    "e4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "d1d4",
+    "b8c6",
+    "d4d1",
+    "c8g4",
+    "e2e3",
+    "e7e5",
+    "f4g3",
+    "e5e4"
+   ],
+   "fen": "r2qkbnr/pp3ppp/2n5/3p4/4p1b1/4PNB1/PPP2PPP/RN1QKB1R w KQkq - 0 8",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Qxd4",
+    "Nc6",
+    "Qd1",
+    "Bg4",
+    "e3",
+    "e5",
+    "Bg5",
+    "Bxf3",
+    "Bxd8",
+    "Bxd1",
+    "Kxd1",
+    "Rxd8"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "d1d4",
+    "b8c6",
+    "d4d1",
+    "c8g4",
+    "e2e3",
+    "e7e5",
+    "f4g5",
+    "g4f3",
+    "g5d8",
+    "f3d1",
+    "e1d1",
+    "a8d8"
+   ],
+   "fen": "3rkbnr/pp3ppp/2n5/3pp3/8/4P3/PPP2PPP/RN1K1B1R w k - 0 10",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 16,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Qxd4",
+    "Nc6",
+    "Qd1",
+    "Bg4",
+    "e3",
+    "e5",
+    "h3",
+    "Bxf3",
+    "Qxf3",
+    "exf4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "d1d4",
+    "b8c6",
+    "d4d1",
+    "c8g4",
+    "e2e3",
+    "e7e5",
+    "h2h3",
+    "g4f3",
+    "d1f3",
+    "e5f4"
+   ],
+   "fen": "r2qkbnr/pp3ppp/2n5/3p4/5p2/4PQ1P/PPP2PP1/RN2KB1R w KQkq - 0 9",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nf3",
+    "cxd4",
+    "Qxd4",
+    "Nc6",
+    "Qa4",
+    "Qb6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "g1f3",
+    "c5d4",
+    "d1d4",
+    "b8c6",
+    "d4a4",
+    "d8b6"
+   ],
+   "fen": "r1b1kbnr/pp2pppp/1qn5/3p4/Q4B2/5N2/PPP1PPPP/RN2KB1R w KQkq - 3 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nd2",
+    "cxd4",
+    "exd4",
+    "Nxd4",
+    "Ngf3",
+    "Nc6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "b1d2",
+    "c5d4",
+    "e3d4",
+    "c6d4",
+    "g1f3",
+    "d4c6"
+   ],
+   "fen": "r1bqkbnr/pp2pppp/2n5/3p4/5B2/5N2/PPPN1PPP/R2QKB1R w KQkq - 2 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17825,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nd2",
+     "line_move_uci": "b1d2",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 5
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "c3",
+    "Nf6",
+    "Nd2",
+    "Bf5",
+    "Ngf3",
+    "Qb6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "c2c3",
+    "g8f6",
+    "b1d2",
+    "c8f5",
+    "g1f3",
+    "d8b6"
+   ],
+   "fen": "r3kb1r/pp2pppp/1qn2n2/2pp1b2/3P1B2/2P1PN2/PP1N1PPP/R2QKB1R w KQkq - 5 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17826,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Qb6",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "c3",
+    "Nf6",
+    "Nd2",
+    "Bf5",
+    "Qb3",
+    "Qd7",
+    "Ngf3",
+    "c4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "c2c3",
+    "g8f6",
+    "b1d2",
+    "c8f5",
+    "d1b3",
+    "d8d7",
+    "g1f3",
+    "c5c4"
+   ],
+   "fen": "r3kb1r/pp1qpppp/2n2n2/3p1b2/2pP1B2/1QP1PN2/PP1N1PPP/R3KB1R w KQkq - 0 8",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17826,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Qb6",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "c3",
+    "Nf6",
+    "Bd3",
+    "Qb6",
+    "Qc1",
+    "cxd4",
+    "exd4",
+    "e5",
+    "dxe5",
+    "Ng4",
+    "Nh3",
+    "Ngxe5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "c2c3",
+    "g8f6",
+    "f1d3",
+    "d8b6",
+    "d1c1",
+    "c5d4",
+    "e3d4",
+    "e7e5",
+    "d4e5",
+    "f6g4",
+    "g1h3",
+    "g4e5"
+   ],
+   "fen": "r1b1kb1r/pp3ppp/1qn5/3pn3/5B2/2PB3N/PP3PPP/RNQ1K2R w KQkq - 0 10",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17826,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Qb6",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "c3",
+    "Nf6",
+    "Bd3",
+    "Qb6",
+    "Qb3",
+    "c4",
+    "Qxb6",
+    "axb6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "c2c3",
+    "g8f6",
+    "f1d3",
+    "d8b6",
+    "d1b3",
+    "c5c4",
+    "b3b6",
+    "a7b6"
+   ],
+   "fen": "r1b1kb1r/1p2pppp/1pn2n2/3p4/2pP1B2/2PBP3/PP3PPP/RN2K1NR w KQkq - 0 8",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17826,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Qb6",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "c3",
+    "Nf6",
+    "Bd3",
+    "Qb6",
+    "b3",
+    "Bg4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "c2c3",
+    "g8f6",
+    "f1d3",
+    "d8b6",
+    "b2b3",
+    "c8g4"
+   ],
+   "fen": "r3kb1r/pp2pppp/1qn2n2/2pp4/3P1Bb1/1PPBP3/P4PPP/RN1QK1NR w KQkq - 1 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17826,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Qb6",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "c3",
+    "Nf6",
+    "Bd3",
+    "Qb6",
+    "Qc2",
+    "c4",
+    "Be2",
+    "Bf5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "c2c3",
+    "g8f6",
+    "f1d3",
+    "d8b6",
+    "d1c2",
+    "c5c4",
+    "d3e2",
+    "c8f5"
+   ],
+   "fen": "r3kb1r/pp2pppp/1qn2n2/3p1b2/2pP1B2/2P1P3/PPQ1BPPP/RN2K1NR w KQkq - 2 8",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17826,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Qb6",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nf3",
+    "Nf6",
+    "c4",
+    "e6",
+    "Nc3",
+    "cxd4",
+    "exd4",
+    "Bb4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "g1f3",
+    "g8f6",
+    "c2c4",
+    "e7e6",
+    "b1c3",
+    "c5d4",
+    "e3d4",
+    "f8b4"
+   ],
+   "fen": "r1bqk2r/pp3ppp/2n1pn2/3p4/1bPP1B2/2N2N2/PP3PPP/R2QKB1R w KQkq - 1 8",
+   "name": "London System",
+   "name_ar": "نظام لندن",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17833,
+    "his_line_name": "London System",
+    "his_family": "London System",
+    "his_eco": "D02",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.Nf3 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "c4",
+     "line_move_uci": "c2c4",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nf3",
+    "Nf6",
+    "dxc5",
+    "Qa5+",
+    "Nc3",
+    "e6",
+    "Bd3",
+    "Bxc5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "g1f3",
+    "g8f6",
+    "d4c5",
+    "d8a5",
+    "b1c3",
+    "e7e6",
+    "f1d3",
+    "f8c5"
+   ],
+   "fen": "r1b1k2r/pp3ppp/2n1pn2/q1bp4/5B2/2NBPN2/PPP2PPP/R2QK2R w KQkq - 0 8",
+   "name": "London System",
+   "name_ar": "نظام لندن",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17833,
+    "his_line_name": "London System",
+    "his_family": "London System",
+    "his_eco": "D02",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.Nf3 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "dxc5",
+     "line_move_uci": "d4c5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 16,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nf3",
+    "Nf6",
+    "c3",
+    "Nh5",
+    "Bg3",
+    "Nxg3",
+    "hxg3",
+    "Qb6",
+    "Qb3",
+    "e6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "g1f3",
+    "g8f6",
+    "c2c3",
+    "f6h5",
+    "f4g3",
+    "h5g3",
+    "h2g3",
+    "d8b6",
+    "d1b3",
+    "e7e6"
+   ],
+   "fen": "r1b1kb1r/pp3ppp/1qn1p3/2pp4/3P4/1QP1PNP1/PP3PP1/RN2KB1R w KQkq - 0 9",
+   "name": "London System",
+   "name_ar": "نظام لندن",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17833,
+    "his_line_name": "London System",
+    "his_family": "London System",
+    "his_eco": "D02",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.Nf3 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 18,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nf3",
+    "Nf6",
+    "c3",
+    "Nh5",
+    "Bg5",
+    "h6",
+    "Bh4",
+    "g5",
+    "Bg3",
+    "g4",
+    "Ne5",
+    "Nxg3"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "g1f3",
+    "g8f6",
+    "c2c3",
+    "f6h5",
+    "f4g5",
+    "h7h6",
+    "g5h4",
+    "g7g5",
+    "h4g3",
+    "g5g4",
+    "f3e5",
+    "h5g3"
+   ],
+   "fen": "r1bqkb1r/pp2pp2/2n4p/2ppN3/3P2p1/2P1P1n1/PP3PPP/RN1QKB1R w KQkq - 0 10",
+   "name": "London System",
+   "name_ar": "نظام لندن",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17833,
+    "his_line_name": "London System",
+    "his_family": "London System",
+    "his_eco": "D02",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.Nf3 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "dxc5",
+    "Nc6",
+    "e3",
+    "e5",
+    "Bg3",
+    "Bxc5",
+    "Nf3",
+    "f6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "d4c5",
+    "b8c6",
+    "e2e3",
+    "e7e5",
+    "f4g3",
+    "f8c5",
+    "g1f3",
+    "f7f6"
+   ],
+   "fen": "r1bqk1nr/pp4pp/2n2p2/2bpp3/8/4PNB1/PPP2PPP/RN1QKB1R w KQkq - 0 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "dxc5",
+     "line_move_uci": "d4c5",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "dxc5",
+    "Nc6",
+    "e3",
+    "e5",
+    "Bg3",
+    "Bxc5",
+    "Bb5",
+    "Qa5+",
+    "Nc3",
+    "d4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "d4c5",
+    "b8c6",
+    "e2e3",
+    "e7e5",
+    "f4g3",
+    "f8c5",
+    "f1b5",
+    "d8a5",
+    "b1c3",
+    "d5d4"
+   ],
+   "fen": "r1b1k1nr/pp3ppp/2n5/qBb1p3/3p4/2N1P1B1/PPP2PPP/R2QK1NR w KQkq - 0 8",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "dxc5",
+     "line_move_uci": "d4c5",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 24,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "dxc5",
+    "Nc6",
+    "Nc3",
+    "e5",
+    "Bg3",
+    "d4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "d4c5",
+    "b8c6",
+    "b1c3",
+    "e7e5",
+    "f4g3",
+    "d5d4"
+   ],
+   "fen": "r1bqkbnr/pp3ppp/2n5/2P1p3/3p4/2N3B1/PPP1PPPP/R2QKBNR w KQkq - 0 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "dxc5",
+     "line_move_uci": "d4c5",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 25,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "dxc5",
+    "Nc6",
+    "Nc3",
+    "e5",
+    "Qxd5",
+    "exf4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "d4c5",
+    "b8c6",
+    "b1c3",
+    "e7e5",
+    "d1d5",
+    "e5f4"
+   ],
+   "fen": "r1bqkbnr/pp3ppp/2n5/2PQ4/5p2/2N5/PPP1PPPP/R3KBNR w KQkq - 0 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "dxc5",
+     "line_move_uci": "d4c5",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 26,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "dxc5",
+    "Nc6",
+    "Nf3",
+    "Bg4",
+    "e3",
+    "e5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "d4c5",
+    "b8c6",
+    "g1f3",
+    "c8g4",
+    "e2e3",
+    "e7e5"
+   ],
+   "fen": "r2qkbnr/pp3ppp/2n5/2Ppp3/5Bb1/4PN2/PPP2PPP/RN1QKB1R w KQkq - 0 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "dxc5",
+     "line_move_uci": "d4c5",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 27,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "dxc5",
+    "Nc6",
+    "c3",
+    "e5",
+    "Bg3",
+    "Bxc5"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "d4c5",
+    "b8c6",
+    "c2c3",
+    "e7e5",
+    "f4g3",
+    "f8c5"
+   ],
+   "fen": "r1bqk1nr/pp3ppp/2n5/2bpp3/8/2P3B1/PP2PPPP/RN1QKBNR w KQkq - 0 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "dxc5",
+     "line_move_uci": "d4c5",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 28,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "c3",
+    "Qb6",
+    "Qb3",
+    "Qxb3",
+    "axb3",
+    "cxd4",
+    "cxd4",
+    "Nc6",
+    "e3",
+    "Bd7"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "c2c3",
+    "d8b6",
+    "d1b3",
+    "b6b3",
+    "a2b3",
+    "c5d4",
+    "c3d4",
+    "b8c6",
+    "e2e3",
+    "c8d7"
+   ],
+   "fen": "r3kbnr/pp1bpppp/2n5/3p4/3P1B2/1P2P3/1P3PPP/RN2KBNR w KQkq - 1 8",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 29,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "c3",
+    "Qb6",
+    "Qc2",
+    "cxd4",
+    "cxd4",
+    "Nc6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "c2c3",
+    "d8b6",
+    "d1c2",
+    "c5d4",
+    "c3d4",
+    "b8c6"
+   ],
+   "fen": "r1b1kbnr/pp2pppp/1qn5/3p4/3P1B2/8/PPQ1PPPP/RN2KBNR w KQkq - 1 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 30,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "c3",
+    "Qb6",
+    "b3",
+    "cxd4",
+    "cxd4",
+    "Nf6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "c2c3",
+    "d8b6",
+    "b2b3",
+    "c5d4",
+    "c3d4",
+    "g8f6"
+   ],
+   "fen": "rnb1kb1r/pp2pppp/1q3n2/3p4/3P1B2/1P6/P3PPPP/RN1QKBNR w KQkq - 1 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 31,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "c3",
+    "Qb6",
+    "b3",
+    "cxd4",
+    "Qxd4",
+    "Nf6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "c2c3",
+    "d8b6",
+    "b2b3",
+    "c5d4",
+    "d1d4",
+    "g8f6"
+   ],
+   "fen": "rnb1kb1r/pp2pppp/1q3n2/3p4/3Q1B2/1PP5/P3PPPP/RN2KBNR w KQkq - 1 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 32,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "c3",
+    "Qb6",
+    "e3",
+    "Qxb2",
+    "Nd2",
+    "Qb6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "c2c3",
+    "d8b6",
+    "e2e3",
+    "b6b2",
+    "b1d2",
+    "b2b6"
+   ],
+   "fen": "rnb1kbnr/pp2pppp/1q6/2pp4/3P1B2/2P1P3/P2N1PPP/R2QKBNR w KQkq - 2 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "c3",
+     "line_move_uci": "c2c3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 33,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nf3",
+    "Nf6",
+    "Bb5",
+    "Qa5+",
+    "Nc3",
+    "Ne4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "g1f3",
+    "g8f6",
+    "f1b5",
+    "d8a5",
+    "b1c3",
+    "f6e4"
+   ],
+   "fen": "r1b1kb1r/pp2pppp/2n5/qBpp4/3PnB2/2N1PN2/PPP2PPP/R2QK2R w KQkq - 7 7",
+   "name": "London System",
+   "name_ar": "نظام لندن",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17833,
+    "his_line_name": "London System",
+    "his_family": "London System",
+    "his_eco": "D02",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.Nf3 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "Bb5",
+     "line_move_uci": "f1b5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 34,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Bb5",
+    "cxd4",
+    "exd4",
+    "Qa5+",
+    "Nc3",
+    "Nf6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "f1b5",
+    "c5d4",
+    "e3d4",
+    "d8a5",
+    "b1c3",
+    "g8f6"
+   ],
+   "fen": "r1b1kb1r/pp2pppp/2n2n2/qB1p4/3P1B2/2N5/PPP2PPP/R2QK1NR w KQkq - 3 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17825,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bb5",
+     "line_move_uci": "f1b5",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 5
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 35,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Bb5",
+    "cxd4",
+    "Bxc6+",
+    "bxc6",
+    "exd4",
+    "Nf6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "f1b5",
+    "c5d4",
+    "b5c6",
+    "b7c6",
+    "e3d4",
+    "g8f6"
+   ],
+   "fen": "r1bqkb1r/p3pppp/2p2n2/3p4/3P1B2/8/PPP2PPP/RN1QK1NR w KQkq - 1 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17825,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bb5",
+     "line_move_uci": "f1b5",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 5
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 36,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Bb5",
+    "cxd4",
+    "Bxc6+",
+    "bxc6",
+    "Qxd4",
+    "f6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "f1b5",
+    "c5d4",
+    "b5c6",
+    "b7c6",
+    "d1d4",
+    "f7f6"
+   ],
+   "fen": "r1bqkbnr/p3p1pp/2p2p2/3p4/3Q1B2/4P3/PPP2PPP/RN2K1NR w KQkq - 0 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17825,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Bb5",
+     "line_move_uci": "f1b5",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 5
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 37,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nf3",
+    "Nf6",
+    "Nc3",
+    "Bg4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "g1f3",
+    "g8f6",
+    "b1c3",
+    "c8g4"
+   ],
+   "fen": "r2qkb1r/pp2pppp/2n2n2/2pp4/3P1Bb1/2N1PN2/PPP2PPP/R2QKB1R w KQkq - 5 6",
+   "name": "London System",
+   "name_ar": "نظام لندن",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17833,
+    "his_line_name": "London System",
+    "his_family": "London System",
+    "his_eco": "D02",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.Nf3 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 38,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 12,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nc3",
+    "cxd4",
+    "exd4",
+    "Bf5",
+    "Nb5",
+    "Rc8"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "b1c3",
+    "c5d4",
+    "e3d4",
+    "c8f5",
+    "c3b5",
+    "a8c8"
+   ],
+   "fen": "2rqkbnr/pp2pppp/2n5/1N1p1b2/3P1B2/8/PPP2PPP/R2QKBNR w KQk - 3 7",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17825,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 5
+      },
+      {
+       "move_san": "Nf3",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 39,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 14,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e3",
+    "Nc6",
+    "Nf3",
+    "Nf6",
+    "Nbd2",
+    "Qb6",
+    "dxc5",
+    "Qxb2",
+    "Rb1",
+    "Qc3"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e3",
+    "b8c6",
+    "g1f3",
+    "g8f6",
+    "b1d2",
+    "d8b6",
+    "d4c5",
+    "b6b2",
+    "a1b1",
+    "b2c3"
+   ],
+   "fen": "r1b1kb1r/pp2pppp/2n2n2/2Pp4/5B2/2q1PN2/P1PN1PPP/1R1QKB1R w Kkq - 2 8",
+   "name": "London System",
+   "name_ar": "نظام لندن",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17833,
+    "his_line_name": "London System",
+    "his_family": "London System",
+    "his_eco": "D02",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e3 Nc6 4.Nf3 Nf6",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "Nbd2",
+     "line_move_uci": "b1d2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 40,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 8,
+   "plies": 8,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "e4",
+    "dxe4",
+    "d5",
+    "Qb6"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "e2e4",
+    "d5e4",
+    "d4d5",
+    "d8b6"
+   ],
+   "fen": "rnb1kbnr/pp2pppp/1q6/2pP4/4pB2/8/PPP2PPP/RN1QKBNR w KQkq - 1 5",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz, Morris Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، شتاينيتس، غامبيت مضاد موريس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 7540,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz, Morris Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5 3.e4 dxe4",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "d5",
+     "line_move_uci": "d4d5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 41,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 8,
+   "plies": 10,
+   "moves_san": [
+    "d4",
+    "d5",
+    "Bf4",
+    "c5",
+    "Nc3",
+    "Nc6",
+    "Nb5",
+    "Qa5+",
+    "Nc3",
+    "cxd4"
+   ],
+   "moves_uci": [
+    "d2d4",
+    "d7d5",
+    "c1f4",
+    "c7c5",
+    "b1c3",
+    "b8c6",
+    "c3b5",
+    "d8a5",
+    "b5c3",
+    "c5d4"
+   ],
+   "fen": "r1b1kbnr/pp2pppp/2n5/q2p4/3p1B2/2N5/PPP1PPPP/R2QKBNR w KQkq - 0 6",
+   "name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+   "name_ar": "افتتاح بيدق الوزير: لندن المتسارع، الغامبيت المضاد شتاينيتس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1597,
+    "his_line_name": "Queen's Pawn Opening: Accelerated London, Steinitz Countergambit",
+    "his_family": "Queen's Pawn Opening",
+    "his_eco": "D00",
+    "his_line_moves": "1.d4 d5 2.Bf4 c5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 12
+      },
+      {
+       "move_san": "e4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

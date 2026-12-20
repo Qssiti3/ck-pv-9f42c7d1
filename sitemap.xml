@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  chessKish sitemap.
+
+  There is exactly one page: the application at "/". The five marketing pages
+  that used to live here (game-review, analysis-board, play-coach,
+  opening-explorer, puzzles) were removed on 2026-09-19 — they stood between a
+  visitor and the app, and each was reachable only from their own shared nav,
+  so removing them costs no internal links.
+
+  What remains is the shell in web/index.html, which is the only crawlable text
+  the site has: Flutter renders the app to a canvas, so once it boots the DOM
+  holds no words. That markup is real, visible content — not hidden text.
+
+  scripts/verify_web_seo.mjs fails if this list and the directories under web/
+  disagree, so keep them in step.
+-->
+<!--
+  2026-12-02: five SEO landing pages returned (game-review, chess-analysis,
+  chess-puzzles, chess-openings, chess-review-alternatives) as ordinary static
+  pages under web/. scripts/verify_web_seo.mjs fails if this list, the
+  directories under web/ and the vercel.json rewrites disagree; all three were
+  updated in the same change.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.chesskish.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>https://www.chesskish.com/game-review</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/chess-analysis</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/chess-puzzles</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/chess-openings</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/chess-review-alternatives</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/chessigma-alternative</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/lumichess-alternative</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/chessrank-alternative</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.chesskish.com/audit-chess-alternative</loc><lastmod>2026-12-02</lastmod></url>
+</urlset>

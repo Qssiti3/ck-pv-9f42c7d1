@@ -1,0 +1,1574 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 11,
+  "course_slug": "kings-gambit",
+  "course_id": "c46959b3-c501-4b9c-9a6f-c6c09b633a5d",
+  "course_url": "https://www.chessigma.com/openings/kings-gambit",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "kings-gambit",
+  "order": 11,
+  "name": "King's Gambit",
+  "name_ar": "غامبيت الملك",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "C30",
+   "C31",
+   "C34",
+   "C35",
+   "C36",
+   "C39"
+  ],
+  "step_count": 25,
+  "line_step_count": 24,
+  "section_count": 11
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "King's Knight Gambit",
+   "title_ar": "غامبيت فرس الملك",
+   "step_from": 1,
+   "step_to": 5,
+   "step_count": 5
+  },
+  {
+   "index": 1,
+   "title": "Kieseritzky",
+   "title_ar": "كيسيريتزكي",
+   "step_from": 6,
+   "step_to": 13,
+   "step_count": 8
+  },
+  {
+   "index": 2,
+   "title": "Classical Variation",
+   "title_ar": "التنويعة الكلاسيكية",
+   "step_from": 14,
+   "step_to": 14,
+   "step_count": 1
+  },
+  {
+   "index": 3,
+   "title": "Falkbeer Accepted, Staunton, Charousek Gambit",
+   "title_ar": "فالكبير المقبول، ستونتون، غامبيت تشاروسيك",
+   "step_from": 15,
+   "step_to": 15,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "King's Knight Gambit",
+   "title_ar": "غامبيت فرس الملك",
+   "step_from": 16,
+   "step_to": 16,
+   "step_count": 1
+  },
+  {
+   "index": 5,
+   "title": "Schallopp Defense",
+   "title_ar": "دفاع شالوب",
+   "step_from": 17,
+   "step_to": 17,
+   "step_count": 1
+  },
+  {
+   "index": 6,
+   "title": "King's Knight Gambit",
+   "title_ar": "غامبيت فرس الملك",
+   "step_from": 18,
+   "step_to": 18,
+   "step_count": 1
+  },
+  {
+   "index": 7,
+   "title": "Cunningham Defense",
+   "title_ar": "دفاع كونينغهام",
+   "step_from": 19,
+   "step_to": 19,
+   "step_count": 1
+  },
+  {
+   "index": 8,
+   "title": "Kieseritzky, Long Whip Defense",
+   "title_ar": "كيسيريتزكي، دفاع السوط الطويل",
+   "step_from": 20,
+   "step_to": 20,
+   "step_count": 1
+  },
+  {
+   "index": 9,
+   "title": "Fischer Defense",
+   "title_ar": "دفاع فيشر",
+   "step_from": 21,
+   "step_to": 23,
+   "step_count": 3
+  },
+  {
+   "index": 10,
+   "title": "Modern Defense",
+   "title_ar": "الدفاع الحديث",
+   "step_from": 24,
+   "step_to": 25,
+   "step_count": 2
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 25,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "f6",
+    "Nxg5",
+    "fxg5",
+    "Qh5+",
+    "Ke7",
+    "Qxg5+",
+    "Nf6",
+    "e5",
+    "Rg8",
+    "exf6+",
+    "Kf7",
+    "Bc4+",
+    "d5",
+    "Bxd5+",
+    "Be6",
+    "Bxe6+",
+    "Kxe6",
+    "Qxg8+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "f7f6",
+    "f3g5",
+    "f6g5",
+    "d1h5",
+    "e8e7",
+    "h5g5",
+    "g8f6",
+    "e4e5",
+    "h8g8",
+    "e5f6",
+    "e7f7",
+    "f1c4",
+    "d7d5",
+    "c4d5",
+    "c8e6",
+    "d5e6",
+    "f7e6",
+    "g5g8"
+   ],
+   "fen": "rn1q1bQ1/ppp4p/4kP2/8/5p1P/8/PPPP2P1/RNB1K2R b KQ - 0 13",
+   "name": "King's Gambit Accepted: King's Knight Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت فرس الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3167,
+    "his_line_name": "King's Gambit Accepted: King's Knight Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "f6",
+     "line_move_uci": "f7f6",
+     "his_moves": [
+      {
+       "move_san": "g4",
+       "lines": 45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "f6",
+    "Nxg5",
+    "fxg5",
+    "Qh5+",
+    "Ke7",
+    "Qxg5+",
+    "Kf7",
+    "Qxd8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "f7f6",
+    "f3g5",
+    "f6g5",
+    "d1h5",
+    "e8e7",
+    "h5g5",
+    "e7f7",
+    "g5d8"
+   ],
+   "fen": "rnbQ1bnr/pppp1k1p/8/8/4Pp1P/8/PPPP2P1/RNB1KB1R b KQ - 0 8",
+   "name": "King's Gambit Accepted: King's Knight Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت فرس الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3167,
+    "his_line_name": "King's Gambit Accepted: King's Knight Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "f6",
+     "line_move_uci": "f7f6",
+     "his_moves": [
+      {
+       "move_san": "g4",
+       "lines": 45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "f6",
+    "Nxg5",
+    "fxg5",
+    "Qh5+",
+    "Ke7",
+    "Qxg5+",
+    "Nf6",
+    "e5",
+    "Bg7",
+    "Qxg7+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "f7f6",
+    "f3g5",
+    "f6g5",
+    "d1h5",
+    "e8e7",
+    "h5g5",
+    "g8f6",
+    "e4e5",
+    "f8g7",
+    "g5g7"
+   ],
+   "fen": "rnbq3r/ppppk1Qp/5n2/4P3/5p1P/8/PPPP2P1/RNB1KB1R b KQ - 0 9",
+   "name": "King's Gambit Accepted: King's Knight Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت فرس الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3167,
+    "his_line_name": "King's Gambit Accepted: King's Knight Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "f6",
+     "line_move_uci": "f7f6",
+     "his_moves": [
+      {
+       "move_san": "g4",
+       "lines": 45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "f6",
+    "Nxg5",
+    "fxg5",
+    "Qh5+",
+    "Ke7",
+    "Qxg5+",
+    "Nf6",
+    "e5",
+    "Kf7",
+    "Qxf4",
+    "Qe7",
+    "Be2",
+    "Bg7",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "f7f6",
+    "f3g5",
+    "f6g5",
+    "d1h5",
+    "e8e7",
+    "h5g5",
+    "g8f6",
+    "e4e5",
+    "e7f7",
+    "g5f4",
+    "d8e7",
+    "f1e2",
+    "f8g7",
+    "e1g1"
+   ],
+   "fen": "rnb4r/ppppqkbp/5n2/4P3/5Q1P/8/PPPPB1P1/RNB2RK1 b - - 4 11",
+   "name": "King's Gambit Accepted: King's Knight Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت فرس الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3167,
+    "his_line_name": "King's Gambit Accepted: King's Knight Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "f6",
+     "line_move_uci": "f7f6",
+     "his_moves": [
+      {
+       "move_san": "g4",
+       "lines": 45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "d6",
+    "Nxg4",
+    "Bxg4",
+    "Qxg4",
+    "Nf6",
+    "Qxf4",
+    "Nc6",
+    "Bb5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "d7d6",
+    "e5g4",
+    "c8g4",
+    "d1g4",
+    "g8f6",
+    "g4f4",
+    "b8c6",
+    "f1b5"
+   ],
+   "fen": "r2qkb1r/ppp2p1p/2np1n2/1B6/4PQ1P/8/PPPP2P1/RNB1K2R b KQkq - 2 9",
+   "name": "King's Gambit Accepted: Kieseritzky, Kolisch Defense",
+   "name_ar": "غامبيت الملك المقبول: كيسيريتزكي، دفاع كوليش",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54845,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky, Kolisch Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 d6 6.Nxg4",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "Bxg4",
+     "line_move_uci": "c8g4",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "h5",
+    "Bc4",
+    "Nh6",
+    "d4",
+    "d6",
+    "Nd3",
+    "Bg7",
+    "Nxf4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "h7h5",
+    "f1c4",
+    "g8h6",
+    "d2d4",
+    "d7d6",
+    "e5d3",
+    "f8g7",
+    "d3f4"
+   ],
+   "fen": "rnbqk2r/ppp2pb1/3p3n/7p/2BPPNpP/8/PPP3P1/RNBQK2R b KQkq - 0 9",
+   "name": "King's Gambit Accepted: Kieseritzky, Long Whip Defense",
+   "name_ar": "غامبيت الملك المقبول: كيسيريتزكي، دفاع السوط الطويل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9988,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky, Long Whip Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 h5 6.Bc4",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "Nh6",
+     "line_move_uci": "g8h6",
+     "his_moves": [
+      {
+       "move_san": "Rh7",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "h5",
+    "Bc4",
+    "Nh6",
+    "d4",
+    "d6",
+    "Nd3",
+    "f3",
+    "gxf3",
+    "gxf3",
+    "Qxf3",
+    "Bg4",
+    "Qf2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "h7h5",
+    "f1c4",
+    "g8h6",
+    "d2d4",
+    "d7d6",
+    "e5d3",
+    "f4f3",
+    "g2f3",
+    "g4f3",
+    "d1f3",
+    "c8g4",
+    "f3f2"
+   ],
+   "fen": "rn1qkb1r/ppp2p2/3p3n/7p/2BPP1bP/3N4/PPP2Q2/RNB1K2R b KQkq - 2 11",
+   "name": "King's Gambit Accepted: Kieseritzky, Long Whip Defense",
+   "name_ar": "غامبيت الملك المقبول: كيسيريتزكي، دفاع السوط الطويل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9988,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky, Long Whip Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 h5 6.Bc4",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "Nh6",
+     "line_move_uci": "g8h6",
+     "his_moves": [
+      {
+       "move_san": "Rh7",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "d6",
+    "Nxg4",
+    "h5",
+    "Nf2",
+    "Be7",
+    "d4",
+    "Bxh4",
+    "Bxf4",
+    "Bxf2+",
+    "Kxf2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "d7d6",
+    "e5g4",
+    "h7h5",
+    "g4f2",
+    "f8e7",
+    "d2d4",
+    "e7h4",
+    "c1f4",
+    "h4f2",
+    "e1f2"
+   ],
+   "fen": "rnbqk1nr/ppp2p2/3p4/7p/3PPB2/8/PPP2KP1/RN1Q1B1R b kq - 0 10",
+   "name": "King's Gambit Accepted: Kieseritzky, Kolisch Defense",
+   "name_ar": "غامبيت الملك المقبول: كيسيريتزكي، دفاع كوليش",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54845,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky, Kolisch Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 d6 6.Nxg4",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "h5",
+     "line_move_uci": "h7h5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "d6",
+    "Nxg4",
+    "Nf6",
+    "Nxf6+",
+    "Qxf6",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "d7d6",
+    "e5g4",
+    "g8f6",
+    "g4f6",
+    "d8f6",
+    "b1c3"
+   ],
+   "fen": "rnb1kb1r/ppp2p1p/3p1q2/8/4Pp1P/2N5/PPPP2P1/R1BQKB1R b KQkq - 1 8",
+   "name": "King's Gambit Accepted: Kieseritzky, Kolisch Defense",
+   "name_ar": "غامبيت الملك المقبول: كيسيريتزكي، دفاع كوليش",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54845,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky, Kolisch Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 d6 6.Nxg4",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "Nf6",
+    "Nxg4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "g8f6",
+    "e5g4"
+   ],
+   "fen": "rnbqkb1r/pppp1p1p/5n2/8/4PpNP/8/PPPP2P1/RNBQKB1R b KQkq - 0 6",
+   "name": "King's Gambit Accepted: Kieseritzky, Berlin Defense",
+   "name_ar": "غامبيت الملك المقبول: كيسيريتزكي، دفاع برلين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 9982,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky, Berlin Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 Nf6 6.Nxg4",
+    "branch": null
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "Qe7",
+    "d4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "d8e7",
+    "d2d4"
+   ],
+   "fen": "rnb1kbnr/ppppqp1p/8/4N3/3PPppP/8/PPP3P1/RNBQKB1R b KQkq - 0 6",
+   "name": "King's Gambit Accepted: Kieseritzky Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت كيسيريتزكي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9971,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Qe7",
+     "line_move_uci": "d8e7",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 14
+      },
+      {
+       "move_san": "h5",
+       "lines": 6
+      },
+      {
+       "move_san": "h6",
+       "lines": 3
+      },
+      {
+       "move_san": "d6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "g3",
+    "d4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "g4g3",
+    "d2d4"
+   ],
+   "fen": "rnbqkbnr/pppp1p1p/8/4N3/3PPp1P/6p1/PPP3P1/RNBQKB1R b KQkq - 0 6",
+   "name": "King's Gambit Accepted: Kieseritzky Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت كيسيريتزكي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9971,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "g3",
+     "line_move_uci": "g4g3",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 14
+      },
+      {
+       "move_san": "h5",
+       "lines": 6
+      },
+      {
+       "move_san": "h6",
+       "lines": 3
+      },
+      {
+       "move_san": "d6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "Bc5",
+    "Nf3",
+    "d6",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "f8c5",
+    "g1f3",
+    "d7d6",
+    "b1c3"
+   ],
+   "fen": "rnbqk1nr/ppp2ppp/3p4/2b1p3/4PP2/2N2N2/PPPP2PP/R1BQKB1R b KQkq - 1 4",
+   "name": "King's Gambit Declined: Classical Variation",
+   "name_ar": "غامبيت الملك المرفوض: التنويعة الكلاسيكية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 10029,
+    "his_line_name": "King's Gambit Declined: Classical Variation",
+    "his_family": "King's Gambit Declined",
+    "his_eco": "C30",
+    "his_line_moves": "1.e4 e5 2.f4 Bc5 3.Nf3 d6 4.Nc3",
+    "branch": null
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "d5",
+    "exd5",
+    "e4",
+    "d3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "d7d5",
+    "e4d5",
+    "e5e4",
+    "d2d3"
+   ],
+   "fen": "rnbqkbnr/ppp2ppp/8/3P4/4pP2/3P4/PPP3PP/RNBQKBNR b KQkq - 0 4",
+   "name": "King's Gambit Declined: Falkbeer Accepted, Staunton, Charousek Gambit",
+   "name_ar": "غامبيت الملك المرفوض: فالكبير المقبول، ستونتون، غامبيت تشاروسيك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 1111,
+    "his_line_name": "King's Gambit Declined: Falkbeer Accepted, Staunton, Charousek Gambit",
+    "his_family": "King's Gambit Declined",
+    "his_eco": "C31",
+    "his_line_moves": "1.e4 e5 2.f4 d5 3.exd5 e4 4.d3",
+    "branch": null
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "Nc6",
+    "Bc4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "b8c6",
+    "f1c4"
+   ],
+   "fen": "r1bqkbnr/pppp1ppp/2n5/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 3 4",
+   "name": "King's Gambit Accepted: King's Knight Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت فرس الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1055,
+    "his_line_name": "King's Gambit Accepted: King's Knight Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C34",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nc6",
+     "line_move_uci": "b8c6",
+     "his_moves": [
+      {
+       "move_san": "g5",
+       "lines": 119
+      },
+      {
+       "move_san": "d5",
+       "lines": 23
+      },
+      {
+       "move_san": "Be7",
+       "lines": 11
+      },
+      {
+       "move_san": "Nf6",
+       "lines": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "Nf6",
+    "e5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g8f6",
+    "e4e5"
+   ],
+   "fen": "rnbqkb1r/pppp1ppp/5n2/4P3/5p2/5N2/PPPP2PP/RNBQKB1R b KQkq - 0 4",
+   "name": "King's Gambit Accepted: Schallopp Defense",
+   "name_ar": "غامبيت الملك المقبول: دفاع شالوب",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 10009,
+    "his_line_name": "King's Gambit Accepted: Schallopp Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C34",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 Nf6 4.e5",
+    "branch": null
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "Bc5",
+    "d4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "f8c5",
+    "d2d4"
+   ],
+   "fen": "rnbqk1nr/pppp1ppp/8/2b5/3PPp2/5N2/PPP3PP/RNBQKB1R b KQkq - 0 4",
+   "name": "King's Gambit Accepted: King's Knight Gambit",
+   "name_ar": "غامبيت الملك المقبول: غامبيت فرس الملك",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 1055,
+    "his_line_name": "King's Gambit Accepted: King's Knight Gambit",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C34",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Bc5",
+     "line_move_uci": "f8c5",
+     "his_moves": [
+      {
+       "move_san": "g5",
+       "lines": 119
+      },
+      {
+       "move_san": "d5",
+       "lines": 23
+      },
+      {
+       "move_san": "Be7",
+       "lines": 11
+      },
+      {
+       "move_san": "Nf6",
+       "lines": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "Be7",
+    "Bc4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "f8e7",
+    "f1c4"
+   ],
+   "fen": "rnbqk1nr/ppppbppp/8/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 3 4",
+   "name": "King's Gambit Accepted: Cunningham Defense",
+   "name_ar": "غامبيت الملك المقبول: دفاع كونينغهام",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 9895,
+    "his_line_name": "King's Gambit Accepted: Cunningham Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C35",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 Be7 4.Bc4",
+    "branch": null
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 8,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "g5",
+    "h4",
+    "g4",
+    "Ne5",
+    "h5",
+    "Bc4",
+    "Rh7",
+    "d4",
+    "d6",
+    "Nxf7",
+    "Rxf7",
+    "Bxf7+",
+    "Kxf7",
+    "Bxf4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3e5",
+    "h7h5",
+    "f1c4",
+    "h8h7",
+    "d2d4",
+    "d7d6",
+    "e5f7",
+    "h7f7",
+    "c4f7",
+    "e8f7",
+    "c1f4"
+   ],
+   "fen": "rnbq1bn1/ppp2k2/3p4/7p/3PPBpP/8/PPP3P1/RN1QK2R b KQ - 0 10",
+   "name": "King's Gambit Accepted: Kieseritzky, Long Whip Defense",
+   "name_ar": "غامبيت الملك المقبول: كيسيريتزكي، دفاع السوط الطويل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9990,
+    "his_line_name": "King's Gambit Accepted: Kieseritzky, Long Whip Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C39",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 h5 6.Bc4 Rh7 7.d4",
+    "branch": {
+     "ply": 13,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": [
+      {
+       "move_san": "Bh6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 9,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d6",
+    "d4",
+    "Bg4",
+    "Bxf4",
+    "Bxf3",
+    "Qxf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "d7d6",
+    "d2d4",
+    "c8g4",
+    "c1f4",
+    "g4f3",
+    "d1f3"
+   ],
+   "fen": "rn1qkbnr/ppp2ppp/3p4/8/3PPB2/5Q2/PPP3PP/RN2KB1R b KQkq - 0 6",
+   "name": "King's Gambit Accepted: Fischer Defense",
+   "name_ar": "غامبيت الملك المقبول: دفاع فيشر",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9886,
+    "his_line_name": "King's Gambit Accepted: Fischer Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C34",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 d6 4.d4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Bg4",
+     "line_move_uci": "c8g4",
+     "his_moves": [
+      {
+       "move_san": "g5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 9,
+   "plies": 9,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d6",
+    "d4",
+    "Nf6",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "d7d6",
+    "d2d4",
+    "g8f6",
+    "b1c3"
+   ],
+   "fen": "rnbqkb1r/ppp2ppp/3p1n2/8/3PPp2/2N2N2/PPP3PP/R1BQKB1R b KQkq - 2 5",
+   "name": "King's Gambit Accepted: Fischer Defense",
+   "name_ar": "غامبيت الملك المقبول: دفاع فيشر",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9886,
+    "his_line_name": "King's Gambit Accepted: Fischer Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C34",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 d6 4.d4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "g5",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 9,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d6",
+    "d4",
+    "g5",
+    "h4",
+    "g4",
+    "Ng1"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "d7d6",
+    "d2d4",
+    "g7g5",
+    "h2h4",
+    "g5g4",
+    "f3g1"
+   ],
+   "fen": "rnbqkbnr/ppp2p1p/3p4/8/3PPppP/8/PPP3P1/RNBQKBNR b KQkq - 1 6",
+   "name": "King's Gambit Accepted: Fischer Defense",
+   "name_ar": "غامبيت الملك المقبول: دفاع فيشر",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 9890,
+    "his_line_name": "King's Gambit Accepted: Fischer Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C34",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 d6 4.d4 g5 5.h4 g4 6.Ng1",
+    "branch": null
+   }
+  },
+  {
+   "step": 24,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d5",
+    "exd5",
+    "Qxd5",
+    "Nc3",
+    "Qe6+",
+    "Be2",
+    "Bd6",
+    "O-O",
+    "Nf6",
+    "Bb5+",
+    "Bd7",
+    "Re1"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "d7d5",
+    "e4d5",
+    "d8d5",
+    "b1c3",
+    "d5e6",
+    "f1e2",
+    "f8d6",
+    "e1g1",
+    "g8f6",
+    "e2b5",
+    "c8d7",
+    "f1e1"
+   ],
+   "fen": "rn2k2r/pppb1ppp/3bqn2/1B6/5p2/2N2N2/PPPP2PP/R1BQR1K1 b kq - 9 9",
+   "name": "King's Gambit Accepted: Modern Defense",
+   "name_ar": "غامبيت الملك المقبول: الدفاع الحديث",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3475,
+    "his_line_name": "King's Gambit Accepted: Modern Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C36",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 d5 4.exd5",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Qxd5",
+     "line_move_uci": "d8d5",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 20
+      },
+      {
+       "move_san": "Bd6",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 25,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "f4",
+    "exf4",
+    "Nf3",
+    "d5",
+    "exd5",
+    "Nf6",
+    "c4",
+    "c6",
+    "d4",
+    "cxd5",
+    "c5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f2f4",
+    "e5f4",
+    "g1f3",
+    "d7d5",
+    "e4d5",
+    "g8f6",
+    "c2c4",
+    "c7c6",
+    "d2d4",
+    "c6d5",
+    "c4c5"
+   ],
+   "fen": "rnbqkb1r/pp3ppp/5n2/2Pp4/3P1p2/5N2/PP4PP/RNBQKB1R b KQkq - 0 7",
+   "name": "King's Gambit Accepted: Modern, Abbazia Defense",
+   "name_ar": "غامبيت الملك المقبول: الحديث، دفاع أباتسيا",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54829,
+    "his_line_name": "King's Gambit Accepted: Modern, Abbazia Defense",
+    "his_family": "King's Gambit Accepted",
+    "his_eco": "C36",
+    "his_line_moves": "1.e4 e5 2.f4 exf4 3.Nf3 d5 4.exd5 Nf6 5.c4 c6",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": []
+    }
+   }
+  }
+ ]
+}

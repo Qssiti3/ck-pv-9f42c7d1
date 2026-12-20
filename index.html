@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/ck-pv-9f42c7d1/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--
+    The head below is the only part of this app a search engine can read.
+    Flutter renders the application into a canvas, so once the app boots there
+    is effectively no text in the DOM at all: measured against Googlebot the
+    deployed page carried 20 characters ("Loading ChessKish...") and nothing
+    else. Everything a crawler can index therefore has to be here, in the
+    static HTML, or in the statically served pages linked from the footer.
+
+    Keep the title under ~60 characters and the description under ~160 so
+    neither is truncated in a result. Both are written to be read by a person
+    deciding whether to click, not to be a keyword list.
+  -->
+  <title>chessKish — Free Chess Analysis, Review &amp; Puzzles in Your Browser</title>
+  <meta name="description" content="Free browser chess analysis with a local Stockfish engine. Review games move by move, get plain-language explanations, explore openings and solve puzzles.">
+  <link rel="canonical" href="https://www.chesskish.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="chessKish">
+
+  <!-- Open Graph: what a link to chessKish looks like when it is shared. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="chessKish">
+  <meta property="og:title" content="chessKish — Free Chess Analysis, Review &amp; Puzzles in Your Browser">
+  <meta property="og:description" content="A local Stockfish engine, move-by-move game review with plain-language explanations, an opening explorer and puzzles. Free, no install, no account needed for the board and the engine.">
+  <meta property="og:url" content="https://www.chesskish.com/">
+  <meta property="og:image" content="https://www.chesskish.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="chessKish — free chess analysis in the browser">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="chessKish — Free Chess Analysis, Review &amp; Puzzles in Your Browser">
+  <meta name="twitter:description" content="A local Stockfish engine, move-by-move game review with plain-language explanations, an opening explorer and puzzles.">
+  <meta name="twitter:image" content="https://www.chesskish.com/og-image.png">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="chessKish">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png">
+
+  <!-- Favicon (browser tab icon) -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png"/>
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/Icon-192.png"/>
+  <link rel="shortcut icon" href="favicon.png"/>
+
+  <!--
+    Browser UI tint. This matches the application's own surface colour
+    (0xFFF6F2EA in lib/src/view/home/home_dashboard.dart). It previously said
+    #1A5DD6, a blue that appears nowhere in the app, which put a blue browser
+    bar above a warm paper interface.
+  -->
+  <meta name="theme-color" content="#f6f2ea">
+
+  <link rel="manifest" href="manifest.json">
+
+  <!--
+    Structured data. Only facts that are actually true of this application are
+    declared: there is no site search, so no SearchAction is advertised, and
+    the price really is zero.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.chesskish.com/#website",
+        "url": "https://www.chesskish.com/",
+        "name": "chessKish",
+        "alternateName": "chessKish chess analysis",
+        "description": "Free browser chess analysis: a local Stockfish engine, move-by-move game review, opening explorer and puzzles.",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://www.chesskish.com/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.chesskish.com/#organization",
+        "name": "chessKish",
+        "url": "https://www.chesskish.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.chesskish.com/icons/Icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://www.chesskish.com/#app",
+        "name": "chessKish",
+        "url": "https://www.chesskish.com/",
+        "applicationCategory": "GameApplication",
+        "applicationSubCategory": "Chess",
+        "operatingSystem": "Any modern web browser",
+        "browserRequirements": "Requires JavaScript and WebAssembly",
+        "description": "A chess analysis application that runs entirely in the browser: a local Stockfish engine, move-by-move game review with plain-language explanations, an opening explorer, an endgame tablebase and puzzles.",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Chess analysis board with a local Stockfish engine",
+          "Move-by-move game review with an accuracy score",
+          "Plain-language explanations of blunders and mistakes",
+          "Opening explorer with ECO names and move orders",
+          "Endgame tablebase",
+          "Puzzles, Puzzle Storm and Puzzle Streak",
+          "Board editor and PGN import and export"
+        ],
+        "screenshot": "https://www.chesskish.com/og-image.png",
+        "publisher": { "@id": "https://www.chesskish.com/#organization" }
+      }
+    ]
+  }
+  </script>
+
+  <!--
+    The landing page.
+
+    This is not decoration, and it is no longer just a spinner:
+
+    1. It is what a visitor actually sees while the ~12 MB WebAssembly bundle
+       downloads, so it is the first impression of the product.
+
+    2. It is the only readable text in the document. Because it is genuinely
+       rendered to every visitor before the app takes over, putting the
+       product's real description here is honest rather than hidden text: a
+       person and a crawler read the same words.
+
+    3. It is plain page content, not a gate. It used to be a full-viewport
+       overlay that had to be dismissed before the application appeared;
+       that is gone. The application now boots straight into view and this
+       markup scrolls beneath it as the site's readable text. There is no
+       button to press and nothing to un-hide.
+
+    There is therefore no runtime to install. scripts/inject-loading-shell.mjs
+    still post-processes this file (it rewrites the bootstrap tag to append the
+    build stamp that busts the loader cache after a deploy), but it no longer
+    injects a dismissal script and does not depend on any data-* hook here.
+
+    The document may contain exactly one <h1>; the section titles below are
+    <h2> on purpose. scripts/verify_web_seo.mjs asserts that, along with the
+    hrefs that keep the five statically served pages reachable from here.
+  -->
+  <style>
+    /*
+      Brand tokens.
+
+      Two palettes have to live together here and this is the only place that
+      decides how: the *warm* one is the application's own
+      (lib/src/view/home/home_dashboard.dart — paper 0xFFF6F2EA, coffee accent
+      0xFF9A6B3F), and the *blue* one is the shipped app icon
+      (web/icons/Icon-512.png, sampled: #0055FF dominant, #08A9FD highlight,
+      #001180 depth). They were drifting apart, which is why the icon looked
+      foreign next to the page: the icon is neon blue and every surface here was
+      coffee brown. Neither is wrong, so neither is dropped — warm stays the
+      structure, blue becomes the light source. A single accent used everywhere
+      reads as flat; a warm base with a cool highlight reads as designed.
+    */
+    /* --- the page itself, not a gate --------------------------------------
+           This block used to be `position: fixed; inset: 0; z-index: 2147483647`
+           — a full-viewport overlay that hid the application until the visitor
+           pressed a button. It is now ordinary in-flow content: the app boots
+           straight into view and this copy scrolls underneath it as the page's
+           crawlable text.
+
+           Why it stays at all: Flutter draws to a canvas, so after boot the DOM
+           contains no words. This markup is the only indexable text the site
+           has. It is deliberately the same words a human reads — never hidden
+           text, which is a search-engine penalty.
+
+           The `--*` tokens remain the single source of truth for the palette:
+           warm paper/coffee from the application (lib/src/view/home/
+           home_dashboard.dart — 0xFFF6F2EA, 0xFF9A6B3F) plus the blue of the
+           shipped icon (web/icons/Icon-512.png — #0055FF, #08A9FD, #001180).
+           Warm stays the structure; blue is the light source.
+    */
+    .app-loading-shell {
+      --paper: #f6f2ea;
+      --paper-deep: #efe8db;
+      --surface: #fffdf8;
+      --card: #fbf8f1;
+      --ink: #26221c;
+      --ink-soft: #5f5648;
+      --ink-faint: #8a8378;
+      --line: #e7e0d2;
+      --accent: #9a6b3f;
+      --accent-deep: #7e5630;
+      --accent-soft: #efd3ac;
+      --blue: #0055ff;
+      --blue-bright: #08a9fd;
+      --blue-deep: #001180;
+      --radius: 16px;
+      --radius-sm: 11px;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(1180px 660px at 50% -14%, rgba(255, 253, 248, 0.95) 0%, rgba(255, 253, 248, 0) 60%),
+        radial-gradient(720px 460px at 88% 6%, rgba(8, 169, 253, 0.09) 0%, rgba(8, 169, 253, 0) 68%),
+        radial-gradient(640px 520px at 4% 22%, rgba(154, 107, 63, 0.09) 0%, rgba(154, 107, 63, 0) 66%);
+      color: var(--ink);
+      font: 400 16px/1.6 "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      /* Scrolls in the normal document flow. No `overflow: auto`, because that
+         would trap the sticky nav inside this box instead of the viewport. */
+      min-height: 100vh;
+    }
+    .app-landing {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 32px 76px;
+      box-sizing: border-box;
+    }
+
+    /* --- sticky top bar ---------------------------------------------------
+           Frosted rather than solid: the page scrolls under it, which is what
+           separates "a website" from "a dialog someone left open". ---------- */
+    .app-landing-nav {
+      position: sticky;
+      top: 0;
+      z-index: 3;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      padding: 15px 0 14px;
+      margin-bottom: 30px;
+      background: rgba(246, 242, 234, 0.88);
+      backdrop-filter: saturate(150%) blur(10px);
+      -webkit-backdrop-filter: saturate(150%) blur(10px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset;
+    }
+
+    /* --- hero ------------------------------------------------------------- */
+    .app-landing-hero {
+      padding: 26px 0 46px;
+    }
+    .app-landing-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 20px;
+      padding: 7px 15px 7px 11px;
+      border: 1px solid rgba(0, 85, 255, 0.22);
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(8, 169, 253, 0.1), rgba(0, 85, 255, 0.05));
+      text-transform: uppercase;
+      letter-spacing: 0.085em;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #14509e;
+    }
+    .app-landing-eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--blue);
+      box-shadow: 0 0 0 3px rgba(0, 85, 255, 0.16);
+    }
+    .app-loading-shell h1 {
+      margin: 0 0 20px;
+      max-width: 22ch;
+      font-size: clamp(33px, 5.4vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.032em;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    /*
+      The one flourish: a warm-to-cool hairline under the last phrase.
+      `box-decoration-break: clone` is required, not decorative — the marked
+      phrase wraps onto a second line at every real width, and without it the
+      gradient is computed across the whole box, so the visible underline stops
+      dead in the middle of a word.
+    */
+    .app-landing-mark {
+      background-image: linear-gradient(92deg, var(--accent) 0%, var(--accent-deep) 44%, var(--blue) 100%);
+      background-repeat: no-repeat;
+      background-position: 0 100%;
+      background-size: 100% 3px;
+      padding-bottom: 4px;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+    .app-landing-lead {
+      margin: 0 0 34px;
+      max-width: 66ch;
+      font-size: clamp(16.5px, 2.05vw, 18.5px);
+      line-height: 1.68;
+      color: var(--ink-soft);
+    }
+    /* --- brand + navigation ----------------------------------------------- */
+    .app-landing-top,
+    .app-loading-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      margin: 0;
+      font-weight: 700;
+      font-size: 21px;
+      letter-spacing: -0.012em;
+      color: var(--ink);
+    }
+    /*
+      The real icon, not a glyph. The page used to draw U+265E (a text knight)
+      on a coffee square, which meant the tab icon, the installed app icon and
+      the landing page mark were three different things. The shipped 192px PNG
+      is the actual brand asset, so it is used directly.
+    */
+    .app-landing-top img,
+    .app-loading-brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      flex: none;
+      display: block;
+      box-shadow:
+        0 0 0 1px rgba(0, 17, 128, 0.14),
+        0 4px 12px rgba(0, 85, 255, 0.2);
+    }
+
+    @media (max-width: 720px) {
+      .app-landing { padding: 0 18px 52px; }
+      .app-landing-nav { padding: 12px 0; margin-bottom: 22px; gap: 8px 16px; }
+      .app-landing-top img, .app-loading-brand img { width: 34px; height: 34px; }
+      .app-landing-hero { padding: 14px 0 34px; }
+    }
+
+    /* --- the copy is removed, not covered -------------------------------
+       The landing markup above exists for exactly one reader: a search
+       crawler. Flutter renders the application into a canvas, so once the app
+       boots the DOM holds no words at all, and this markup is the only text
+       a crawler can index. It must therefore stay in the document.
+
+       It must equally not be *seen*. Relying on Flutter's canvas to paint over
+       it was not good enough: `flutter-view` is injected as an absolutely
+       positioned sibling, and at some window sizes and device pixel ratios the
+       page stayed on screen behind/instead of the app — reported three times as
+       "the window is still there". A layout that happens to work is not a fix.
+
+       So the rule is explicit. `data-app-open` is set by the inline script
+       below, the moment the app is known to be starting, and it takes the whole
+       block out of the layout. Removing it from the flow rather than hiding it
+       with opacity also means it can never sit invisibly over a tap target.
+
+       It is deliberately NOT `display:none` from the start: that would hide the
+       site from a crawler and from a visitor whose browser cannot run the
+       script, which is the entire point of the markup being here.
+       ------------------------------------------------------------------- */
+    html[data-app-open] #app-loading-shell {
+      display: none !important;
+    }
+
+    /* --- boot progress ----------------------------------------------------
+       Why this exists: the application is a ~14 MB WebAssembly download
+       (main.dart.wasm plus the skwasm renderer). Until it paints, the page
+       holds no visible content at all, so a visitor on a slow connection
+       stares at a blank white page for minutes with nothing to tell them
+       apart from a page that has crashed. "The site is a white screen" is
+       what that looks like from the outside.
+
+       It is deliberately NOT visible to a crawler and NOT visible without
+       JavaScript: `data-app-open` is only ever set by the inline script
+       further down, so in both of those cases this rule never matches and
+       the block stays out of the layout. It is also NOT part of
+       #app-loading-shell, because scripts/probe_shell_removal.mjs asserts
+       that every sized box inside that element is gone.
+
+       The message is kept under 40 characters in every state on purpose:
+       that probe measures document.body.innerText and fails at 40. */
+    #app-boot {
+      display: none;
+    }
+    html[data-app-open] {
+      background-color: #f6f2ea;
+    }
+    html[data-app-open] #app-boot {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483000;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      background: #fff7f3;
+      color: #26221c;
+      font: 500 14px/1.4 "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      opacity: 1;
+      transition: opacity 320ms ease;
+    }
+    html[data-app-open] #app-boot.boot-done { opacity: 0; pointer-events: none; }
+    html[data-app-open][data-app-ready] #app-boot { display: none !important; }
+    /* Skeleton of the real layout: top bar, centred card, bottom bar on phones.
+       Shapes only, no text, so nothing here reads as a number or a size. */
+    #app-boot .sk {
+      position: relative;
+      overflow: hidden;
+      background: #ece4d6;
+      border-radius: 10px;
+    }
+    #app-boot .sk::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(100deg, rgba(255,255,255,0) 20%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 80%);
+      transform: translateX(-100%);
+      animation: boot-shimmer 1500ms ease-in-out infinite;
+    }
+    @keyframes boot-shimmer { to { transform: translateX(100%); } }
+    #app-boot .boot-top {
+      flex: none;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      height: 63px;
+      padding: 0 32px;
+      background: #fffdf8;
+      border-bottom: 1px solid #e7e0d2;
+    }
+    #app-boot .boot-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #26221c;
+      flex: none;
+    }
+    #app-boot .boot-brand img { width: 30px; height: 30px; border-radius: 8px; display: block; }
+    #app-boot .boot-brand b { font-weight: 600; }
+    #app-boot .boot-nav { display: flex; gap: 30px; margin-left: 30px; }
+    #app-boot .boot-nav .sk { width: 52px; height: 12px; border-radius: 6px; }
+    #app-boot .boot-nav .sk:first-child { background: #e3c9a6; }
+    #app-boot .boot-space { flex: 1; }
+    #app-boot .boot-search { width: 260px; height: 40px; border-radius: 10px; }
+    #app-boot .boot-bell { width: 28px; height: 28px; border-radius: 50%; }
+    #app-boot .boot-signin { width: 101px; height: 40px; border-radius: 20px; }
+    #app-boot .boot-mtitle, #app-boot .boot-mavatar { display: none; }
+    #app-boot .boot-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      min-height: 0;
+    }
+    #app-boot .boot-card {
+      width: min(420px, 100%);
+      box-sizing: border-box;
+      padding: 23px 24px 24px;
+      background: #fffdf8;
+      border: 1px solid #e7e0d2;
+      border-radius: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      animation: boot-rise 600ms cubic-bezier(.2, .7, .2, 1) both;
+    }
+    @keyframes boot-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    #app-boot .boot-tabs { width: 100%; height: 52px; border-radius: 14px; }
+    #app-boot .boot-icon { width: 68px; height: 68px; border-radius: 18px; margin-top: 8px; }
+    #app-boot .boot-l1 { width: 62%; height: 18px; border-radius: 8px; margin-top: 6px; }
+    #app-boot .boot-l2 { width: 88%; height: 12px; border-radius: 6px; }
+    #app-boot .boot-l3 { width: 52%; height: 12px; border-radius: 6px; margin-top: -8px; }
+    #app-boot .boot-input { width: 100%; height: 42px; border-radius: 12px; margin-top: 6px; }
+    #app-boot .boot-btn { width: 100%; height: 48px; border-radius: 12px; background: #d9bf9d; }
+    #app-boot .boot-bottom {
+      display: none;
+      flex: none;
+      height: 68px;
+      background: #f3ebe8;
+      justify-content: space-around;
+      align-items: center;
+      padding: 0 8px;
+    }
+    #app-boot .boot-tab { display: flex; flex-direction: column; align-items: center; gap: 7px; width: 25%; }
+    #app-boot .boot-tab .sk:first-child { width: 64px; height: 30px; border-radius: 15px; }
+    #app-boot .boot-tab .sk:last-child { width: 38px; height: 9px; border-radius: 5px; }
+    #app-boot .boot-tab.on .sk:first-child { background: #fbd9c0; }
+    /* smooth progress line, no numbers */
+    #app-boot .boot-bar {
+      position: absolute;
+      left: 0; right: 0; top: 0;
+      height: 3px;
+      background: rgba(154, 107, 63, 0.12);
+    }
+    #app-boot .boot-fill {
+      height: 100%;
+      width: 6%;
+      background: linear-gradient(90deg, #9a6b3f 0%, #0055ff 100%);
+      border-radius: 0 3px 3px 0;
+      transition: width 900ms cubic-bezier(.25, .8, .25, 1);
+      box-shadow: 0 0 10px rgba(0, 85, 255, 0.45);
+    }
+    #app-boot .boot-msg {
+      position: absolute;
+      left: 0; right: 0; bottom: 84px;
+      margin: 0;
+      text-align: center;
+      color: #7a6e5e;
+      font-size: 14px;
+      min-height: 1.4em;
+      opacity: 0;
+      pointer-events: none;
+    }
+    #app-boot[data-slow] .boot-msg { opacity: 1; pointer-events: auto; }
+    #app-boot[data-slow] .boot-msg {
+      width: max-content;
+      max-width: calc(100% - 32px);
+      margin: 0 auto;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid #e2cdb6;
+      color: #26221c;
+      font-weight: 600;
+      box-shadow: 0 2px 10px rgba(38, 34, 28, 0.08);
+    }
+    @media (max-width: 720px) {
+      #app-boot .boot-top { height: 56px; padding: 0 16px; justify-content: space-between; background: transparent; border-bottom: 0; }
+      #app-boot .boot-brand, #app-boot .boot-nav, #app-boot .boot-space, #app-boot .boot-search, #app-boot .boot-bell, #app-boot .boot-signin { display: none; }
+      #app-boot .boot-mavatar { display: block; width: 26px; height: 26px; border-radius: 50%; }
+      #app-boot .boot-mtitle { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 600; }
+      #app-boot .boot-mtitle img { width: 24px; height: 24px; border-radius: 6px; }
+      #app-boot .boot-top::after { content: ""; width: 26px; }
+      #app-boot .boot-main { padding: 14px; }
+      #app-boot .boot-bottom { display: flex; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #app-boot .sk::after, #app-boot .boot-card { animation: none; }
+    }
+    #app-boot[data-slow] {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="app-loading-shell" class="app-loading-shell">
+    <div class="app-landing">
+      <header class="app-landing-nav">
+        <!--
+          The real icon. alt carries the name and the visible text is hidden from
+          assistive tech, so a screen reader announces "chessKish" once instead
+          of twice. (alt="" would have been wrong too: this mark is not
+          decorative, it is the brand name.)
+        -->
+        <p class="app-landing-top">
+          <img src="/icons/Icon-192.png" width="38" height="38" alt="chessKish" decoding="async">
+          <span aria-hidden="true">chessKish</span>
+        </p>
+        <!--
+          No navigation links here. The five marketing pages that used to be
+          listed (game review, analysis board, play coach, opening explorer,
+          puzzles) were removed on 2026-09-19 — they stood between a visitor and
+          the app. Every one of those features is a screen inside the app, so
+          there is nothing left to link to from this shell: it is the app.
+        -->
+      </header>
+
+      <div class="app-landing-hero">
+        <p class="app-landing-eyebrow">Free &middot; no account &middot; runs in your browser</p>
+        <h1>
+          Chess analysis that runs <span class="app-landing-mark">in your browser</span>
+        </h1>
+        <p class="app-landing-lead">
+          A real Stockfish engine compiled to WebAssembly runs on your own machine, so analysis
+          starts instantly and your games are never uploaded to anyone. Review a game move by move,
+          get every turning point explained in plain language, explore openings, and solve puzzles.
+          No install, no queue, and no account needed for the board and the engine.
+        </p>
+      </div>
+
+      <!--
+        Links to the five static guide pages. Crawlers and no-JavaScript
+        visitors get real paths into the site's readable pages; the app itself
+        opens over this shell for everyone else.
+      -->
+      <footer class="app-landing-footer" style="margin-top:30px;padding-top:18px;border-top:1px solid #e4daca;font-size:14.5px">
+        <nav aria-label="chessKish guides">
+          <a href="/game-review" style="color:#7a5230;margin-right:18px">Game review</a>
+          <a href="/chess-analysis" style="color:#7a5230;margin-right:18px">Analysis board</a>
+          <a href="/chess-puzzles" style="color:#7a5230;margin-right:18px">Puzzles</a>
+          <a href="/chess-openings" style="color:#7a5230;margin-right:18px">Openings</a>
+          <a href="/chess-review-alternatives" style="color:#7a5230">Compare tools</a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+
+  <!--
+    For a visitor whose browser does not run JavaScript the application cannot
+    start at all, so say so plainly and point at the pages that do work. This
+    is shown *in addition to* the content above, which no longer needs hiding
+    now that there is no overlay to escape from.
+  -->
+  <div id="app-boot" role="status" aria-live="polite" aria-label="Loading">
+    <div class="boot-bar" aria-hidden="true"><div class="boot-fill" id="app-boot-fill"></div></div>
+    <div class="boot-top" aria-hidden="true">
+      <div class="sk boot-mavatar"></div>
+      <div class="boot-mtitle"><img src="/icons/Icon-192.png" width="24" height="24" alt="" decoding="async"><span>chessKish</span></div>
+      <div class="boot-brand"><img src="/icons/Icon-192.png" width="30" height="30" alt="" decoding="async"><span>chessKish</span></div>
+      <div class="boot-nav"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
+      <div class="boot-space"></div>
+      <div class="sk boot-search"></div>
+      <div class="sk boot-bell"></div>
+      <div class="sk boot-signin"></div>
+    </div>
+    <div class="boot-main" aria-hidden="true">
+      <div class="boot-card">
+        <div class="sk boot-tabs"></div>
+        <div class="sk boot-icon"></div>
+        <div class="sk boot-l1"></div>
+        <div class="sk boot-l2"></div>
+        <div class="sk boot-l3"></div>
+        <div class="sk boot-input"></div>
+        <div class="sk boot-btn"></div>
+      </div>
+    </div>
+    <div class="boot-bottom" aria-hidden="true">
+      <div class="boot-tab on"><div class="sk"></div><div class="sk"></div></div>
+      <div class="boot-tab"><div class="sk"></div><div class="sk"></div></div>
+      <div class="boot-tab"><div class="sk"></div><div class="sk"></div></div>
+      <div class="boot-tab"><div class="sk"></div><div class="sk"></div></div>
+    </div>
+    <p class="boot-msg" id="app-boot-msg"></p>
+  </div>
+
+  <noscript>
+    <div style="max-width:620px;margin:0 auto;padding:48px 22px;font:400 17px/1.68 'Segoe UI',system-ui,sans-serif;color:#26221c;background:#f6f2ea">
+      <h2 style="font-size:28px;line-height:1.25;margin:0 0 16px">chessKish needs JavaScript</h2>
+      <p style="color:#5f5648">
+        chessKish is a chess analysis application that runs entirely in your browser using
+        WebAssembly, so it cannot start with JavaScript disabled.
+      </p>
+      <p style="color:#5f5648">
+        Everything it does &mdash; reviewing a finished game move by move with every turning point
+        explained in plain language, following variations against a local Stockfish engine, playing
+        against a coach that explains its thinking, looking up opening names and statistics, and
+        solving puzzles &mdash; happens in the application itself.
+      </p>
+      <p style="color:#5f5648;font-size:15px">
+        chessKish is an independent chess analysis application. Opening statistics and tablebase
+        data are provided by lichess.org. chessKish is not affiliated with lichess.org or Chess.com.
+      </p>
+    </div>
+  </noscript>
+
+  <!--
+    Open the app straight away.
+
+    The landing copy above exists for two readers who cannot press a button: a
+    search crawler, and a person whose browser has not run this script yet. A
+    visitor with working JavaScript should not have to read a marketing page to
+    reach a free app, and there is no longer anything on this page worth reading
+    before signing in — so the app is opened for them.
+
+    Why a stylesheet request and not `location.replace()`, and why this sits
+    *before* flutter_bootstrap.js:
+
+      * `?open=1` is the idempotency guard. A page load that already carries it
+        never navigates again, so this can never become a redirect loop, and a
+        reload or a shared link settles on the app instead of bouncing.
+      * The navigation is issued only once the server has answered that request.
+        A page served from `file://` never reaches it — the protocol guard below
+        refuses that scheme before the probe is created. (This bullet used to say
+        the probe is what tells a real deploy from a local open, and that the
+        `file://` case shows up as `error`. It does not: `file://` returns above,
+        and `error` is what the *live deployment* answers with. See the note in
+        the script.)
+      * It runs synchronously in the head, before the Flutter loader. Deferring
+        it would let the app start, draw its first frame, and then be torn down
+        by a navigation — which is what "the page reloads by itself" looks like.
+
+    ⚠️ The `http:`/`https:` test is not redundant with the `error` handler, and
+    removing it reintroduces a real bug. This document has `<base href="/ck-pv-9f42c7d1/">`, so
+    under `file://` every relative URL resolves against the *drive root*: a local
+    open of `…/build/web/index.html` would try to fetch `file:///C:/?open=1` and
+    — on the browsers that answer a missing local file with success — navigate
+    the visitor to `file:///C:/?open=1`. Measured, not theorised. Checking the
+    protocol first means the probe is never even issued off the web.
+
+    `location.replace`, not `assign`: the static page is a stepping stone, so it
+    must not sit in the back stack as somewhere to return to.
+
+    ⚠️ The `data-app-open` attribute is set on *every* path that opens the app —
+    the first load, the replay that already carries `?open=1`, and a provider
+    redirect — and it is what actually removes the landing copy (see the rule in
+    the stylesheet). Without it the copy reappears on the boot that matters,
+    which is exactly the "it is still there" report this fixes. The reload that
+    follows the probe would normally clear it, but not reliably: bundled browsers
+    and some high-DPI viewports were observed keeping the previous paint, so the
+    state is set here rather than left to the reload.
+
+    ⚠️ **Never forward away from a URL carrying an OAuth callback.** This is not
+    a style preference — it broke sign-in in production. The app reads the PKCE
+    `code` from `Uri.base` on the first frame after the redirect, and this script
+    runs before Flutter boots, so a `location.replace('?open=1')` here throws the
+    code away and the user is returned to the sign-in screen with nothing logged.
+    The callback therefore removes the copy *in place* and leaves the query
+    string for the app to consume. See `carriesCallback` below, and the parameter
+    list it shares with `lib/src/utils/web_oauth_callback_web.dart`.
+
+    ⚠️ **Removing the copy must not wait for the probe, and the probe must not
+    read a refusal as "no server".** Both were wrong at once on the live
+    deployment, and together they are why the marketing page was still on screen
+    when the user reported it for the fourth time (2026-09-20). The removal was
+    set inside `probe.onload`, and the probe could never fire it: Vercel sends
+    `X-Content-Type-Options: nosniff` on every path, `?open=1` is served as
+    `text/html`, and the browser therefore *refuses* the stylesheet and fires
+    `error` instead of `load`. Measured against the live site — the console says
+
+      Refused to apply style from 'https://www.chesskish.com/?open=1' because
+      its MIME type ('text/html') is not a supported stylesheet MIME type, and
+      strict MIME checking is enabled.
+
+    and the DOM confirmed it: `data-app-open` was never set, the shell stayed at
+    `display: block` for the whole session, and the visitor read 431 characters
+    of marketing copy over the app until Flutter's canvas happened to cover it.
+    So the attribute is now set before the probe is created, and a refused sheet
+    counts as an answer (the document itself proves the server answers — this
+    script only runs because it was served). Both are asserted by
+    scripts/verify_web_seo.mjs (B14b) and exercised in a browser by
+    scripts/probe_shell_removal.mjs, which now serves the page with the same
+    `nosniff` header the deployment sends.
+  -->
+  <script>
+    (function () {
+      // Not a web page (e.g. opened from disk): keep the readable copy, and
+      // never set data-app-open — there is no app to open.
+      if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') return;
+
+      // ⚠️ THE COPY GOES HERE — BEFORE ANY ROUND TRIP, NOT IN A CALLBACK.
+      //
+      // This is the fix for "the window is still there", reported a fourth time
+      // on 2026-09-20. The attribute used to be set inside `probe.onload`, so
+      // the copy stayed on screen until the server had answered a stylesheet
+      // request for `?open=1`. That request can never succeed on the live
+      // deployment: Vercel sends `X-Content-Type-Options: nosniff` on every
+      // path, `/` is served as `text/html`, and the browser refuses the sheet
+      // and fires `error` — never `load`. The result was that the attribute was
+      // never set at all, the shell stayed at `display: block`, and the visitor
+      // read the marketing page over the app until Flutter's canvas happened to
+      // cover it. The full measurement is in the comment above this script.
+      //
+      // Reaching this line already proves the one thing the probe was really
+      // testing — that the document came from a server over http(s). The
+      // `file://` case is refused by the protocol guard above. So a visitor with
+      // working JavaScript is going to the app and the copy goes now, with no
+      // round trip in between. A crawler, and a visitor whose browser never runs
+      // this script, still read every word: the rule that acts on this attribute
+      // hides the element, it does not remove it from the document.
+      document.documentElement.setAttribute('data-app-open', '');
+
+      // The app is already being opened. Leave the URL completely alone —
+      // anything on the query string belongs to the app.
+      if (/[?&]open=1(?:&|$)/.test(window.location.search)) return;
+
+      // A provider redirect, or the return leg of one.
+      //
+      // ⚠️ THIS BRANCH IS LOAD-BEARING AND MUST COME BEFORE THE PROBE. Supabase
+      // is configured to send the browser back to `origin + '/'` with the PKCE
+      // grant appended, i.e. `https://www.chesskish.com/?code=…`. The app reads
+      // that code exactly once, from `Uri.base` on the first frame after the
+      // redirect (see `readWebOAuthCallback`). This script runs *before* Flutter
+      // boots, so if it forwarded — `location.replace('?open=1')` — it would
+      // discard the code and the sign-in would silently never complete: the app
+      // would boot with no code, create no session, and drop the user back on
+      // the sign-in screen. That is precisely what happened when the forward was
+      // added, and it is why the copy is removed in place instead of by
+      // navigating away.
+      //
+      // The parameter names must stay in step with `_kCallbackParams` in
+      // `lib/src/utils/web_oauth_callback_web.dart`. `verify_web_oauth_routing.mjs`
+      // reads this list out of both files and fails if they drift.
+      var CALLBACK_PARAMS = ['code', 'error', 'error_code', 'error_description'];
+      var search = window.location.search;
+      var carriesCallback = CALLBACK_PARAMS.some(function (name) {
+        return new RegExp('[?&]' + name + '=').test(search);
+      });
+      if (carriesCallback) return;
+
+      // ⚠️ PERF: no second page load. The probe below used to navigate to
+      // `?open=1`, which made every visit boot the whole page twice (HTML,
+      // bootstrap, manifest, wasm start). The landing copy is already hidden by
+      // `data-app-open` above, so the app now starts on the first load.
+      return;
+
+      var forward = function () {
+        // Keep the deep-link path and its query: the SPA rewrites boot this
+        // shell at /puzzles, /more/games, ... too, and a bare '?open=1'
+        // resolves against <base href="/ck-pv-9f42c7d1/">, dropping the path and args
+        // like ?username= before the app ever sees them.
+        window.location.replace(
+          window.location.pathname +
+            (search ? search + '&open=1' : '?open=1') +
+            window.location.hash
+        );
+      };
+
+      var probe = document.createElement('link');
+      probe.rel = 'stylesheet';
+      probe.href = '?open=1';
+      probe.onload = forward;
+      // ⚠️ An error is not the same as "no server", and reading it that way left
+      // the forward dead on every real visit: the URL never became `?open=1`, so
+      // the replay branch above never ran either. A refused stylesheet is still a
+      // request that was *answered* — and on this deployment (nosniff +
+      // `text/html` for `/`) it is the only answer this probe ever gets. The
+      // document itself is the proof that the server is there; this script only
+      // runs because it was served. So both outcomes forward.
+      probe.onerror = forward;
+      document.head.appendChild(probe);
+    })();
+  </script>
+
+  <script>
+  // Keep ONE current copy of cached data: delete every Cache Storage entry that
+  // is not the current engine cache. Old versions of the app used other names.
+  // Runs after the first paint so it never competes with startup.
+  (function () {
+    try {
+      if (!('caches' in window)) return;
+      var keep = { 'cee-engine-v4': 1 };
+      setTimeout(function () {
+        caches.keys().then(function (ks) {
+          ks.forEach(function (k) { if (!keep[k]) caches.delete(k); });
+        }).catch(function () {});
+      }, 8000);
+    } catch (e) {}
+  })();
+</script>
+
+<!--
+    chesskish:resilient-fetch - installed BEFORE flutter_bootstrap.js, so every
+    asset request the engine makes goes through it.
+
+    WHY THIS EXISTS. The Flutter engine never retries an asset fetch. Measured
+    on 2026-10-10 by dropping the connection for 5 seconds in the middle of a
+    boot: one request to assets/FontManifest.json came back as
+    "TypeError: Failed to fetch", and the app then sat on the boot screen
+    forever - painted=false at t=35s, no error surfaced, no second attempt.
+    On a weak connection that single lost packet is the entire bug, and it is
+    what "the download breaks in the background" describes.
+
+    WHAT IT DOES
+      * GET and HEAD only. A POST that timed out may already have been applied
+        on the server, so it is never replayed.
+      * A network-level failure - fetch() rejects, or the body dies half way
+        through - is retried with backoff, up to 5 attempts.
+      * Boot-critical assets are read through response.clone(), so a transfer
+        that dies mid-download is caught here and retried. The ORIGINAL
+        Response is handed back untouched, so .url, .status, .headers and the
+        ReadableStream that WebAssembly.compileStreaming needs all stay real.
+      * HTTP error statuses are NOT retried (except 502/503/504), so a genuine
+        404 or 401 is reported at once instead of being hammered.
+      * Bytes received are counted into window.__chesskishBootProgress, which
+        the boot indicator below reads to tell "still downloading" apart from
+        "the connection has stopped".
+  -->
+  <script>
+    (function () {
+      if (window.__chesskishResilientFetch) return;
+      window.__chesskishResilientFetch = true;
+
+      if (typeof window.fetch !== 'function') return;
+      var nativeFetch = window.fetch.bind(window);
+
+      var MAX_ATTEMPTS = 60;
+      var BASE_BACKOFF = 500;
+      var MAX_BACKOFF = 4000;
+
+      // How long a failed request keeps being retried, measured from the first
+      // attempt. A fixed attempt count is the wrong shape here: measured on
+      // 2026-10-10, five attempts with backoff gives up after 15.5 seconds,
+      // which does not survive an ordinary mobile outage - a 32-second drop
+      // still ended with a wedged engine. So the budget is a clock, and the
+      // backoff saturates at 10s so retries stay cheap during a long outage.
+      //
+      // Boot-critical assets get three minutes: the app genuinely cannot start
+      // without them, and the boot indicator explains the wait. Everything else
+      // gets twenty seconds, so an app-level call fails fast enough for the app
+      // to show its own error instead of hanging behind ours.
+      var BOOT_BUDGET_MS = 180000;
+      var OTHER_BUDGET_MS = 20000;
+
+      // Losing any of these leaves the engine wedged with no way back.
+      //
+      // The leading slash is deliberately NOT required. The engine requests
+      // its own assets with a *relative* URL - the retry log shows
+      // "assets/FontManifest.json", and the engine's own error reads
+      // `failed to complete HTTP request to fetch "assets/FontManifest.json"`.
+      // Anchoring on "/assets/..." therefore matched nothing, FontManifest fell
+      // through to the short twenty-second budget, gave up nine attempts in,
+      // and the app stayed wedged. Measured 2026-10-10.
+      var BOOT_CRITICAL = new RegExp(
+        '(main\\.dart\\.wasm)' +
+          '|(canvaskit\\/(skwasm|canvaskit)\\.wasm)' +
+          '|(assets\\/FontManifest\\.json)' +
+          '|(assets\\/AssetManifest)' +
+          '|(assets\\/fonts\\/)' +
+          '|(assets\\/packages\\/)',
+      );
+
+      var progress = {bytes: 0, at: Date.now()};
+      window.__chesskishBootProgress = progress;
+
+      function abortError() {
+        try {
+          return new DOMException('Aborted', 'AbortError');
+        } catch (e) {
+          var err = new Error('Aborted');
+          err.name = 'AbortError';
+          return err;
+        }
+      }
+
+      function isAbort(err) {
+        return !!err && (err.name === 'AbortError' || err.code === 20);
+      }
+
+      function wait(ms, signal) {
+        return new Promise(function (resolve, reject) {
+          var timer = setTimeout(resolve, ms);
+          if (!signal) return;
+          if (signal.aborted) {
+            clearTimeout(timer);
+            reject(abortError());
+            return;
+          }
+          signal.addEventListener(
+            'abort',
+            function () {
+              clearTimeout(timer);
+              reject(abortError());
+            },
+            {once: true},
+          );
+        });
+      }
+
+      function urlOf(input) {
+        if (typeof input === 'string') return input;
+        if (input && typeof input.url === 'string') return input.url;
+        return '';
+      }
+
+      function methodOf(input, init) {
+        var m = (init && init.method) || (input && input.method) || 'GET';
+        return String(m).toUpperCase();
+      }
+
+      // Drains the teed copy so the whole body is known to have arrived.
+      function drain(response) {
+        if (!response.body || typeof response.body.getReader !== 'function') {
+          return Promise.resolve();
+        }
+        var reader = response.body.getReader();
+        var pump = function () {
+          return reader.read().then(function (chunk) {
+            if (chunk.done) return undefined;
+            if (chunk.value && chunk.value.length) {
+              progress.bytes += chunk.value.length;
+              progress.at = Date.now();
+            }
+            return pump();
+          });
+        };
+        return pump();
+      }
+
+      window.fetch = function (input, init) {
+        var url = urlOf(input);
+        var method = methodOf(input, init);
+
+        if (method !== 'GET' && method !== 'HEAD') {
+          return nativeFetch(input, init);
+        }
+        if (/^(blob:|data:)/i.test(url)) {
+          return nativeFetch(input, init);
+        }
+
+        var verify = BOOT_CRITICAL.test(url);
+        var deadline = Date.now() + (verify ? BOOT_BUDGET_MS : OTHER_BUDGET_MS);
+        var callerSignal = (init && init.signal) || (input && input.signal) || null;
+
+        // Boot-critical assets deliberately do NOT carry the caller's abort
+        // signal. Measured on 2026-10-10: the engine abandons a pending asset
+        // request roughly 30 seconds in, and that abort was cancelling the very
+        // retry that was about to succeed once the connection returned. A
+        // 32-second outage still ended with a wedged engine even though the
+        // retry budget was three minutes - nine attempts, then the engine's
+        // abort, then "TypeError: Failed to fetch". The engine has no other way
+        // to load these assets, so waiting for them is strictly better than
+        // being cancelled.
+        var sendInput = input;
+        var sendInit = init;
+        var waitSignal = callerSignal;
+        if (verify) {
+          waitSignal = null;
+          if (sendInit && sendInit.signal) {
+            var clonedInit = {};
+            for (var initKey in sendInit) {
+              if (Object.prototype.hasOwnProperty.call(sendInit, initKey)) {
+                clonedInit[initKey] = sendInit[initKey];
+              }
+            }
+            clonedInit.signal = null;
+            sendInit = clonedInit;
+          } else if (
+            sendInput &&
+            typeof sendInput !== 'string' &&
+            sendInput.signal
+          ) {
+            try {
+              sendInput = new Request(sendInput, {signal: null});
+            } catch (e) {
+              sendInput = input;
+            }
+          }
+        }
+
+        var canRetry = function (n) {
+          return n < MAX_ATTEMPTS && Date.now() < deadline;
+        };
+
+        var attempt = function (n) {
+          var backoff = Math.min(BASE_BACKOFF * Math.pow(2, n - 1), MAX_BACKOFF);
+          return nativeFetch(sendInput, sendInit).then(
+            function (response) {
+              var transientStatus =
+                response.status === 502 ||
+                response.status === 503 ||
+                response.status === 504;
+              if (transientStatus && canRetry(n)) {
+                return wait(backoff, waitSignal).then(function () {
+                  return attempt(n + 1);
+                });
+              }
+              if (!verify || !response.ok || !response.body) return response;
+
+              var copy;
+              try {
+                copy = response.clone();
+              } catch (e) {
+                return response;
+              }
+              return drain(copy).then(
+                function () {
+                  return response;
+                },
+                function (err) {
+                  if (!canRetry(n) || isAbort(err)) throw err;
+                  return wait(backoff, waitSignal).then(function () {
+                    return attempt(n + 1);
+                  });
+                },
+              );
+            },
+            function (err) {
+              if (!canRetry(n) || isAbort(err)) throw err;
+              return wait(backoff, waitSignal).then(function () {
+                return attempt(n + 1);
+              });
+            },
+          );
+        };
+
+        return attempt(1);
+      };
+    })();
+  </script>
+
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+
+    Do not reformat this tag: scripts/inject-loading-shell.mjs rewrites it to
+    append the build stamp that busts the bootstrap cache after a deploy.
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+
+  <!-- Diagnostics: inactive unless the URL has ?perf=1 (kept for the session). Logs frame drops, long tasks, engine worker replies and slow requests with copy/save buttons. -->
+  <script>
+(function () {
+  try {
+    var qs = location.search;
+    if (qs.indexOf('perf=0') !== -1) { sessionStorage.removeItem('ckperf'); return; }
+    if (qs.indexOf('perf=1') !== -1) sessionStorage.setItem('ckperf', '1');
+    if (!sessionStorage.getItem('ckperf')) return;
+    var T0 = performance.now(), LOG = [], MAXLOG = 600;
+    var routes = {};
+    function now() { return performance.now(); }
+    function stamp() { return ((now() - T0) / 1000).toFixed(1) + 's'; }
+    function path() { return location.pathname || '/'; }
+    function R(p) { return routes[p] || (routes[p] = { sec: 0, frames: 0, drops: 0, worst: 0, lt: 0, ltn: 0 }); }
+    var panel, body, tbl, shown = true, big = false;
+    function log(kind, msg) {
+      var line = stamp() + ' ' + kind + ' ' + path() + ' ' + msg;
+      LOG.push(line);
+      if (LOG.length > MAXLOG) LOG.shift();
+      try { sessionStorage.setItem('ckperf_log', LOG.slice(-300).join('\n')); } catch (e) {}
+      draw();
+    }
+    var drawQueued = false;
+    function draw() {
+      if (drawQueued || !body) return;
+      drawQueued = true;
+      setTimeout(function () {
+        drawQueued = false;
+        if (!body) return;
+        var n = big ? 40 : 6;
+        body.textContent = LOG.slice(-n).join('\n');
+        var rows = [];
+        for (var p in routes) {
+          var r = routes[p];
+          rows.push(p + ' ' + r.sec.toFixed(0) + 's fps' + (r.frames / Math.max(r.sec, 1)).toFixed(0) + ' drops' + r.drops + ' worst' + Math.round(r.worst) + 'ms lt' + Math.round(r.lt) + 'ms');
+        }
+        tbl.textContent = rows.join('\n');
+      }, 250);
+    }
+    function header() {
+      var res = [];
+      try { performance.getEntriesByType('resource').forEach(function (e) { var n = e.name.split('/').pop().split('?')[0]; if (/main\.dart\.(wasm|js)|skwasm\.wasm|canvaskit\.wasm/.test(n)) res.push(n); }); } catch (e) {}
+      var rend = res.join(',').indexOf('main.dart.wasm') !== -1 ? 'skwasm(wasm)' : (res.join(',').indexOf('main.dart.js') !== -1 ? 'canvaskit(js)' : 'unknown');
+      return 'RENDERER ' + rend + ' coi=' + (self.crossOriginIsolated ? 1 : 0) + ' cores=' + navigator.hardwareConcurrency + ' mem=' + (navigator.deviceMemory || '?') + 'GB dpr=' + devicePixelRatio + ' ' + screen.width + 'x' + screen.height + ' ua=' + navigator.userAgent.replace(/^Mozilla\/5\.0 /, '').slice(0, 90);
+    }
+    // frames
+    var last = now(), secStart = last, secFrames = 0, secDrops = 0, secWorst = 0;
+    function frame(t) {
+      var d = t - last; last = t;
+      var r = R(path());
+      secFrames++; r.frames++;
+      if (d > secWorst) secWorst = d;
+      if (d > r.worst) r.worst = d;
+      if (d > 34) { secDrops++; r.drops++; if (d > 120) log('FRAME', Math.round(d) + 'ms'); }
+      if (t - secStart >= 1000) {
+        r.sec += (t - secStart) / 1000;
+        if (secDrops > 0) log('SEC', 'fps=' + secFrames + ' drops=' + secDrops + ' worst=' + Math.round(secWorst) + 'ms');
+        secStart = t; secFrames = 0; secDrops = 0; secWorst = 0;
+        draw();
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+    // long tasks and long animation frames
+    try {
+      new PerformanceObserver(function (l) {
+        l.getEntries().forEach(function (e) {
+          var r = R(path()); r.lt += e.duration; r.ltn++;
+          if (e.duration > 80) log('LONGTASK', Math.round(e.duration) + 'ms');
+        });
+      }).observe({ entryTypes: ['longtask'] });
+    } catch (e) {}
+    try {
+      new PerformanceObserver(function (l) {
+        l.getEntries().forEach(function (e) {
+          if (e.duration > 150) {
+            var s = (e.scripts && e.scripts[0]) ? (' script=' + (e.scripts[0].sourceFunctionName || e.scripts[0].invoker || '?') + ' ' + Math.round(e.scripts[0].duration) + 'ms') : '';
+            log('LOAF', Math.round(e.duration) + 'ms block=' + Math.round(e.blockingDuration || 0) + 'ms' + s);
+          }
+        });
+      }).observe({ type: 'long-animation-frame', buffered: false });
+    } catch (e) {}
+    // slow network
+    try {
+      new PerformanceObserver(function (l) {
+        l.getEntries().forEach(function (e) {
+          if (e.duration > 1500) log('NET', Math.round(e.duration) + 'ms ' + Math.round((e.transferSize || 0) / 1024) + 'KB ' + e.name.replace(/^https?:\/\//, '').slice(0, 80));
+        });
+      }).observe({ entryTypes: ['resource'] });
+    } catch (e) {}
+    // workers (engine): log creation, and time from postMessage to the next reply
+    try {
+      var OW = self.Worker;
+      if (OW) {
+        var wid = 0;
+        self.Worker = function (url, opts) {
+          var w = new OW(url, opts), id = ++wid, pend = [];
+          var u = String(url).split('/').pop().slice(0, 40);
+          log('WORKER', '#' + id + ' created ' + u);
+          var op = w.postMessage;
+          w.postMessage = function () { pend.push(now()); return op.apply(w, arguments); };
+          w.addEventListener('message', function () {
+            if (pend.length) {
+              var d = now() - pend.shift();
+              if (d > 700) log('ENGINE', 'worker#' + id + ' (' + u + ') reply ' + (d / 1000).toFixed(2) + 's');
+            }
+          });
+          return w;
+        };
+        self.Worker.prototype = OW.prototype;
+      }
+    } catch (e) {}
+    // memory
+    setInterval(function () {
+      try { if (performance.memory) log('MEM', Math.round(performance.memory.usedJSHeapSize / 1048576) + 'MB heap'); } catch (e) {}
+    }, 15000);
+    function fullText() { return header() + '\n' + Object.keys(routes).map(function (p) { var r = routes[p]; return 'ROUTE ' + p + ' ' + r.sec.toFixed(0) + 's fps' + (r.frames / Math.max(r.sec, 1)).toFixed(1) + ' drops' + r.drops + ' worst' + Math.round(r.worst) + 'ms longtasks' + r.ltn + '/' + Math.round(r.lt) + 'ms'; }).join('\n') + '\n' + LOG.join('\n'); }
+    function copy() {
+      var t = fullText();
+      function fb() { var a = document.createElement('textarea'); a.value = t; a.style.position = 'fixed'; a.style.opacity = '0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) {} a.remove(); }
+      try { navigator.clipboard.writeText(t).catch(fb); } catch (e) { fb(); }
+      log('INFO', 'copied ' + t.length + ' chars');
+    }
+    function save() {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([fullText()], { type: 'text/plain' }));
+      a.download = 'chesskish-perf-' + Date.now() + '.txt';
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+    function btn(label, fn) {
+      var b = document.createElement('button');
+      b.textContent = label; b.onclick = fn;
+      b.style.cssText = 'font:11px monospace;padding:4px 8px;margin:0 4px 4px 0;background:#333;color:#fff;border:1px solid #888;border-radius:4px';
+      return b;
+    }
+    function build() {
+      panel = document.createElement('div');
+      panel.id = 'ck-perf';
+      panel.style.cssText = 'position:fixed;left:0;bottom:0;right:0;max-height:55vh;overflow:auto;z-index:2147483647;background:rgba(0,0,0,.82);color:#9f9;font:10px/1.3 monospace;padding:4px 6px;white-space:pre-wrap;word-break:break-all';
+      var bar = document.createElement('div');
+      bar.appendChild(btn('Copy', copy));
+      bar.appendChild(btn('Save', save));
+      bar.appendChild(btn('Big', function () { big = !big; draw(); }));
+      bar.appendChild(btn('Clear', function () { LOG.length = 0; for (var p in routes) delete routes[p]; draw(); }));
+      bar.appendChild(btn('Hide', function () { shown = !shown; tbl.style.display = body.style.display = shown ? '' : 'none'; }));
+      panel.appendChild(bar);
+      var hd = document.createElement('div'); hd.textContent = header(); hd.style.color = '#ff9'; panel.appendChild(hd);
+      tbl = document.createElement('div'); tbl.style.color = '#9cf'; panel.appendChild(tbl);
+      body = document.createElement('div'); panel.appendChild(body);
+      document.body.appendChild(panel);
+      log('INFO', 'perf monitor on. Use the app normally, then tap Copy or Save. perf=0 in the URL turns it off.');
+      setTimeout(function () { hd.textContent = header(); }, 5000);
+    }
+    if (document.body) build(); else document.addEventListener('DOMContentLoaded', build);
+  } catch (e) { /* diagnostics must never break the app */ }
+})();
+  </script>
+
+  <script>
+    (function () {
+      var boot = document.getElementById('app-boot');
+      if (!boot) return;
+      var msg = document.getElementById('app-boot-msg');
+      var started = Date.now();
+      var engineSeenAt = 0;
+
+      var engine = function () {
+        return (
+          document.querySelector('flutter-view') ||
+          document.querySelector('flt-glass-pane') ||
+          document.querySelector('flutter-glass-pane')
+        );
+      };
+
+      var findCanvas = function (host) {
+        if (!host) return null;
+        var c = host.querySelector ? host.querySelector('canvas') : null;
+        if (!c && host.shadowRoot) {
+          c = host.shadowRoot.querySelector('canvas');
+        }
+        if (!c) {
+          var kids = host.querySelectorAll ? host.querySelectorAll('*') : [];
+          for (var i = 0; i < kids.length && !c; i++) {
+            if (kids[i].shadowRoot) {
+              c = kids[i].shadowRoot.querySelector('canvas');
+            }
+          }
+        }
+        return c;
+      };
+
+      var painted = function () {
+        var host = engine();
+        if (!host) return false;
+        var c = findCanvas(host);
+        return !!(c && c.width > 0 && c.height > 0);
+      };
+
+      var stop = function () {
+        window.clearInterval(tick);
+        if (fill) fill.style.width = '100%';
+        boot.classList.add('boot-done');
+        window.setTimeout(function () {
+          document.documentElement.setAttribute('data-app-ready', '');
+          if (boot.parentNode) {
+            boot.parentNode.removeChild(boot);
+          }
+        }, 340);
+      };
+
+      // The resilient fetch layer above counts every byte the engine pulls
+      // down. That turns "is it still working?" into something the page can
+      // actually answer, instead of guessing from elapsed time alone.
+      var progress = window.__chesskishBootProgress || null;
+      var lastBytes = 0;
+      var lastMoveAt = Date.now();
+
+      var fill = document.getElementById('app-boot-fill');
+      var shown = 0.06;
+      var tick = window.setInterval(function () {
+        var now = Date.now();
+        if (painted()) {
+          stop();
+          return;
+        }
+        var host = engine();
+        if (host) {
+          if (!engineSeenAt) engineSeenAt = now;
+          if (now - engineSeenAt > 8000) {
+            stop();
+            return;
+          }
+        }
+
+        var bytes = progress ? progress.bytes : 0;
+        if (bytes > lastBytes) {
+          lastBytes = bytes;
+          lastMoveAt = now;
+        }
+
+        var s = (now - started) / 1000;
+        // Smooth bar: whichever is further along, real bytes or an easing
+        // curve over time. It only moves forward and never reaches the end
+        // until the app has painted.
+        var byBytes = Math.min(bytes / (18 * 1048576), 1) * 0.92;
+        var byTime = 0.9 * (1 - Math.exp(-s / 14));
+        var want = Math.min(Math.max(byBytes, byTime, shown), 0.95);
+        shown = want;
+        if (fill) fill.style.width = Math.max(6, Math.round(want * 100)) + '%';
+
+        // Only offer the reload once the transfer has genuinely stopped
+        // moving. While bytes are still arriving, "reload" is the worst
+        // advice available: it throws away everything already downloaded.
+        // A link that stops moving is the failure a visitor cannot see: the
+        // boot screen keeps its gentle easing bar and the retry layer below
+        // keeps trying for three minutes, so a dead connection looks exactly
+        // like a slow one. Eighteen seconds with no byte arriving is long
+        // enough that a working download never reaches it, and short enough
+        // that the visitor is still watching. The retries continue in the
+        // background, so a connection that comes back still recovers by
+        // itself; the state exists to say so instead of hanging.
+        var quietMs = now - lastMoveAt;
+        var stalled = s >= 6 && quietMs > 18000;
+        if (stalled) {
+          boot.setAttribute('data-slow', '');
+          msg.textContent = 'Connection problem. Tap to retry';
+        } else {
+          boot.removeAttribute('data-slow');
+          msg.textContent = '';
+        }
+      }, 500);
+
+      boot.addEventListener('click', function () {
+        if (boot.hasAttribute('data-slow')) {
+          window.location.reload();
+        }
+      });
+
+      window.addEventListener('flutter-first-frame', function () {
+        stop();
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2403 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 2,
+  "course_slug": "bishops-opening",
+  "course_id": "8be6dc93-7ba5-40eb-a7e7-b02a892f25c1",
+  "course_url": "https://www.chessigma.com/openings/bishops-opening",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "bishops-opening",
+  "order": 2,
+  "name": "Bishop's Opening",
+  "name_ar": "افتتاح الفيل",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "C20",
+   "C23",
+   "C24"
+  ],
+  "step_count": 35,
+  "line_step_count": 34,
+  "section_count": 3
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Berlin, Ponziani Gambit",
+   "title_ar": "برلين، غامبيت بونزياتي",
+   "step_from": 1,
+   "step_to": 13,
+   "step_count": 13
+  },
+  {
+   "index": 1,
+   "title": "Bishop's Opening",
+   "title_ar": "افتتاح الفيل",
+   "step_from": 14,
+   "step_to": 33,
+   "step_count": 20
+  },
+  {
+   "index": 2,
+   "title": "Boi Variation",
+   "title_ar": "تنويعة بوي",
+   "step_from": 34,
+   "step_to": 35,
+   "step_count": 2
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "exd4",
+    "Nf3",
+    "Nc6",
+    "e5",
+    "Ng4",
+    "O-O",
+    "Ngxe5",
+    "Nxe5",
+    "Nxe5",
+    "Re1",
+    "d6",
+    "f4",
+    "Be7",
+    "fxe5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "g1f3",
+    "b8c6",
+    "e4e5",
+    "f6g4",
+    "e1g1",
+    "g4e5",
+    "f3e5",
+    "c6e5",
+    "f1e1",
+    "d7d6",
+    "f2f4",
+    "f8e7",
+    "f4e5"
+   ],
+   "fen": "r1bqk2r/ppp1bppp/3p4/4P3/2Bp4/8/PPP3PP/RNBQR1K1 b kq - 0 10",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "exd4",
+    "Nf3",
+    "Nc6",
+    "e5",
+    "d5",
+    "Bb5",
+    "Ne4",
+    "Nxd4",
+    "Bd7",
+    "Bxc6",
+    "bxc6",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "g1f3",
+    "b8c6",
+    "e4e5",
+    "d7d5",
+    "c4b5",
+    "f6e4",
+    "f3d4",
+    "c8d7",
+    "b5c6",
+    "b7c6",
+    "e1g1"
+   ],
+   "fen": "r2qkb1r/p1pb1ppp/2p5/3pP3/3Nn3/8/PPP2PPP/RNBQ1RK1 b kq - 1 9",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "exd4",
+    "Nf3",
+    "Bc5",
+    "e5",
+    "Ng4",
+    "h3",
+    "Nxf2",
+    "Kxf2",
+    "d3+",
+    "Kf1",
+    "dxc2",
+    "Qxc2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "g1f3",
+    "f8c5",
+    "e4e5",
+    "f6g4",
+    "h2h3",
+    "g4f2",
+    "e1f2",
+    "d4d3",
+    "f2f1",
+    "d3c2",
+    "d1c2"
+   ],
+   "fen": "rnbqk2r/pppp1ppp/8/2b1P3/2B5/5N1P/PPQ3P1/RNB2K1R b kq - 0 9",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "exd4",
+    "Nf3",
+    "Nxe4",
+    "Qxd4",
+    "Nd6",
+    "O-O",
+    "Nxc4",
+    "Re1+",
+    "Be7",
+    "Qxg7",
+    "Rf8",
+    "Bh6",
+    "d6",
+    "Qxf8+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "g1f3",
+    "f6e4",
+    "d1d4",
+    "e4d6",
+    "e1g1",
+    "d6c4",
+    "f1e1",
+    "f8e7",
+    "d4g7",
+    "h8f8",
+    "c1h6",
+    "d7d6",
+    "g7f8"
+   ],
+   "fen": "rnbqkQ2/ppp1bp1p/3p3B/8/2n5/5N2/PPP2PPP/RN2R1K1 b q - 0 10",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "exd4",
+    "Nf3",
+    "Nxe4",
+    "Qxd4",
+    "Nf6",
+    "Nc3",
+    "Nc6",
+    "Qh4",
+    "Be7",
+    "Bg5",
+    "O-O",
+    "O-O-O",
+    "d6",
+    "Bd3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "g1f3",
+    "f6e4",
+    "d1d4",
+    "e4f6",
+    "b1c3",
+    "b8c6",
+    "d4h4",
+    "f8e7",
+    "c1g5",
+    "e8g8",
+    "e1c1",
+    "d7d6",
+    "c4d3"
+   ],
+   "fen": "r1bq1rk1/ppp1bppp/2np1n2/6B1/7Q/2NB1N2/PPP2PPP/2KR3R b - - 1 10",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book_position",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "Nxe4",
+    "dxe5",
+    "Bc5",
+    "Qd5",
+    "Bxf2+",
+    "Kf1",
+    "O-O",
+    "Qxe4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "f6e4",
+    "d4e5",
+    "f8c5",
+    "d1d5",
+    "c5f2",
+    "e1f1",
+    "e8g8",
+    "d5e4"
+   ],
+   "fen": "rnbq1rk1/pppp1ppp/8/4P3/2B1Q3/8/PPP2bPP/RNB2KNR b - - 0 7",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nxe4",
+     "line_move_uci": "f6e4",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "Nxe4",
+    "dxe5",
+    "Nc6",
+    "Bxf7+",
+    "Kxf7",
+    "Qd5+",
+    "Ke8",
+    "Qxe4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "f6e4",
+    "d4e5",
+    "b8c6",
+    "c4f7",
+    "e8f7",
+    "d1d5",
+    "f7e8",
+    "d5e4"
+   ],
+   "fen": "r1bqkb1r/pppp2pp/2n5/4P3/4Q3/8/PPP2PPP/RNB1K1NR b KQ - 0 7",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nxe4",
+     "line_move_uci": "f6e4",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "Nxe4",
+    "dxe5",
+    "d5",
+    "Bxd5",
+    "Nc5",
+    "Bxf7+",
+    "Ke7",
+    "Bg5+",
+    "Kxf7",
+    "Bxd8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "f6e4",
+    "d4e5",
+    "d7d5",
+    "c4d5",
+    "e4c5",
+    "d5f7",
+    "e8e7",
+    "c1g5",
+    "e7f7",
+    "g5d8"
+   ],
+   "fen": "rnbB1b1r/ppp2kpp/8/2n1P3/8/8/PPP2PPP/RN1QK1NR b KQ - 0 8",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nxe4",
+     "line_move_uci": "f6e4",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "d6",
+    "dxe5",
+    "dxe5",
+    "Qxd8+",
+    "Kxd8",
+    "Nf3",
+    "Nc6",
+    "Ng5",
+    "Be6",
+    "Bxe6",
+    "fxe6",
+    "Nf7+",
+    "Ke7",
+    "Nxh8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "d7d6",
+    "d4e5",
+    "d6e5",
+    "d1d8",
+    "e8d8",
+    "g1f3",
+    "b8c6",
+    "f3g5",
+    "c8e6",
+    "c4e6",
+    "f7e6",
+    "g5f7",
+    "d8e7",
+    "f7h8"
+   ],
+   "fen": "r4b1N/ppp1k1pp/2n1pn2/4p3/4P3/8/PPP2PPP/RNB1K2R b KQ - 0 10",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "d5",
+    "dxe5",
+    "dxc4",
+    "Qxd8+",
+    "Kxd8",
+    "exf6",
+    "gxf6",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "d7d5",
+    "d4e5",
+    "d5c4",
+    "d1d8",
+    "e8d8",
+    "e5f6",
+    "g7f6",
+    "b1c3"
+   ],
+   "fen": "rnbk1b1r/ppp2p1p/5p2/8/2p1P3/2N5/PPP2PPP/R1B1K1NR b KQ - 1 7",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "d5",
+     "line_move_uci": "d7d5",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "Nc6",
+    "d5",
+    "Nd4",
+    "c3",
+    "b5",
+    "Bd3",
+    "Bc5",
+    "cxd4",
+    "Bxd4",
+    "Nf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "b8c6",
+    "d4d5",
+    "c6d4",
+    "c2c3",
+    "b7b5",
+    "c4d3",
+    "f8c5",
+    "c3d4",
+    "c5d4",
+    "g1f3"
+   ],
+   "fen": "r1bqk2r/p1pp1ppp/5n2/1p1Pp3/3bP3/3B1N2/PP3PPP/RNBQK2R b KQkq - 1 8",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nc6",
+     "line_move_uci": "b8c6",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nf6",
+    "d4",
+    "Nc6",
+    "d5",
+    "Na5",
+    "Bd3",
+    "Bc5",
+    "c3",
+    "d6",
+    "b4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8f6",
+    "d2d4",
+    "b8c6",
+    "d4d5",
+    "c6a5",
+    "c4d3",
+    "f8c5",
+    "c2c3",
+    "d7d6",
+    "b2b4"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/3p1n2/n1bPp3/1P2P3/2PB4/P4PPP/RNBQK1NR b KQkq - 0 7",
+   "name": "Bishop's Opening: Berlin, Ponziani Gambit",
+   "name_ar": "افتتاح الفيل: برلين، غامبيت بونزياتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 172,
+    "his_line_name": "Bishop's Opening: Berlin, Ponziani Gambit",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C24",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nf6 3.d4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nc6",
+     "line_move_uci": "b8c6",
+     "his_moves": [
+      {
+       "move_san": "exd4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d3",
+    "Bb4",
+    "Ne2",
+    "O-O",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d3",
+    "f8b4",
+    "g1e2",
+    "e8g8",
+    "e1g1"
+   ],
+   "fen": "r1bq1rk1/pppp1ppp/2n2n2/4p3/1bB1P3/2NP4/PPP1NPPP/R1BQ1RK1 b - - 4 6",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "Bg5",
+    "O-O",
+    "Nd5",
+    "Be7",
+    "Nxe7+",
+    "Qxe7",
+    "Ne2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "c1g5",
+    "e8g8",
+    "c3d5",
+    "c5e7",
+    "d5e7",
+    "d8e7",
+    "g1e2"
+   ],
+   "fen": "r1b2rk1/ppppqppp/2n2n2/4p1B1/2B1P3/3P4/PPP1NPPP/R2QK2R b KQ - 1 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "Bg5",
+    "d6",
+    "Nd5",
+    "h6",
+    "Bxf6",
+    "gxf6",
+    "Ne2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "c1g5",
+    "d7d6",
+    "c3d5",
+    "h7h6",
+    "g5f6",
+    "g7f6",
+    "g1e2"
+   ],
+   "fen": "r1bqk2r/ppp2p2/2np1p1p/2bNp3/2B1P3/3P4/PPP1NPPP/R2QK2R b KQkq - 1 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "Bg5",
+    "h6",
+    "Bh4",
+    "g5",
+    "Bg3",
+    "d6",
+    "h4",
+    "g4",
+    "h5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "c1g5",
+    "h7h6",
+    "g5h4",
+    "g7g5",
+    "h4g3",
+    "d7d6",
+    "h2h4",
+    "g5g4",
+    "h4h5"
+   ],
+   "fen": "r1bqk2r/ppp2p2/2np1n1p/2b1p2P/2B1P1p1/2NP2B1/PPP2PP1/R2QK1NR b KQkq - 0 9",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d3",
+    "d6",
+    "f4",
+    "exf4",
+    "Bxf4",
+    "Be7",
+    "Nf3",
+    "O-O",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d3",
+    "d7d6",
+    "f2f4",
+    "e5f4",
+    "c1f4",
+    "f8e7",
+    "g1f3",
+    "e8g8",
+    "e1g1"
+   ],
+   "fen": "r1bq1rk1/ppp1bppp/2np1n2/8/2B1PB2/2NP1N2/PPP3PP/R2Q1RK1 b - - 4 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d3",
+    "h6",
+    "f4",
+    "d6",
+    "Nf3",
+    "Bg4",
+    "h3",
+    "Bxf3",
+    "Qxf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d3",
+    "h7h6",
+    "f2f4",
+    "d7d6",
+    "g1f3",
+    "c8g4",
+    "h2h3",
+    "g4f3",
+    "d1f3"
+   ],
+   "fen": "r2qkb1r/ppp2pp1/2np1n1p/4p3/2B1PP2/2NP1Q1P/PPP3P1/R1B1K2R b KQkq - 0 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "d3",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Bxd5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "d2d3",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "c4d5"
+   ],
+   "fen": "r1bqkb1r/ppp2ppp/2n5/3Bp3/8/2NP4/PPP2PPP/R1BQK1NR b KQkq - 0 6",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Bc5",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qxf2+",
+    "Kd1",
+    "d6",
+    "Qxg7",
+    "Be6",
+    "Nxc7+",
+    "Kd7",
+    "Nxe6",
+    "Nge7",
+    "Nh3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "f8c5",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6f2",
+    "e1d1",
+    "d7d6",
+    "g4g7",
+    "c8e6",
+    "d5c7",
+    "e8d7",
+    "c7e6",
+    "g8e7",
+    "g1h3"
+   ],
+   "fen": "r6r/pp1knpQp/2npN3/2b1p3/2B1P3/7N/PPPP1qPP/R1BK3R b - - 2 10",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "Bb4",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qg6",
+    "Qxg6",
+    "hxg6",
+    "Nxc7+",
+    "Kd8",
+    "Nxa8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "f8b4",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6g6",
+    "g4g6",
+    "h7g6",
+    "d5c7",
+    "e8d8",
+    "c7a8"
+   ],
+   "fen": "N1bk2nr/pp1p1pp1/2n3p1/4p3/1bB1P3/8/PPPP1PPP/R1B1K1NR b KQ - 0 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nc6",
+    "Nc3",
+    "d6",
+    "Nf3",
+    "Bg4",
+    "h3",
+    "Bh5",
+    "Nxe5",
+    "Bxd1",
+    "Bxf7+",
+    "Ke7",
+    "Nd5#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "b8c6",
+    "b1c3",
+    "d7d6",
+    "g1f3",
+    "c8g4",
+    "h2h3",
+    "g4h5",
+    "f3e5",
+    "h5d1",
+    "c4f7",
+    "e8e7",
+    "c3d5"
+   ],
+   "fen": "r2q1bnr/ppp1kBpp/2np4/3NN3/4P3/7P/PPPP1PP1/R1BbK2R b KQ - 2 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 54739,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4 Nc6",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "Nc3",
+     "line_move_uci": "b1c3",
+     "his_moves": [
+      {
+       "move_san": "d3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 24,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "d6",
+    "Nf3",
+    "h6",
+    "d4",
+    "exd4",
+    "c3",
+    "dxc3",
+    "Bxf7+",
+    "Kxf7",
+    "Ne5+",
+    "Ke8",
+    "Qh5+",
+    "Ke7",
+    "Qf7#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "d7d6",
+    "g1f3",
+    "h7h6",
+    "d2d4",
+    "e5d4",
+    "c2c3",
+    "d4c3",
+    "c4f7",
+    "e8f7",
+    "f3e5",
+    "f7e8",
+    "d1h5",
+    "e8e7",
+    "h5f7"
+   ],
+   "fen": "rnbq1bnr/ppp1kQp1/3p3p/4N3/4P3/2p5/PP3PPP/RNB1K2R b KQ - 5 9",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 25,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "d6",
+    "Nf3",
+    "h6",
+    "d4",
+    "exd4",
+    "c3",
+    "dxc3",
+    "Bxf7+",
+    "Kxf7",
+    "Ne5+",
+    "dxe5",
+    "Qxd8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "d7d6",
+    "g1f3",
+    "h7h6",
+    "d2d4",
+    "e5d4",
+    "c2c3",
+    "d4c3",
+    "c4f7",
+    "e8f7",
+    "f3e5",
+    "d6e5",
+    "d1d8"
+   ],
+   "fen": "rnbQ1bnr/ppp2kp1/7p/4p3/4P3/2p5/PP3PPP/RNB1K2R b KQ - 0 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 26,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "d6",
+    "Nf3",
+    "Bg4",
+    "h3",
+    "Bxf3",
+    "Qxf3",
+    "Nf6",
+    "Qb3",
+    "d5",
+    "Qxb7",
+    "Nbd7",
+    "Bxd5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "d7d6",
+    "g1f3",
+    "c8g4",
+    "h2h3",
+    "g4f3",
+    "d1f3",
+    "g8f6",
+    "f3b3",
+    "d6d5",
+    "b3b7",
+    "b8d7",
+    "c4d5"
+   ],
+   "fen": "r2qkb1r/pQpn1ppp/5n2/3Bp3/4P3/7P/PPPP1PP1/RNB1K2R b KQkq - 0 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 27,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "c6",
+    "d4",
+    "d5",
+    "exd5",
+    "cxd5",
+    "Bb5+",
+    "Bd7",
+    "Bxd7+",
+    "Nxd7",
+    "dxe5",
+    "Nxe5",
+    "Qe2",
+    "Bd6",
+    "f4",
+    "Nf6",
+    "fxe5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "c7c6",
+    "d2d4",
+    "d7d5",
+    "e4d5",
+    "c6d5",
+    "c4b5",
+    "c8d7",
+    "b5d7",
+    "b8d7",
+    "d4e5",
+    "d7e5",
+    "d1e2",
+    "f8d6",
+    "f2f4",
+    "g8f6",
+    "f4e5"
+   ],
+   "fen": "r2qk2r/pp3ppp/3b1n2/3pP3/8/8/PPP1Q1PP/RNB1K1NR b KQkq - 0 10",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "c6",
+     "line_move_uci": "c7c6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 28,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Qf6",
+    "Nf3",
+    "Bc5",
+    "Nc3",
+    "c6",
+    "O-O",
+    "d6",
+    "d4",
+    "exd4",
+    "e5",
+    "dxe5",
+    "Ne4",
+    "Qe7",
+    "Nxc5",
+    "Qxc5",
+    "Nxe5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "d8f6",
+    "g1f3",
+    "f8c5",
+    "b1c3",
+    "c7c6",
+    "e1g1",
+    "d7d6",
+    "d2d4",
+    "e5d4",
+    "e4e5",
+    "d6e5",
+    "c3e4",
+    "f6e7",
+    "e4c5",
+    "e7c5",
+    "f3e5"
+   ],
+   "fen": "rnb1k1nr/pp3ppp/2p5/2q1N3/2Bp4/8/PPP2PPP/R1BQ1RK1 b kq - 0 10",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "Qf6",
+     "line_move_uci": "d8f6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 29,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Qh4",
+    "Nc3",
+    "Bc5",
+    "Qe2",
+    "Nf6",
+    "Nf3",
+    "Qg4",
+    "Bxf7+",
+    "Kxf7",
+    "Nxe5+",
+    "Ke7",
+    "Nxg4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "d8h4",
+    "b1c3",
+    "f8c5",
+    "d1e2",
+    "g8f6",
+    "g1f3",
+    "h4g4",
+    "c4f7",
+    "e8f7",
+    "f3e5",
+    "f7e7",
+    "e5g4"
+   ],
+   "fen": "rnb4r/ppppk1pp/5n2/2b5/4P1N1/2N5/PPPPQPPP/R1B1K2R b KQ - 0 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "Qh4",
+     "line_move_uci": "d8h4",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 30,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "d5",
+    "exd5",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "Nge2",
+    "O-O",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "d7d5",
+    "e4d5",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "g1e2",
+    "e8g8",
+    "e1g1"
+   ],
+   "fen": "rnbq1rk1/ppp2ppp/5n2/3Pp3/1bB5/2N5/PPPPNPPP/R1BQ1RK1 b - - 6 6",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "d5",
+     "line_move_uci": "d7d5",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 31,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Nh6",
+    "d4",
+    "exd4",
+    "Bxh6",
+    "gxh6",
+    "Qxd4",
+    "Rg8",
+    "Nc3",
+    "Nc6",
+    "Qd5",
+    "Qf6",
+    "O-O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g8h6",
+    "d2d4",
+    "e5d4",
+    "c1h6",
+    "g7h6",
+    "d1d4",
+    "h8g8",
+    "b1c3",
+    "b8c6",
+    "d4d5",
+    "d8f6",
+    "e1c1"
+   ],
+   "fen": "r1b1kbr1/pppp1p1p/2n2q1p/3Q4/2B1P3/2N5/PPP2PPP/2KR2NR b q - 6 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "Nh6",
+     "line_move_uci": "g8h6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 32,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "f6",
+    "Nf3",
+    "Ne7",
+    "d4",
+    "d6",
+    "dxe5",
+    "fxe5",
+    "Ng5",
+    "d5",
+    "Qh5+",
+    "g6",
+    "Qf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "f7f6",
+    "g1f3",
+    "g8e7",
+    "d2d4",
+    "d7d6",
+    "d4e5",
+    "f6e5",
+    "f3g5",
+    "d6d5",
+    "d1h5",
+    "g7g6",
+    "h5f3"
+   ],
+   "fen": "rnbqkb1r/ppp1n2p/6p1/3pp1N1/2B1P3/5Q2/PPP2PPP/RNB1K2R b KQkq - 1 8",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "f6",
+     "line_move_uci": "f7f6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 33,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "g6",
+    "d4",
+    "Bg7",
+    "dxe5",
+    "Bxe5",
+    "Bxf7+",
+    "Kxf7",
+    "Qd5+",
+    "Kf6",
+    "Bg5+",
+    "Kxg5",
+    "Qxe5+",
+    "Kh6",
+    "Qxh8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "g7g6",
+    "d2d4",
+    "f8g7",
+    "d4e5",
+    "g7e5",
+    "c4f7",
+    "e8f7",
+    "d1d5",
+    "f7f6",
+    "c1g5",
+    "f6g5",
+    "d5e5",
+    "g5h6",
+    "e5h8"
+   ],
+   "fen": "rnbq2nQ/pppp3p/6pk/8/4P3/8/PPP2PPP/RN2K1NR b KQ - 0 9",
+   "name": "Bishop's Opening",
+   "name_ar": "افتتاح الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 158,
+    "his_line_name": "Bishop's Opening",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Bc4",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "g6",
+     "line_move_uci": "g7g6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 98
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 2
+      },
+      {
+       "move_san": "Nc6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 34,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "exd4",
+    "Bxf7+",
+    "Kxf7",
+    "Qh5+",
+    "g6",
+    "Qxc5",
+    "Nc6",
+    "Nf3",
+    "d6",
+    "Qd5+",
+    "Be6",
+    "Ng5+",
+    "Ke7",
+    "Qxe6+",
+    "Kf8",
+    "Qf7#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "e5d4",
+    "c4f7",
+    "e8f7",
+    "d1h5",
+    "g7g6",
+    "h5c5",
+    "b8c6",
+    "g1f3",
+    "d7d6",
+    "c5d5",
+    "c8e6",
+    "f3g5",
+    "f7e7",
+    "d5e6",
+    "e7f8",
+    "e6f7"
+   ],
+   "fen": "r2q1knr/ppp2Q1p/2np2p1/6N1/3pP3/8/PPP2PPP/RNB1K2R b KQ - 2 11",
+   "name": "Bishop's Opening: Boi Variation",
+   "name_ar": "افتتاح الفيل: تنويعة بوي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 156,
+    "his_line_name": "Bishop's Opening: Boi Variation",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C20",
+    "his_line_moves": "1.e4 e5 2.Bc4 Bc5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 35,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 27,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Bc4",
+    "Bc5",
+    "d4",
+    "Bxd4",
+    "Nf3",
+    "Nc6",
+    "Nxd4",
+    "Nxd4",
+    "Be3",
+    "Nc6",
+    "Qg4",
+    "Qf6",
+    "Nc3",
+    "d5",
+    "Qg3",
+    "dxc4",
+    "Nd5",
+    "Qg6",
+    "Nxc7+",
+    "Kd8",
+    "Nxa8",
+    "Qxg3",
+    "O-O-O+",
+    "Bd7",
+    "fxg3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "f1c4",
+    "f8c5",
+    "d2d4",
+    "c5d4",
+    "g1f3",
+    "b8c6",
+    "f3d4",
+    "c6d4",
+    "c1e3",
+    "d4c6",
+    "d1g4",
+    "d8f6",
+    "b1c3",
+    "d7d5",
+    "g4g3",
+    "d5c4",
+    "c3d5",
+    "f6g6",
+    "d5c7",
+    "e8d8",
+    "c7a8",
+    "g6g3",
+    "e1c1",
+    "c8d7",
+    "f2g3"
+   ],
+   "fen": "N2k2nr/pp1b1ppp/2n5/4p3/2p1P3/4B1P1/PPP3PP/2KR3R b - - 0 14",
+   "name": "Bishop's Opening: Boi Variation",
+   "name_ar": "افتتاح الفيل: تنويعة بوي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 156,
+    "his_line_name": "Bishop's Opening: Boi Variation",
+    "his_family": "Bishop's Opening",
+    "his_eco": "C20",
+    "his_line_moves": "1.e4 e5 2.Bc4 Bc5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "d4",
+     "line_move_uci": "d2d4",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

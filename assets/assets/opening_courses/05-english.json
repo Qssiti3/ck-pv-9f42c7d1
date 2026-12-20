@@ -1,0 +1,1454 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 5,
+  "course_slug": "english",
+  "course_id": "12f6329a-f1cd-4b1e-8572-b74c9bb466df",
+  "course_url": "https://www.chessigma.com/openings/english",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "english",
+  "order": 5,
+  "name": "English Opening",
+  "name_ar": "الافتتاح الإنجليزي",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": "A10",
+  "eco_his_book": [
+   "A10",
+   "A11",
+   "A16",
+   "A18",
+   "A19",
+   "A21",
+   "A22",
+   "A27",
+   "A38"
+  ],
+  "step_count": 23,
+  "line_step_count": 22,
+  "section_count": 14
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Two Knights Variation",
+   "title_ar": "تنويعة الفرسان الاثنين",
+   "step_from": 1,
+   "step_to": 2,
+   "step_count": 2
+  },
+  {
+   "index": 1,
+   "title": "Mikėnas-Carls Variation",
+   "title_ar": "تنويعة ميكيناس-كارلس",
+   "step_from": 3,
+   "step_to": 3,
+   "step_count": 1
+  },
+  {
+   "index": 2,
+   "title": "Reversed Sicilian",
+   "title_ar": "الصقلي المعكوس",
+   "step_from": 4,
+   "step_to": 5,
+   "step_count": 2
+  },
+  {
+   "index": 3,
+   "title": "Mikėnas-Carls Variation",
+   "title_ar": "تنويعة ميكيناس-كارلس",
+   "step_from": 6,
+   "step_to": 10,
+   "step_count": 5
+  },
+  {
+   "index": 4,
+   "title": "Anglo-Indian, Queen's Knight Variation",
+   "title_ar": "إنجليزي-هندي، تنويعة فرس الوزير",
+   "step_from": 11,
+   "step_to": 11,
+   "step_count": 1
+  },
+  {
+   "index": 5,
+   "title": "Fianchetto, Ultra-Symmetrical Line",
+   "title_ar": "فيانكيتو، الخط فائق التماثل",
+   "step_from": 12,
+   "step_to": 12,
+   "step_count": 1
+  },
+  {
+   "index": 6,
+   "title": "Reversed Sicilian Variation",
+   "title_ar": "تنويعة الصقلي المعكوس",
+   "step_from": 13,
+   "step_to": 13,
+   "step_count": 1
+  },
+  {
+   "index": 7,
+   "title": "Great Snake Variation",
+   "title_ar": "تنويعة الأفعى الكبرى",
+   "step_from": 14,
+   "step_to": 14,
+   "step_count": 1
+  },
+  {
+   "index": 8,
+   "title": "Two Knights Variation",
+   "title_ar": "تنويعة الفرسان الاثنين",
+   "step_from": 15,
+   "step_to": 15,
+   "step_count": 1
+  },
+  {
+   "index": 9,
+   "title": "Anglo-Scandinavian Defense",
+   "title_ar": "الدفاع الإنجليزي-الإسكندنافي",
+   "step_from": 16,
+   "step_to": 17,
+   "step_count": 2
+  },
+  {
+   "index": 10,
+   "title": "Two Knights Variation",
+   "title_ar": "تنويعة الفرسان الاثنين",
+   "step_from": 18,
+   "step_to": 18,
+   "step_count": 1
+  },
+  {
+   "index": 11,
+   "title": "English Opening",
+   "title_ar": "الافتتاح الإنجليزي",
+   "step_from": 19,
+   "step_to": 19,
+   "step_count": 1
+  },
+  {
+   "index": 12,
+   "title": "Caro-Kann Defensive System",
+   "title_ar": "النظام الدفاعي كارو-كان",
+   "step_from": 20,
+   "step_to": 21,
+   "step_count": 2
+  },
+  {
+   "index": 13,
+   "title": "Reversed Sicilian Variation",
+   "title_ar": "تنويعة الصقلي المعكوس",
+   "step_from": 22,
+   "step_to": 23,
+   "step_count": 2
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "Nf6",
+    "Nf3",
+    "Nc6",
+    "e3",
+    "Bb4",
+    "Qc2",
+    "d6",
+    "Nd5",
+    "Nxd5",
+    "cxd5",
+    "Ne7",
+    "Qa4+",
+    "Bd7",
+    "Qxb4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "g8f6",
+    "g1f3",
+    "b8c6",
+    "e2e3",
+    "f8b4",
+    "d1c2",
+    "d7d6",
+    "c3d5",
+    "f6d5",
+    "c4d5",
+    "c6e7",
+    "c2a4",
+    "c8d7",
+    "a4b4"
+   ],
+   "fen": "r2qk2r/pppbnppp/3p4/3Pp3/1Q6/4PN2/PP1P1PPP/R1B1KB1R b KQkq - 0 9",
+   "name": "English Opening: Two Knights Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة الفرسان الاثنين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 7100,
+    "his_line_name": "English Opening: Two Knights Variation",
+    "his_family": "English Opening",
+    "his_eco": "A22",
+    "his_line_moves": "1.c4 e5 2.Nc3 Nf6 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nc6",
+     "line_move_uci": "b8c6",
+     "his_moves": [
+      {
+       "move_san": "d6",
+       "lines": 9
+      },
+      {
+       "move_san": "e4",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 13,
+   "moves_san": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "Bb4",
+    "e5",
+    "Bxc3",
+    "bxc3",
+    "Ne4",
+    "Qg4",
+    "Ng5",
+    "h4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6",
+    "e2e4",
+    "f8b4",
+    "e4e5",
+    "b4c3",
+    "b2c3",
+    "f6e4",
+    "d1g4",
+    "e4g5",
+    "h2h4"
+   ],
+   "fen": "rnbqk2r/pppp1ppp/4p3/4P1n1/2P3QP/2P5/P2P1PP1/R1B1KBNR b KQkq - 0 7",
+   "name": "English Opening: Mikėnas-Carls Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة ميكيناس-كارلس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 441,
+    "his_line_name": "English Opening: Mikėnas-Carls Variation",
+    "his_family": "English Opening",
+    "his_eco": "A18",
+    "his_line_moves": "1.c4 Nf6 2.Nc3 e6 3.e4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Bb4",
+     "line_move_uci": "f8b4",
+     "his_moves": [
+      {
+       "move_san": "d5",
+       "lines": 44
+      },
+      {
+       "move_san": "c5",
+       "lines": 32
+      },
+      {
+       "move_san": "d6",
+       "lines": 3
+      },
+      {
+       "move_san": "e5",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 11,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "Bb4",
+    "Nd5",
+    "Bc5",
+    "e3",
+    "c6",
+    "d4",
+    "cxd5",
+    "dxc5"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "f8b4",
+    "c3d5",
+    "b4c5",
+    "e2e3",
+    "c7c6",
+    "d2d4",
+    "c6d5",
+    "d4c5"
+   ],
+   "fen": "rnbqk1nr/pp1p1ppp/8/2Ppp3/2P5/4P3/PP3PPP/R1BQKBNR b KQkq - 0 6",
+   "name": "English Opening: Reversed Sicilian, Kramnik-Shirov Counterattack",
+   "name_ar": "الافتتاح الإنجليزي: الصقلي المعكوس، الهجوم المضاد كرامنيك-شيروف",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 15419,
+    "his_line_name": "English Opening: Reversed Sicilian, Kramnik-Shirov Counterattack",
+    "his_family": "English Opening",
+    "his_eco": "A21",
+    "his_line_moves": "1.c4 e5 2.Nc3 Bb4 3.Nd5 Bc5 4.e3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "c6",
+     "line_move_uci": "c7c6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 11,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Nf3",
+    "Bc5",
+    "Nxe5",
+    "Nxe5",
+    "d4",
+    "Nxc4",
+    "dxc5"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "g1f3",
+    "f8c5",
+    "f3e5",
+    "c6e5",
+    "d2d4",
+    "e5c4",
+    "d4c5"
+   ],
+   "fen": "r1bqk1nr/pppp1ppp/8/2P5/2n5/2N5/PP2PPPP/R1BQKB1R b KQkq - 0 6",
+   "name": "English Opening: Reversed Sicilian, Three Knights System",
+   "name_ar": "الافتتاح الإنجليزي: الصقلي المعكوس، نظام الفرسان الثلاثة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 496,
+    "his_line_name": "English Opening: Reversed Sicilian, Three Knights System",
+    "his_family": "English Opening",
+    "his_eco": "A27",
+    "his_line_moves": "1.c4 e5 2.Nc3 Nc6 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Bc5",
+     "line_move_uci": "f8c5",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 288
+      },
+      {
+       "move_san": "g6",
+       "lines": 21
+      },
+      {
+       "move_san": "f5",
+       "lines": 17
+      },
+      {
+       "move_san": "d6",
+       "lines": 6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 9,
+   "moves_san": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "Bb4",
+    "e5",
+    "Ng8",
+    "Qg4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6",
+    "e2e4",
+    "f8b4",
+    "e4e5",
+    "f6g8",
+    "d1g4"
+   ],
+   "fen": "rnbqk1nr/pppp1ppp/4p3/4P3/1bP3Q1/2N5/PP1P1PPP/R1B1KBNR b KQkq - 2 5",
+   "name": "English Opening: Mikėnas-Carls Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة ميكيناس-كارلس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 441,
+    "his_line_name": "English Opening: Mikėnas-Carls Variation",
+    "his_family": "English Opening",
+    "his_eco": "A18",
+    "his_line_moves": "1.c4 Nf6 2.Nc3 e6 3.e4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Bb4",
+     "line_move_uci": "f8b4",
+     "his_moves": [
+      {
+       "move_san": "d5",
+       "lines": 44
+      },
+      {
+       "move_san": "c5",
+       "lines": 32
+      },
+      {
+       "move_san": "d6",
+       "lines": 3
+      },
+      {
+       "move_san": "e5",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 13,
+   "moves_san": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "d5",
+    "e5",
+    "d4",
+    "exf6",
+    "dxc3",
+    "bxc3",
+    "Qxf6",
+    "Nf3"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6",
+    "e2e4",
+    "d7d5",
+    "e4e5",
+    "d5d4",
+    "e5f6",
+    "d4c3",
+    "b2c3",
+    "d8f6",
+    "g1f3"
+   ],
+   "fen": "rnb1kb1r/ppp2ppp/4pq2/8/2P5/2P2N2/P2P1PPP/R1BQKB1R b KQkq - 1 7",
+   "name": "English Opening: Mikėnas-Carls, Flohr Variation",
+   "name_ar": "الافتتاح الإنجليزي: ميكيناس-كارلس، تنويعة فلور",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 4166,
+    "his_line_name": "English Opening: Mikėnas-Carls, Flohr Variation",
+    "his_family": "English Opening",
+    "his_eco": "A18",
+    "his_line_moves": "1.c4 Nf6 2.Nc3 e6 3.e4 d5 4.e5 d4 5.exf6 dxc3 6.bxc3 Qxf6 7.Nf3",
+    "branch": null
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 13,
+   "moves_san": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "c5",
+    "e5",
+    "Ng8",
+    "Nf3",
+    "Nc6",
+    "d4",
+    "cxd4",
+    "Nxd4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6",
+    "e2e4",
+    "c7c5",
+    "e4e5",
+    "f6g8",
+    "g1f3",
+    "b8c6",
+    "d2d4",
+    "c5d4",
+    "f3d4"
+   ],
+   "fen": "r1bqkbnr/pp1p1ppp/2n1p3/4P3/2PN4/2N5/PP3PPP/R1BQKB1R b KQkq - 0 7",
+   "name": "English Opening: Mikėnas-Carls, Sicilian, Nei Gambit",
+   "name_ar": "الافتتاح الإنجليزي: ميكيناس-كارلس، الصقلي، غامبيت ناي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 4154,
+    "his_line_name": "English Opening: Mikėnas-Carls, Sicilian, Nei Gambit",
+    "his_family": "English Opening",
+    "his_eco": "A19",
+    "his_line_moves": "1.c4 Nf6 2.Nc3 e6 3.e4 c5 4.e5 Ng8 5.Nf3 Nc6 6.d4 cxd4 7.Nxd4",
+    "branch": null
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 11,
+   "moves_san": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "d5",
+    "e5",
+    "Ne4",
+    "Nxe4",
+    "dxe4",
+    "Qg4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6",
+    "e2e4",
+    "d7d5",
+    "e4e5",
+    "f6e4",
+    "c3e4",
+    "d5e4",
+    "d1g4"
+   ],
+   "fen": "rnbqkb1r/ppp2ppp/4p3/4P3/2P1p1Q1/8/PP1P1PPP/R1B1KBNR b KQkq - 1 6",
+   "name": "English Opening: Mikėnas-Carls, Flohr Variation",
+   "name_ar": "الافتتاح الإنجليزي: ميكيناس-كارلس، تنويعة فلور",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 4167,
+    "his_line_name": "English Opening: Mikėnas-Carls, Flohr Variation",
+    "his_family": "English Opening",
+    "his_eco": "A18",
+    "his_line_moves": "1.c4 Nf6 2.Nc3 e6 3.e4 d5 4.e5 Ne4",
+    "branch": {
+     "ply": 8,
+     "line_move_san": "Nxe4",
+     "line_move_uci": "c3e4",
+     "his_moves": [
+      {
+       "move_san": "Nf3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 9,
+   "moves_san": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "e6",
+    "e4",
+    "d5",
+    "e5",
+    "Nfd7",
+    "d4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "e7e6",
+    "e2e4",
+    "d7d5",
+    "e4e5",
+    "f6d7",
+    "d2d4"
+   ],
+   "fen": "rnbqkb1r/pppn1ppp/4p3/3pP3/2PP4/2N5/PP3PPP/R1BQKBNR b KQkq - 0 5",
+   "name": "English Opening: Mikėnas-Carls, Flohr Variation",
+   "name_ar": "الافتتاح الإنجليزي: ميكيناس-كارلس، تنويعة فلور",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 440,
+    "his_line_name": "English Opening: Mikėnas-Carls, Flohr Variation",
+    "his_family": "English Opening",
+    "his_eco": "A18",
+    "his_line_moves": "1.c4 Nf6 2.Nc3 e6 3.e4 d5 4.e5",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nfd7",
+     "line_move_uci": "f6d7",
+     "his_moves": [
+      {
+       "move_san": "d4",
+       "lines": 29
+      },
+      {
+       "move_san": "Ne4",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 13,
+   "moves_san": [
+    "c4",
+    "Nf6",
+    "Nc3",
+    "g6",
+    "g3",
+    "Bg7",
+    "Bg2",
+    "O-O",
+    "d4",
+    "d6",
+    "Nf3",
+    "Nbd7",
+    "O-O"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g8f6",
+    "b1c3",
+    "g7g6",
+    "g2g3",
+    "f8g7",
+    "f1g2",
+    "e8g8",
+    "d2d4",
+    "d7d6",
+    "g1f3",
+    "b8d7",
+    "e1g1"
+   ],
+   "fen": "r1bq1rk1/pppnppbp/3p1np1/8/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 3 7",
+   "name": "English Opening: Anglo-Indian, Queen's Knight Variation",
+   "name_ar": "الافتتاح الإنجليزي: إنجليزي-هندي، تنويعة فرس الوزير",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 17249,
+    "his_line_name": "English Opening: Anglo-Indian, Queen's Knight Variation",
+    "his_family": "English Opening",
+    "his_eco": "A16",
+    "his_line_moves": "1.c4 Nf6 2.Nc3 g6 3.g3 Bg7 4.Bg2 O-O 5.d4 d6",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": [
+      {
+       "move_san": "e3",
+       "lines": 17
+      },
+      {
+       "move_san": "e4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 15,
+   "moves_san": [
+    "c4",
+    "c5",
+    "Nc3",
+    "Nc6",
+    "g3",
+    "g6",
+    "Bg2",
+    "Bg7",
+    "Nf3",
+    "Nf6",
+    "d4",
+    "cxd4",
+    "Nxd4",
+    "O-O",
+    "O-O"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "c7c5",
+    "b1c3",
+    "b8c6",
+    "g2g3",
+    "g7g6",
+    "f1g2",
+    "f8g7",
+    "g1f3",
+    "g8f6",
+    "d2d4",
+    "c5d4",
+    "f3d4",
+    "e8g8",
+    "e1g1"
+   ],
+   "fen": "r1bq1rk1/pp1pppbp/2n2np1/8/2PN4/2N3P1/PP2PPBP/R1BQ1RK1 b - - 2 8",
+   "name": "English Opening: Fianchetto, Ultra-Symmetrical Line",
+   "name_ar": "الافتتاح الإنجليزي: فيانكيتو، الخط فائق التماثل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 31248,
+    "his_line_name": "English Opening: Fianchetto, Ultra-Symmetrical Line",
+    "his_family": "English Opening",
+    "his_eco": "A38",
+    "his_line_moves": "1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.Nf3 Nf6 6.d4 cxd4",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Nxd4",
+     "line_move_uci": "f3d4",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 9,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "Bc5",
+    "e3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "exd4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "f8c5",
+    "e2e3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "e3d4"
+   ],
+   "fen": "rnbqk2r/pppp1ppp/5n2/2b5/2PP4/2N5/PP3PPP/R1BQKBNR b KQkq - 0 5",
+   "name": "English Opening: Reversed Sicilian Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة الصقلي المعكوس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 493,
+    "his_line_name": "English Opening: Reversed Sicilian Variation",
+    "his_family": "English Opening",
+    "his_eco": "A21",
+    "his_line_moves": "1.c4 e5 2.Nc3",
+    "branch": {
+     "ply": 3,
+     "line_move_san": "Bc5",
+     "line_move_uci": "f8c5",
+     "his_moves": [
+      {
+       "move_san": "Nc6",
+       "lines": 594
+      },
+      {
+       "move_san": "Nf6",
+       "lines": 159
+      },
+      {
+       "move_san": "d6",
+       "lines": 48
+      },
+      {
+       "move_san": "Bb4",
+       "lines": 37
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 11,
+   "moves_san": [
+    "c4",
+    "g6",
+    "Nc3",
+    "Bg7",
+    "g3",
+    "d6",
+    "Bg2",
+    "Nf6",
+    "Nf3",
+    "O-O",
+    "O-O"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "g7g6",
+    "b1c3",
+    "f8g7",
+    "g2g3",
+    "d7d6",
+    "f1g2",
+    "g8f6",
+    "g1f3",
+    "e8g8",
+    "e1g1"
+   ],
+   "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2P5/2N2NP1/PP1PPPBP/R1BQ1RK1 b - - 5 6",
+   "name": "English Opening: Great Snake Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة الأفعى الكبرى",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 16639,
+    "his_line_name": "English Opening: Great Snake Variation",
+    "his_family": "English Opening",
+    "his_eco": "A10",
+    "his_line_moves": "1.c4 g6 2.Nc3 Bg7 3.g3 d6 4.Bg2",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "e5",
+       "lines": 65
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 8,
+   "plies": 15,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "Nf6",
+    "Nf3",
+    "Nc6",
+    "e3",
+    "Bb4",
+    "Qc2",
+    "d6",
+    "Nd5",
+    "Bc5",
+    "a3",
+    "a5",
+    "b3"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "g8f6",
+    "g1f3",
+    "b8c6",
+    "e2e3",
+    "f8b4",
+    "d1c2",
+    "d7d6",
+    "c3d5",
+    "b4c5",
+    "a2a3",
+    "a7a5",
+    "b2b3"
+   ],
+   "fen": "r1bqk2r/1pp2ppp/2np1n2/p1bNp3/2P5/PP2PN2/2QP1PPP/R1B1KB1R b KQkq - 0 8",
+   "name": "English Opening: Two Knights Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة الفرسان الاثنين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 7100,
+    "his_line_name": "English Opening: Two Knights Variation",
+    "his_family": "English Opening",
+    "his_eco": "A22",
+    "his_line_moves": "1.c4 e5 2.Nc3 Nf6 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nc6",
+     "line_move_uci": "b8c6",
+     "his_moves": [
+      {
+       "move_san": "d6",
+       "lines": 9
+      },
+      {
+       "move_san": "e4",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 9,
+   "plies": 13,
+   "moves_san": [
+    "c4",
+    "d5",
+    "cxd5",
+    "Qxd5",
+    "Nc3",
+    "Qd8",
+    "Nf3",
+    "Nf6",
+    "d4",
+    "e6",
+    "e4",
+    "Bb4",
+    "Bd3"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "d7d5",
+    "c4d5",
+    "d8d5",
+    "b1c3",
+    "d5d8",
+    "g1f3",
+    "g8f6",
+    "d2d4",
+    "e7e6",
+    "e2e4",
+    "f8b4",
+    "f1d3"
+   ],
+   "fen": "rnbqk2r/ppp2ppp/4pn2/8/1b1PP3/2NB1N2/PP3PPP/R1BQK2R b KQkq - 2 7",
+   "name": "English Opening: Anglo-Scandinavian Defense",
+   "name_ar": "الافتتاح الإنجليزي: الدفاع الإنجليزي-الإسكندنافي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 4527,
+    "his_line_name": "English Opening: Anglo-Scandinavian Defense",
+    "his_family": "English Opening",
+    "his_eco": "A10",
+    "his_line_moves": "1.c4 d5 2.cxd5 Qxd5 3.Nc3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Qd8",
+     "line_move_uci": "d5d8",
+     "his_moves": [
+      {
+       "move_san": "Qa5",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 9,
+   "plies": 9,
+   "moves_san": [
+    "c4",
+    "d5",
+    "cxd5",
+    "Qxd5",
+    "Nc3",
+    "Qa5",
+    "Nf3",
+    "Nf6",
+    "d4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "d7d5",
+    "c4d5",
+    "d8d5",
+    "b1c3",
+    "d5a5",
+    "g1f3",
+    "g8f6",
+    "d2d4"
+   ],
+   "fen": "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 0 5",
+   "name": "English Opening: Anglo-Scandinavian, Malvinas Variation",
+   "name_ar": "الافتتاح الإنجليزي: إنجليزي-إسكندنافي، تنويعة مالفيناس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2739,
+    "his_line_name": "English Opening: Anglo-Scandinavian, Malvinas Variation",
+    "his_family": "English Opening",
+    "his_eco": "A10",
+    "his_line_moves": "1.c4 d5 2.cxd5 Qxd5 3.Nc3 Qa5",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nf3",
+     "line_move_uci": "g1f3",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 11,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "Nf6",
+    "Nf3",
+    "Nc6",
+    "e3",
+    "Bb4",
+    "Qc2",
+    "Bxc3",
+    "Qxc3"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "g8f6",
+    "g1f3",
+    "b8c6",
+    "e2e3",
+    "f8b4",
+    "d1c2",
+    "b4c3",
+    "c2c3"
+   ],
+   "fen": "r1bqk2r/pppp1ppp/2n2n2/4p3/2P5/2Q1PN2/PP1P1PPP/R1B1KB1R b KQkq - 0 6",
+   "name": "English Opening: Two Knights Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة الفرسان الاثنين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 7100,
+    "his_line_name": "English Opening: Two Knights Variation",
+    "his_family": "English Opening",
+    "his_eco": "A22",
+    "his_line_moves": "1.c4 e5 2.Nc3 Nf6 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nc6",
+     "line_move_uci": "b8c6",
+     "his_moves": [
+      {
+       "move_san": "d6",
+       "lines": 9
+      },
+      {
+       "move_san": "e4",
+       "lines": 4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 11,
+   "plies": 15,
+   "moves_san": [
+    "c4",
+    "e6",
+    "Nc3",
+    "d5",
+    "e3",
+    "Nf6",
+    "Nf3",
+    "Be7",
+    "b3",
+    "O-O",
+    "Bb2",
+    "c5",
+    "cxd5",
+    "exd5",
+    "d4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e6",
+    "b1c3",
+    "d7d5",
+    "e2e3",
+    "g8f6",
+    "g1f3",
+    "f8e7",
+    "b2b3",
+    "e8g8",
+    "c1b2",
+    "c7c5",
+    "c4d5",
+    "e6d5",
+    "d2d4"
+   ],
+   "fen": "rnbq1rk1/pp2bppp/5n2/2pp4/3P4/1PN1PN2/PB3PPP/R2QKB1R b KQ - 0 8",
+   "name": "English Opening",
+   "name_ar": "الافتتاح الإنجليزي",
+   "name_source": "opening_root",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": null,
+    "his_line_name": null,
+    "his_family": null,
+    "his_eco": null,
+    "his_line_moves": null,
+    "branch": null
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 12,
+   "plies": 11,
+   "moves_san": [
+    "c4",
+    "c6",
+    "Nf3",
+    "d5",
+    "e3",
+    "Nf6",
+    "Nc3",
+    "Bg4",
+    "Qb3",
+    "Qb6",
+    "Ne5"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "c7c6",
+    "g1f3",
+    "d7d5",
+    "e2e3",
+    "g8f6",
+    "b1c3",
+    "c8g4",
+    "d1b3",
+    "d8b6",
+    "f3e5"
+   ],
+   "fen": "rn2kb1r/pp2pppp/1qp2n2/3pN3/2P3b1/1QN1P3/PP1P1PPP/R1B1KB1R b KQkq - 6 6",
+   "name": "English Opening: Caro-Kann Defensive System",
+   "name_ar": "الافتتاح الإنجليزي: النظام الدفاعي كارو-كان",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 14966,
+    "his_line_name": "English Opening: Caro-Kann Defensive System",
+    "his_family": "English Opening",
+    "his_eco": "A11",
+    "his_line_moves": "1.c4 c6 2.Nf3 d5 3.e3 Nf6 4.Nc3 Bg4 5.Qb3 Qb6",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "Ne5",
+     "line_move_uci": "f3e5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 12,
+   "plies": 11,
+   "moves_san": [
+    "c4",
+    "c6",
+    "Nf3",
+    "d5",
+    "e3",
+    "Nf6",
+    "Nc3",
+    "Bf5",
+    "cxd5",
+    "cxd5",
+    "Qb3"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "c7c6",
+    "g1f3",
+    "d7d5",
+    "e2e3",
+    "g8f6",
+    "b1c3",
+    "c8f5",
+    "c4d5",
+    "c6d5",
+    "d1b3"
+   ],
+   "fen": "rn1qkb1r/pp2pppp/5n2/3p1b2/8/1QN1PN2/PP1P1PPP/R1B1KB1R b KQkq - 1 6",
+   "name": "English Opening: Caro-Kann Defensive System",
+   "name_ar": "الافتتاح الإنجليزي: النظام الدفاعي كارو-كان",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 25636,
+    "his_line_name": "English Opening: Caro-Kann Defensive System",
+    "his_family": "English Opening",
+    "his_eco": "A11",
+    "his_line_moves": "1.c4 c6 2.Nf3 d5 3.e3 Nf6 4.Nc3 Bf5 5.cxd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "cxd5",
+     "line_move_uci": "c6d5",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 13,
+   "plies": 9,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "d6",
+    "Nf3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "Nxd4"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "d7d6",
+    "g1f3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "f3d4"
+   ],
+   "fen": "rnbqkb1r/ppp2ppp/3p1n2/8/2PN4/2N5/PP2PPPP/R1BQKB1R b KQkq - 0 5",
+   "name": "English Opening: Reversed Sicilian Variation",
+   "name_ar": "الافتتاح الإنجليزي: تنويعة الصقلي المعكوس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 486,
+    "his_line_name": "English Opening: Reversed Sicilian Variation",
+    "his_family": "English Opening",
+    "his_eco": "A21",
+    "his_line_moves": "1.c4 e5 2.Nc3 d6 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "f5",
+       "lines": 9
+      },
+      {
+       "move_san": "g6",
+       "lines": 2
+      },
+      {
+       "move_san": "Bg4",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 13,
+   "plies": 9,
+   "moves_san": [
+    "c4",
+    "e5",
+    "Nc3",
+    "f5",
+    "g3",
+    "Nf6",
+    "Bg2",
+    "Bc5",
+    "e3"
+   ],
+   "moves_uci": [
+    "c2c4",
+    "e7e5",
+    "b1c3",
+    "f7f5",
+    "g2g3",
+    "g8f6",
+    "f1g2",
+    "f8c5",
+    "e2e3"
+   ],
+   "fen": "rnbqk2r/pppp2pp/5n2/2b1pp2/2P5/2N1P1P1/PP1P1PBP/R1BQK1NR b KQkq - 0 5",
+   "name": "English Opening: Reversed Sicilian, Anglo-Dutch Variation",
+   "name_ar": "الافتتاح الإنجليزي: الصقلي المعكوس، التنويعة الإنجليزية-الهولندية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 15407,
+    "his_line_name": "English Opening: Reversed Sicilian, Anglo-Dutch Variation",
+    "his_family": "English Opening",
+    "his_eco": "A21",
+    "his_line_moves": "1.c4 e5 2.Nc3 f5 3.g3 Nf6 4.Bg2",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Bc5",
+     "line_move_uci": "f8c5",
+     "his_moves": []
+    }
+   }
+  }
+ ]
+}

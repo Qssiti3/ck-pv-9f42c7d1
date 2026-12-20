@@ -1,0 +1,494 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 41,
+  "course_slug": "french-defense-a294ee",
+  "course_id": "53c8ba7f-d5d6-4e6c-8e1a-2fdc26d086ce",
+  "course_url": "https://www.chessigma.com/openings/french-defense-a294ee",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "french-defense-a294ee",
+  "order": 41,
+  "name": "French Defense",
+  "name_ar": "الدفاع الفرنسي",
+  "side": "black",
+  "side_ar": "الأسود",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "C00",
+   "C01",
+   "C02",
+   "C08",
+   "C11"
+  ],
+  "step_count": 7,
+  "line_step_count": 7,
+  "section_count": 6
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Normal Variation",
+   "title_ar": "التنويعة العادية",
+   "step_from": 1,
+   "step_to": 1,
+   "step_count": 1
+  },
+  {
+   "index": 1,
+   "title": "Exchange Variation",
+   "title_ar": "تنويعة التبديل",
+   "step_from": 2,
+   "step_to": 2,
+   "step_count": 1
+  },
+  {
+   "index": 2,
+   "title": "Advance, Paulsen, Milner-Barry Gambit",
+   "title_ar": "التقدم، بولسن، غامبيت ميلنر-باري",
+   "step_from": 3,
+   "step_to": 3,
+   "step_count": 1
+  },
+  {
+   "index": 3,
+   "title": "Classical, Steinitz, Boleslavsky Variation",
+   "title_ar": "الكلاسيكي، شتاينيتس، تنويعة بوليسلافسكي",
+   "step_from": 4,
+   "step_to": 4,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "Tarrasch, Open, Delayed Exchange Variation",
+   "title_ar": "تاراش، المفتوح، تنويعة التبديل المؤجلة",
+   "step_from": 5,
+   "step_to": 5,
+   "step_count": 1
+  },
+  {
+   "index": 5,
+   "title": "Knight Variation",
+   "title_ar": "تنويعة الفرس",
+   "step_from": 6,
+   "step_to": 7,
+   "step_count": 2
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 4,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5"
+   ],
+   "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": null
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 22,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "exd5",
+    "exd5",
+    "Nf3",
+    "Nf6",
+    "Bd3",
+    "Bd6",
+    "O-O",
+    "O-O",
+    "Bg5",
+    "Bg4",
+    "h3",
+    "Bh5",
+    "Nbd2",
+    "Nbd7",
+    "c3",
+    "c6",
+    "Qc2",
+    "Qc7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "e4d5",
+    "e6d5",
+    "g1f3",
+    "g8f6",
+    "f1d3",
+    "f8d6",
+    "e1g1",
+    "e8g8",
+    "c1g5",
+    "c8g4",
+    "h2h3",
+    "g4h5",
+    "b1d2",
+    "b8d7",
+    "c2c3",
+    "c7c6",
+    "d1c2",
+    "d8c7"
+   ],
+   "fen": "r4rk1/ppqn1ppp/2pb1n2/3p2Bb/3P4/2PB1N1P/PPQN1PP1/R4RK1 w - - 2 12",
+   "name": "French Defense: Exchange Variation",
+   "name_ar": "الدفاع الفرنسي: تنويعة التبديل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9507,
+    "his_line_name": "French Defense: Exchange Variation",
+    "his_family": "French Defense",
+    "his_eco": "C01",
+    "his_line_moves": "1.e4 e6 2.d4 d5 3.exd5 exd5 4.Nf3 Nf6 5.Bd3",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Bd6",
+     "line_move_uci": "f8d6",
+     "his_moves": [
+      {
+       "move_san": "c5",
+       "lines": 5
+      },
+      {
+       "move_san": "Be7",
+       "lines": 3
+      },
+      {
+       "move_san": "Bg4",
+       "lines": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 20,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "e5",
+    "c5",
+    "c3",
+    "Nc6",
+    "Nf3",
+    "Qb6",
+    "Bd3",
+    "cxd4",
+    "cxd4",
+    "Bd7",
+    "O-O",
+    "Nxd4",
+    "Nxd4",
+    "Qxd4",
+    "Nc3",
+    "a6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "e4e5",
+    "c7c5",
+    "c2c3",
+    "b8c6",
+    "g1f3",
+    "d8b6",
+    "f1d3",
+    "c5d4",
+    "c3d4",
+    "c8d7",
+    "e1g1",
+    "c6d4",
+    "f3d4",
+    "b6d4",
+    "b1c3",
+    "a7a6"
+   ],
+   "fen": "r3kbnr/1p1b1ppp/p3p3/3pP3/3q4/2NB4/PP3PPP/R1BQ1RK1 w kq - 0 11",
+   "name": "French Defense: Advance, Paulsen, Milner-Barry Gambit",
+   "name_ar": "الدفاع الفرنسي: التقدم، بولسن، غامبيت ميلنر-باري",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 51594,
+    "his_line_name": "French Defense: Advance, Paulsen, Milner-Barry Gambit",
+    "his_family": "French Defense",
+    "his_eco": "C02",
+    "his_line_moves": "1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.Bd3 cxd4 7.cxd4 Bd7 8.O-O Nxd4 9.Nxd4 Qxd4 10.Nc3 a6",
+    "branch": null
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 16,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "Nc3",
+    "Nf6",
+    "e5",
+    "Nfd7",
+    "f4",
+    "c5",
+    "Nf3",
+    "Nc6",
+    "Be3",
+    "Be7",
+    "Qd2",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "b1c3",
+    "g8f6",
+    "e4e5",
+    "f6d7",
+    "f2f4",
+    "c7c5",
+    "g1f3",
+    "b8c6",
+    "c1e3",
+    "f8e7",
+    "d1d2",
+    "e8g8"
+   ],
+   "fen": "r1bq1rk1/pp1nbppp/2n1p3/2ppP3/3P1P2/2N1BN2/PPPQ2PP/R3KB1R w KQ - 6 9",
+   "name": "French Defense: Classical, Steinitz, Boleslavsky Variation",
+   "name_ar": "الدفاع الفرنسي: الكلاسيكي، شتاينيتس، تنويعة بوليسلافسكي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 60296,
+    "his_line_name": "French Defense: Classical, Steinitz, Boleslavsky Variation",
+    "his_family": "French Defense",
+    "his_eco": "C11",
+    "his_line_moves": "1.e4 e6 2.d4 d5 3.Nc3 Nf6 4.e5 Nfd7 5.f4 c5 6.Nf3 Nc6 7.Be3 Be7 8.Qd2 O-O",
+    "branch": null
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 16,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "Nd2",
+    "c5",
+    "exd5",
+    "exd5",
+    "Ngf3",
+    "Nf6",
+    "Bb5+",
+    "Bd7",
+    "Bxd7+",
+    "Nbxd7",
+    "O-O",
+    "Be7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "b1d2",
+    "c7c5",
+    "e4d5",
+    "e6d5",
+    "g1f3",
+    "g8f6",
+    "f1b5",
+    "c8d7",
+    "b5d7",
+    "b8d7",
+    "e1g1",
+    "f8e7"
+   ],
+   "fen": "r2qk2r/pp1nbppp/5n2/2pp4/3P4/5N2/PPPN1PPP/R1BQ1RK1 w kq - 2 9",
+   "name": "French Defense: Tarrasch, Open, Delayed Exchange Variation",
+   "name_ar": "الدفاع الفرنسي: تاراش، المفتوح، تنويعة التبديل المؤجلة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 9397,
+    "his_line_name": "French Defense: Tarrasch, Open, Delayed Exchange Variation",
+    "his_family": "French Defense",
+    "his_eco": "C08",
+    "his_line_moves": "1.e4 e6 2.d4 d5 3.Nd2 c5 4.exd5 exd5 5.Ngf3 Nf6 6.Bb5+ Bd7 7.Bxd7+ Nbxd7 8.O-O Be7",
+    "branch": null
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 14,
+   "moves_san": [
+    "e4",
+    "e6",
+    "Nf3",
+    "d5",
+    "e5",
+    "c5",
+    "b4",
+    "b6",
+    "bxc5",
+    "bxc5",
+    "c3",
+    "Nc6",
+    "d4",
+    "Qa5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "g1f3",
+    "d7d5",
+    "e4e5",
+    "c7c5",
+    "b2b4",
+    "b7b6",
+    "b4c5",
+    "b6c5",
+    "c2c3",
+    "b8c6",
+    "d2d4",
+    "d8a5"
+   ],
+   "fen": "r1b1kbnr/p4ppp/2n1p3/q1ppP3/3P4/2P2N2/P4PPP/RNBQKB1R w KQkq - 1 8",
+   "name": "French Defense: Knight Variation, Wing Gambit",
+   "name_ar": "الدفاع الفرنسي: تنويعة الفرس، غامبيت الجناح",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 727,
+    "his_line_name": "French Defense: Knight Variation, Wing Gambit",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.Nf3 d5 3.e5 c5 4.b4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "b6",
+     "line_move_uci": "b7b6",
+     "his_moves": [
+      {
+       "move_san": "cxb4",
+       "lines": 11
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e6",
+    "Nc3",
+    "d5",
+    "Nf3",
+    "Nf6",
+    "e5",
+    "Nfd7",
+    "d4",
+    "c5",
+    "dxc5",
+    "Nc6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "b1c3",
+    "d7d5",
+    "g1f3",
+    "g8f6",
+    "e4e5",
+    "f6d7",
+    "d2d4",
+    "c7c5",
+    "d4c5",
+    "b8c6"
+   ],
+   "fen": "r1bqkb1r/pp1n1ppp/2n1p3/2PpP3/8/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 1 7",
+   "name": "French Defense: Knight Variation, Two Knights Variation",
+   "name_ar": "الدفاع الفرنسي: تنويعة الفرس، تنويعة الفرسان الاثنين",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 695,
+    "his_line_name": "French Defense: Knight Variation, Two Knights Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.Nc3 d5 3.Nf3",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": []
+    }
+   }
+  }
+ ]
+}

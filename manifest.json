@@ -1,0 +1,44 @@
+{
+    "id": "/",
+    "name": "chessKish — Chess Analysis, Review & Puzzles",
+    "short_name": "chessKish",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#f6f2ea",
+    "theme_color": "#f6f2ea",
+    "description": "Free browser chess analysis: a local Stockfish engine, move-by-move game review with plain-language explanations, an opening explorer, an endgame tablebase and puzzles.",
+    "lang": "en",
+    "dir": "ltr",
+    "orientation": "any",
+    "categories": [
+        "games",
+        "education",
+        "productivity"
+    ],
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

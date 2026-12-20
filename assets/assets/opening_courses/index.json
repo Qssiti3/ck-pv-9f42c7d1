@@ -1,0 +1,325 @@
+{
+ "anti-london": [
+  {
+   "file": "01-anti-london.json",
+   "community": false,
+   "lines": 40
+  }
+ ],
+ "bishop's opening": [
+  {
+   "file": "02-bishops-opening.json",
+   "community": false,
+   "lines": 34
+  }
+ ],
+ "caro-kann defense": [
+  {
+   "file": "03-caro-kann.json",
+   "community": false,
+   "lines": 35
+  },
+  {
+   "file": "33-caro-kann-defense.json",
+   "community": true,
+   "lines": 21
+  }
+ ],
+ "dutch defense": [
+  {
+   "file": "04-dutch-defense.json",
+   "community": false,
+   "lines": 34
+  }
+ ],
+ "english opening": [
+  {
+   "file": "05-english.json",
+   "community": false,
+   "lines": 22
+  }
+ ],
+ "englund gambit": [
+  {
+   "file": "06-englund-gambit.json",
+   "community": false,
+   "lines": 29
+  }
+ ],
+ "french defense": [
+  {
+   "file": "07-french-defense.json",
+   "community": false,
+   "lines": 40
+  },
+  {
+   "file": "41-french-defense.json",
+   "community": true,
+   "lines": 7
+  }
+ ],
+ "fried liver attack": [
+  {
+   "file": "08-fried-liver-attack.json",
+   "community": false,
+   "lines": 31
+  }
+ ],
+ "italian game": [
+  {
+   "file": "09-italian-game.json",
+   "community": false,
+   "lines": 26
+  }
+ ],
+ "jobava london system": [
+  {
+   "file": "10-jobava-london.json",
+   "community": false,
+   "lines": 35
+  }
+ ],
+ "king's gambit": [
+  {
+   "file": "11-kings-gambit.json",
+   "community": false,
+   "lines": 24
+  }
+ ],
+ "king's indian attack": [
+  {
+   "file": "12-reti-opening.json",
+   "community": false,
+   "lines": 31
+  }
+ ],
+ "king's indian defense": [
+  {
+   "file": "13-kings-indian-defense.json",
+   "community": false,
+   "lines": 29
+  }
+ ],
+ "london system": [
+  {
+   "file": "14-london.json",
+   "community": false,
+   "lines": 30
+  }
+ ],
+ "petrov defense": [
+  {
+   "file": "15-petrov-defense.json",
+   "community": false,
+   "lines": 43
+  }
+ ],
+ "pirc defense": [
+  {
+   "file": "16-pirc-defense.json",
+   "community": false,
+   "lines": 35
+  }
+ ],
+ "ponziani opening": [
+  {
+   "file": "17-ponziani.json",
+   "community": false,
+   "lines": 30
+  }
+ ],
+ "queen's gambit": [
+  {
+   "file": "18-queens-gambit.json",
+   "community": false,
+   "lines": 33
+  }
+ ],
+ "queen's gambit accepted": [
+  {
+   "file": "19-queens-gambit-accepted.json",
+   "community": false,
+   "lines": 28
+  }
+ ],
+ "ruy lopez": [
+  {
+   "file": "20-ruy-lopez.json",
+   "community": false,
+   "lines": 40
+  }
+ ],
+ "scandinavian defense": [
+  {
+   "file": "21-scandinavian-defense.json",
+   "community": false,
+   "lines": 26
+  }
+ ],
+ "scotch game": [
+  {
+   "file": "22-scotch-game.json",
+   "community": false,
+   "lines": 28
+  }
+ ],
+ "sicilian defense": [
+  {
+   "file": "23-sicilian-defense.json",
+   "community": false,
+   "lines": 28
+  }
+ ],
+ "slav defense": [
+  {
+   "file": "24-slav-defense.json",
+   "community": false,
+   "lines": 33
+  }
+ ],
+ "the open game": [
+  {
+   "file": "25-open-game.json",
+   "community": false,
+   "lines": 40
+  }
+ ],
+ "vienna gambit": [
+  {
+   "file": "26-vienna-gambit.json",
+   "community": false,
+   "lines": 55
+  }
+ ],
+ "vienna game": [
+  {
+   "file": "27-vienna-game.json",
+   "community": false,
+   "lines": 24
+  }
+ ],
+ "white vs the caro-kann": [
+  {
+   "file": "28-anti-caro-kann.json",
+   "community": false,
+   "lines": 23
+  }
+ ],
+ "the alien gambit": [
+  {
+   "file": "29-the-alien-gambit.json",
+   "community": true,
+   "lines": 9
+  }
+ ],
+ "accelerated dragon": [
+  {
+   "file": "30-accelerated-dragon.json",
+   "community": true,
+   "lines": 11
+  }
+ ],
+ "halloween gambit": [
+  {
+   "file": "31-halloween.json",
+   "community": true,
+   "lines": 14
+  },
+  {
+   "file": "43-halloween-gambit-attack.json",
+   "community": true,
+   "lines": 5
+  }
+ ],
+ "the catalan": [
+  {
+   "file": "32-the-catalan.json",
+   "community": true,
+   "lines": 108
+  }
+ ],
+ "french defense: fantasy variation": [
+  {
+   "file": "34-french-defense-fantasy-gambit.json",
+   "community": true,
+   "lines": 18
+  }
+ ],
+ "kerkhof attack": [
+  {
+   "file": "35-the-kerkhof-attack-exd4.json",
+   "community": true,
+   "lines": 7
+  }
+ ],
+ "alien gambit": [
+  {
+   "file": "36-alien-gambit.json",
+   "community": true,
+   "lines": 26
+  }
+ ],
+ "scotch gambit": [
+  {
+   "file": "37-scotch-gambit.json",
+   "community": true,
+   "lines": 5
+  }
+ ],
+ "slav defense: classical main line": [
+  {
+   "file": "38-slav-defense-rock-solid-repertoire.json",
+   "community": true,
+   "lines": 5
+  }
+ ],
+ "tennison gambit": [
+  {
+   "file": "39-ballistic-gambit.json",
+   "community": true,
+   "lines": 5
+  }
+ ],
+ "sicilian defense: najdorf variation": [
+  {
+   "file": "40-sicilian-njadorf.json",
+   "community": true,
+   "lines": 83
+  }
+ ],
+ "italian game: kerkhof attack (4...nxd4)": [
+  {
+   "file": "42-d4-italian.json",
+   "community": true,
+   "lines": 7
+  }
+ ],
+ "queen's gambit accepted: central variation": [
+  {
+   "file": "44-stockfish-s-queen-s-gambit.json",
+   "community": true,
+   "lines": 18
+  }
+ ],
+ "stafford gambit": [
+  {
+   "file": "45-stafford-gambit.json",
+   "community": true,
+   "lines": 4
+  }
+ ],
+ "modern defense": [
+  {
+   "file": "46-modern-defence.json",
+   "community": true,
+   "lines": 18
+  }
+ ],
+ "french defense: exchange variation": [
+  {
+   "file": "47-gold-coins-game.json",
+   "community": true,
+   "lines": 5
+  }
+ ]
+}

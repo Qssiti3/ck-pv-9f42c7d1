@@ -1,0 +1,21 @@
+# chessKish — security contact (RFC 9116)
+#
+# Reports are welcome. Please include the URL, the steps to reproduce, and what
+# you actually observed. Do not test against other people's accounts, do not run
+# automated scanners that degrade the service for other players, and please give
+# us time to fix the issue before publishing it.
+#
+# In scope: www.chesskish.com, chesskish-admin.vercel.app, the /api endpoints,
+# the Flutter web bundle, and the Android / iOS builds of the app.
+# Out of scope: denial of service, social engineering, physical attacks, and
+# reports that only apply to browsers the app does not support.
+#
+# A second copy of this file is served from /security.txt (the pre-RFC location)
+# so that scanners which only check the old path do not report a 404. The two
+# files MUST stay byte-identical; scripts/verify_security_hardening.mjs fails the
+# build if they drift. Edit this one and copy it.
+
+Contact: https://t.me/chesskish
+Expires: 2027-09-01T00:00:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://www.chesskish.com/.well-known/security.txt

@@ -1,0 +1,1345 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 34,
+  "course_slug": "french-defense-fantasy-gambit-34ecb6",
+  "course_id": "a4fdd136-c549-4b88-b77d-d4e60d4948c2",
+  "course_url": "https://www.chessigma.com/openings/french-defense-fantasy-gambit-34ecb6",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "french-defense-fantasy-gambit-34ecb6",
+  "order": 34,
+  "name": "French Defense: Fantasy Variation",
+  "name_ar": "الدفاع الفرنسي: التنويعة الخيالية",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "C00"
+  ],
+  "step_count": 18,
+  "line_step_count": 18,
+  "section_count": 1
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Normal Variation",
+   "title_ar": "التنويعة العادية",
+   "step_from": 1,
+   "step_to": 18,
+   "step_count": 18
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "exf3",
+    "Nxf3",
+    "Nf6",
+    "Bd3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "e4f3",
+    "g1f3",
+    "g8f6",
+    "f1d3"
+   ],
+   "fen": "rnbqkb1r/ppp2ppp/4pn2/8/3P4/2NB1N2/PPP3PP/R1BQK2R b KQkq - 2 6",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "exf3",
+    "Nxf3",
+    "Bb4",
+    "Bd3",
+    "Bxc3+",
+    "bxc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "e4f3",
+    "g1f3",
+    "f8b4",
+    "f1d3",
+    "b4c3",
+    "b2c3"
+   ],
+   "fen": "rnbqk1nr/ppp2ppp/4p3/8/3P4/2PB1N2/P1P3PP/R1BQK2R b KQkq - 0 7",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "Bb4",
+    "a3",
+    "Bxc3+",
+    "bxc3",
+    "exf3",
+    "Nxf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "f8b4",
+    "a2a3",
+    "b4c3",
+    "b2c3",
+    "e4f3",
+    "g1f3"
+   ],
+   "fen": "rnbqk1nr/ppp2ppp/4p3/8/3P4/P1P2N2/2P3PP/R1BQKB1R b KQkq - 0 7",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 25,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "Bb4",
+    "a3",
+    "Bxc3+",
+    "bxc3",
+    "Nf6",
+    "fxe4",
+    "Nxe4",
+    "Qg4",
+    "Nxc3",
+    "Qxg7",
+    "Qh4+",
+    "g3",
+    "Qe4+",
+    "Kd2",
+    "Rf8",
+    "Kxc3",
+    "Qxh1",
+    "Bb5+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "f8b4",
+    "a2a3",
+    "b4c3",
+    "b2c3",
+    "g8f6",
+    "f3e4",
+    "f6e4",
+    "d1g4",
+    "e4c3",
+    "g4g7",
+    "d8h4",
+    "g2g3",
+    "h4e4",
+    "e1d2",
+    "h8f8",
+    "d2c3",
+    "e4h1",
+    "f1b5"
+   ],
+   "fen": "rnb1kr2/ppp2pQp/4p3/1B6/3P4/P1K3P1/2P4P/R1B3Nq b q - 1 13",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "Bb4",
+    "a3",
+    "Bxc3+",
+    "bxc3",
+    "Nf6",
+    "fxe4",
+    "Nxe4",
+    "Qg4",
+    "Nf6",
+    "Qxg7",
+    "Rg8",
+    "Qh6",
+    "Rg6",
+    "Qh4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "f8b4",
+    "a2a3",
+    "b4c3",
+    "b2c3",
+    "g8f6",
+    "f3e4",
+    "f6e4",
+    "d1g4",
+    "e4f6",
+    "g4g7",
+    "h8g8",
+    "g7h6",
+    "g8g6",
+    "h6h4"
+   ],
+   "fen": "rnbqk3/ppp2p1p/4pnr1/8/3P3Q/P1P5/2P3PP/R1B1KBNR b KQq - 4 11",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "Bb4",
+    "a3",
+    "Bxc3+",
+    "bxc3",
+    "c5",
+    "Nh3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "f8b4",
+    "a2a3",
+    "b4c3",
+    "b2c3",
+    "c7c5",
+    "g1h3"
+   ],
+   "fen": "rnbqk1nr/pp3ppp/4p3/2p5/3Pp3/P1P2P1N/2P3PP/R1BQKB1R b KQkq - 1 7",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "Nf6",
+    "fxe4",
+    "Bb4",
+    "a3",
+    "Bxc3+",
+    "bxc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "g8f6",
+    "f3e4",
+    "f8b4",
+    "a2a3",
+    "b4c3",
+    "b2c3"
+   ],
+   "fen": "rnbqk2r/ppp2ppp/4pn2/8/3PP3/P1P5/2P3PP/R1BQKBNR b KQkq - 0 7",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "dxe4",
+    "Nc3",
+    "c5",
+    "d5",
+    "exd5",
+    "Qxd5",
+    "Qxd5",
+    "Nxd5",
+    "Bd6",
+    "fxe4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "d5e4",
+    "b1c3",
+    "c7c5",
+    "d4d5",
+    "e6d5",
+    "d1d5",
+    "d8d5",
+    "c3d5",
+    "f8d6",
+    "f3e4"
+   ],
+   "fen": "rnb1k1nr/pp3ppp/3b4/2pN4/4P3/8/PPP3PP/R1B1KBNR b KQkq - 0 8",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "a3",
+    "Bxc3+",
+    "bxc3",
+    "dxe4",
+    "fxe4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "a2a3",
+    "b4c3",
+    "b2c3",
+    "d5e4",
+    "f3e4"
+   ],
+   "fen": "rnbqk2r/ppp2ppp/4pn2/8/3PP3/P1P5/2P3PP/R1BQKBNR b KQkq - 0 7",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 9,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "Nf6",
+    "Nc3",
+    "dxe4",
+    "fxe4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "g8f6",
+    "b1c3",
+    "d5e4",
+    "f3e4"
+   ],
+   "fen": "rnbqkb1r/ppp2ppp/4pn2/8/3PP3/2N5/PPP3PP/R1BQKBNR b KQkq - 0 5",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "Nf6",
+    "Nc3",
+    "Bb4",
+    "a3",
+    "Bxc3+",
+    "bxc3",
+    "O-O",
+    "e5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "g8f6",
+    "b1c3",
+    "f8b4",
+    "a2a3",
+    "b4c3",
+    "b2c3",
+    "e8g8",
+    "e4e5"
+   ],
+   "fen": "rnbq1rk1/ppp2ppp/4pn2/3pP3/3P4/P1P2P2/2P3PP/R1BQKBNR b KQ - 0 7",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 9,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "Nf6",
+    "Nc3",
+    "c5",
+    "Bg5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "g8f6",
+    "b1c3",
+    "c7c5",
+    "c1g5"
+   ],
+   "fen": "rnbqkb1r/pp3ppp/4pn2/2pp2B1/3PP3/2N2P2/PPP3PP/R2QKBNR b KQkq - 1 5",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "c6",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "c7c6",
+    "b1c3"
+   ],
+   "fen": "rnbqkbnr/pp3ppp/2p1p3/3p4/3PP3/2N2P2/PPP3PP/R1BQKBNR b KQkq - 1 4",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "c5",
+    "exd5",
+    "Qxd5",
+    "Nc3",
+    "Qxd4",
+    "Qxd4",
+    "cxd4",
+    "Nb5",
+    "Na6",
+    "Nxd4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "c7c5",
+    "e4d5",
+    "d8d5",
+    "b1c3",
+    "d5d4",
+    "d1d4",
+    "c5d4",
+    "c3b5",
+    "b8a6",
+    "b5d4"
+   ],
+   "fen": "r1b1kbnr/pp3ppp/n3p3/8/3N4/5P2/PPP3PP/R1B1KBNR b KQkq - 0 8",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "c5",
+    "exd5",
+    "Qxd5",
+    "Nc3",
+    "Qxd4",
+    "Qxd4",
+    "cxd4",
+    "Nb5",
+    "Bb4+",
+    "Bd2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "c7c5",
+    "e4d5",
+    "d8d5",
+    "b1c3",
+    "d5d4",
+    "d1d4",
+    "c5d4",
+    "c3b5",
+    "f8b4",
+    "c1d2"
+   ],
+   "fen": "rnb1k1nr/pp3ppp/4p3/1N6/1b1p4/5P2/PPPB2PP/R3KBNR b KQkq - 3 8",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "c5",
+    "exd5",
+    "exd5",
+    "Bb5+",
+    "Nc6",
+    "Nc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "c7c5",
+    "e4d5",
+    "e6d5",
+    "f1b5",
+    "b8c6",
+    "b1c3"
+   ],
+   "fen": "r1bqkbnr/pp3ppp/2n5/1Bpp4/3P4/2N2P2/PPP3PP/R1BQK1NR b KQkq - 3 6",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "Nc6",
+    "Nc3",
+    "dxe4",
+    "Bb5",
+    "Bd7",
+    "fxe4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "b8c6",
+    "b1c3",
+    "d5e4",
+    "f1b5",
+    "c8d7",
+    "f3e4"
+   ],
+   "fen": "r2qkbnr/pppb1ppp/2n1p3/1B6/3PP3/2N5/PPP3PP/R1BQK1NR b KQkq - 0 6",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e6",
+    "d4",
+    "d5",
+    "f3",
+    "Nc6",
+    "Nc3",
+    "dxe4",
+    "Bb5",
+    "exf3",
+    "Nxf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e6",
+    "d2d4",
+    "d7d5",
+    "f2f3",
+    "b8c6",
+    "b1c3",
+    "d5e4",
+    "f1b5",
+    "e4f3",
+    "g1f3"
+   ],
+   "fen": "r1bqkbnr/ppp2ppp/2n1p3/1B6/3P4/2N2N2/PPP3PP/R1BQK2R b KQkq - 0 6",
+   "name": "French Defense: Normal Variation",
+   "name_ar": "الدفاع الفرنسي: التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 595,
+    "his_line_name": "French Defense: Normal Variation",
+    "his_family": "French Defense",
+    "his_eco": "C00",
+    "his_line_moves": "1.e4 e6 2.d4 d5",
+    "branch": {
+     "ply": 4,
+     "line_move_san": "f3",
+     "line_move_uci": "f2f3",
+     "his_moves": [
+      {
+       "move_san": "Nc3",
+       "lines": 1240
+      },
+      {
+       "move_san": "Nd2",
+       "lines": 866
+      },
+      {
+       "move_san": "e5",
+       "lines": 306
+      },
+      {
+       "move_san": "exd5",
+       "lines": 207
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2529 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 8,
+  "course_slug": "fried-liver-attack",
+  "course_id": "087ed0ef-95f1-4ee4-be3e-2c471966c4cb",
+  "course_url": "https://www.chessigma.com/openings/fried-liver-attack",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "fried-liver-attack",
+  "order": 8,
+  "name": "Fried Liver Attack",
+  "name_ar": "هجوم الكبد المقلي",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": "C57",
+  "eco_his_book": [
+   "C50",
+   "C53",
+   "C54",
+   "C57",
+   "C58"
+  ],
+  "step_count": 32,
+  "line_step_count": 31,
+  "section_count": 12
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Knight Attack",
+   "title_ar": "هجوم الفرس",
+   "step_from": 1,
+   "step_to": 12,
+   "step_count": 12
+  },
+  {
+   "index": 1,
+   "title": "Traxler, Bishop Sacrifice Line",
+   "title_ar": "تراكسلر، خط تضحية الفيل",
+   "step_from": 13,
+   "step_to": 14,
+   "step_count": 2
+  },
+  {
+   "index": 2,
+   "title": "Knight Attack",
+   "title_ar": "هجوم الفرس",
+   "step_from": 15,
+   "step_to": 15,
+   "step_count": 1
+  },
+  {
+   "index": 3,
+   "title": "Italian Game",
+   "title_ar": "الافتتاح الإيطالي",
+   "step_from": 16,
+   "step_to": 16,
+   "step_count": 1
+  },
+  {
+   "index": 4,
+   "title": "Knight Attack",
+   "title_ar": "هجوم الفرس",
+   "step_from": 17,
+   "step_to": 19,
+   "step_count": 3
+  },
+  {
+   "index": 5,
+   "title": "Center Attack, Greco Attack",
+   "title_ar": "هجوم المركز، هجوم غريكو",
+   "step_from": 20,
+   "step_to": 23,
+   "step_count": 4
+  },
+  {
+   "index": 6,
+   "title": "Main Line",
+   "title_ar": "الخط الرئيسي",
+   "step_from": 24,
+   "step_to": 24,
+   "step_count": 1
+  },
+  {
+   "index": 7,
+   "title": "Center Attack",
+   "title_ar": "هجوم المركز",
+   "step_from": 25,
+   "step_to": 26,
+   "step_count": 2
+  },
+  {
+   "index": 8,
+   "title": "Main Line",
+   "title_ar": "الخط الرئيسي",
+   "step_from": 27,
+   "step_to": 27,
+   "step_count": 1
+  },
+  {
+   "index": 9,
+   "title": "Italian Game",
+   "title_ar": "الافتتاح الإيطالي",
+   "step_from": 28,
+   "step_to": 28,
+   "step_count": 1
+  },
+  {
+   "index": 10,
+   "title": "Center Attack, Greco, Møller Attack",
+   "title_ar": "هجوم المركز، غريكو، هجوم مولر",
+   "step_from": 29,
+   "step_to": 31,
+   "step_count": 3
+  },
+  {
+   "index": 11,
+   "title": "Main Line",
+   "title_ar": "الخط الرئيسي",
+   "step_from": 32,
+   "step_to": 32,
+   "step_count": 1
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Nxf7",
+    "Kxf7",
+    "Qf3+",
+    "Kg8",
+    "Bxd5+",
+    "Qxd5",
+    "Qxd5+",
+    "Be6",
+    "Qxe6#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "g5f7",
+    "e8f7",
+    "d1f3",
+    "f7g8",
+    "c4d5",
+    "d8d5",
+    "f3d5",
+    "c8e6",
+    "d5e6"
+   ],
+   "fen": "r4bkr/ppp3pp/2n1Q3/4p3/8/8/PPPP1PPP/RNB1K2R b KQ - 0 10",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Nxf7",
+    "Kxf7",
+    "Qf3+",
+    "Ke8",
+    "Bxd5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "g5f7",
+    "e8f7",
+    "d1f3",
+    "f7e8",
+    "c4d5"
+   ],
+   "fen": "r1bqkb1r/ppp3pp/2n5/3Bp3/8/5Q2/PPPP1PPP/RNB1K2R b KQ - 0 8",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Nxf7",
+    "Kxf7",
+    "Qf3+",
+    "Ke6",
+    "Nc3",
+    "Nd4",
+    "Bxd5+",
+    "Kd6",
+    "Qd3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "g5f7",
+    "e8f7",
+    "d1f3",
+    "f7e6",
+    "b1c3",
+    "c6d4",
+    "c4d5",
+    "e6d6",
+    "f3d3"
+   ],
+   "fen": "r1bq1b1r/ppp3pp/3k4/3Bp3/3n4/2NQ4/PPPP1PPP/R1B1K2R b KQ - 2 10",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Nxf7",
+    "Kxf7",
+    "Qf3+",
+    "Ke6",
+    "Nc3",
+    "Nb4",
+    "O-O",
+    "Nxc2",
+    "Bxd5+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "g5f7",
+    "e8f7",
+    "d1f3",
+    "f7e6",
+    "b1c3",
+    "c6b4",
+    "e1g1",
+    "b4c2",
+    "c4d5"
+   ],
+   "fen": "r1bq1b1r/ppp3pp/4k3/3Bp3/8/2N2Q2/PPnP1PPP/R1B2RK1 b - - 0 10",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Nxf7",
+    "Kxf7",
+    "Qf3+",
+    "Qf6",
+    "Qxd5+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "g5f7",
+    "e8f7",
+    "d1f3",
+    "d8f6",
+    "f3d5"
+   ],
+   "fen": "r1b2b1r/ppp2kpp/2n2q2/3Qp3/2B5/8/PPPP1PPP/RNB1K2R b KQ - 0 8",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 31,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Nxf7",
+    "Kxf7",
+    "Qf3+",
+    "Ke6",
+    "Nc3",
+    "Ne7",
+    "d4",
+    "exd4",
+    "Bf4",
+    "dxc3",
+    "O-O-O",
+    "cxb2+",
+    "Kb1",
+    "c6",
+    "Rhe1+",
+    "Kf7",
+    "Bc7+",
+    "Ke8",
+    "Bxd8",
+    "Kxd8",
+    "Bxd5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "g5f7",
+    "e8f7",
+    "d1f3",
+    "f7e6",
+    "b1c3",
+    "c6e7",
+    "d2d4",
+    "e5d4",
+    "c1f4",
+    "d4c3",
+    "e1c1",
+    "c3b2",
+    "c1b1",
+    "c7c6",
+    "h1e1",
+    "e6f7",
+    "f4c7",
+    "f7e8",
+    "c7d8",
+    "e8d8",
+    "c4d5"
+   ],
+   "fen": "r1bk1b1r/pp2n1pp/2p5/3B4/8/5Q2/PpP2PPP/1K1RR3 b - - 0 16",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 31,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "Nxf7",
+    "Kxf7",
+    "Qf3+",
+    "Ke6",
+    "Nc3",
+    "Ne7",
+    "d4",
+    "c6",
+    "dxe5",
+    "Kd7",
+    "Bg5",
+    "Kc7",
+    "Bxd5",
+    "cxd5",
+    "Nb5+",
+    "Kb8",
+    "e6",
+    "Qa5+",
+    "Bd2",
+    "Qxb5",
+    "Bf4#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "g5f7",
+    "e8f7",
+    "d1f3",
+    "f7e6",
+    "b1c3",
+    "c6e7",
+    "d2d4",
+    "c7c6",
+    "d4e5",
+    "e6d7",
+    "c1g5",
+    "d7c7",
+    "c4d5",
+    "c6d5",
+    "c3b5",
+    "c7b8",
+    "e5e6",
+    "d8a5",
+    "g5d2",
+    "a5b5",
+    "d2f4"
+   ],
+   "fen": "rkb2b1r/pp2n1pp/4P3/1q1p4/5B2/5Q2/PPP2PPP/R3K2R b KQ - 1 16",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "d4",
+    "exd4",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "d2d4",
+    "e5d4",
+    "e1g1"
+   ],
+   "fen": "r1bqkb1r/ppp2ppp/2n5/3n2N1/2Bp4/8/PPP2PPP/RNBQ1RK1 b kq - 1 7",
+   "name": "Italian Game: Knight Attack, Normal Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، التنويعة العادية",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11251,
+    "his_line_name": "Italian Game: Knight Attack, Normal Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Nxd5",
+     "line_move_uci": "f6d5",
+     "his_moves": [
+      {
+       "move_san": "Na5",
+       "lines": 52
+      },
+      {
+       "move_san": "Nd4",
+       "lines": 16
+      },
+      {
+       "move_san": "b5",
+       "lines": 5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Na5",
+    "Bb5+",
+    "c6",
+    "dxc6",
+    "bxc6",
+    "Bd3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6a5",
+    "c4b5",
+    "c7c6",
+    "d5c6",
+    "b7c6",
+    "b5d3"
+   ],
+   "fen": "r1bqkb1r/p4ppp/2p2n2/n3p1N1/8/3B4/PPPP1PPP/RNBQK2R b KQkq - 1 8",
+   "name": "Italian Game: Knight Attack, Polerio, Bishop Check Line",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، بوليريو، خط كش الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 58439,
+    "his_line_name": "Italian Game: Knight Attack, Polerio, Bishop Check Line",
+    "his_family": "Italian Game",
+    "his_eco": "C58",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7.dxc6 bxc6 8.Bd3",
+    "branch": null
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Na5",
+    "Bb5+",
+    "Bd7",
+    "Bxd7+",
+    "Qxd7",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6a5",
+    "c4b5",
+    "c8d7",
+    "b5d7",
+    "d8d7",
+    "e1g1"
+   ],
+   "fen": "r3kb1r/pppq1ppp/5n2/n2Pp1N1/8/8/PPPP1PPP/RNBQ1RK1 b kq - 1 8",
+   "name": "Italian Game: Knight Attack, Polerio, Bishop Check Line",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، بوليريو، خط كش الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 58457,
+    "his_line_name": "Italian Game: Knight Attack, Polerio, Bishop Check Line",
+    "his_family": "Italian Game",
+    "his_eco": "C58",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ Bd7",
+    "branch": {
+     "ply": 12,
+     "line_move_san": "Bxd7+",
+     "line_move_uci": "b5d7",
+     "his_moves": [
+      {
+       "move_san": "Qe2",
+       "lines": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "d5",
+    "exd5",
+    "Nd4",
+    "d6",
+    "Qxd6",
+    "Nf3",
+    "Nxf3+",
+    "Qxf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d7d5",
+    "e4d5",
+    "c6d4",
+    "d5d6",
+    "d8d6",
+    "g5f3",
+    "d4f3",
+    "d1f3"
+   ],
+   "fen": "r1b1kb1r/ppp2ppp/3q1n2/4p3/2B5/5Q2/PPPP1PPP/RNB1K2R b KQkq - 0 8",
+   "name": "Italian Game: Knight Attack, Fritz Variation",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس، تنويعة فريتز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 929,
+    "his_line_name": "Italian Game: Knight Attack, Fritz Variation",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4",
+    "branch": {
+     "ply": 10,
+     "line_move_san": "d6",
+     "line_move_uci": "d5d6",
+     "his_moves": [
+      {
+       "move_san": "c3",
+       "lines": 15
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Bc5",
+    "Bxf7+",
+    "Ke7",
+    "Bb3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f8c5",
+    "c4f7",
+    "e8e7",
+    "f7b3"
+   ],
+   "fen": "r1bq3r/ppppk1pp/2n2n2/2b1p1N1/4P3/1B6/PPPP1PPP/RNBQK2R b KQ - 2 6",
+   "name": "Italian Game: Traxler, Bishop Sacrifice Line",
+   "name_ar": "الافتتاح الإيطالي: تراكسلر، خط تضحية الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "his_line",
+    "his_line_id": 11295,
+    "his_line_name": "Italian Game: Traxler, Bishop Sacrifice Line",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+ Ke7 6.Bb3",
+    "branch": null
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Bc5",
+    "Bxf7+",
+    "Kf8",
+    "Bb3",
+    "h6",
+    "Nf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f8c5",
+    "c4f7",
+    "e8f8",
+    "f7b3",
+    "h7h6",
+    "g5f3"
+   ],
+   "fen": "r1bq1k1r/pppp2p1/2n2n1p/2b1p3/4P3/1B3N2/PPPP1PPP/RNBQK2R b KQ - 1 7",
+   "name": "Italian Game: Traxler, Bishop Sacrifice Line",
+   "name_ar": "الافتتاح الإيطالي: تراكسلر، خط تضحية الفيل",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 946,
+    "his_line_name": "Italian Game: Traxler, Bishop Sacrifice Line",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5.Bxf7+",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Kf8",
+     "line_move_uci": "e8f8",
+     "his_moves": [
+      {
+       "move_san": "Ke7",
+       "lines": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 12,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Qe7",
+    "Nxf7",
+    "Qxf7",
+    "Bxf7+",
+    "Kxf7"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "d8e7",
+    "g5f7",
+    "e7f7",
+    "c4f7",
+    "e8f7"
+   ],
+   "fen": "r1b2b1r/pppp1kpp/2n2n2/4p3/4P3/8/PPPP1PPP/RNBQK2R w KQ - 0 7",
+   "name": "Italian Game: Knight Attack",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 931,
+    "his_line_name": "Italian Game: Knight Attack",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Qe7",
+     "line_move_uci": "d8e7",
+     "his_moves": [
+      {
+       "move_san": "d5",
+       "lines": 75
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 3,
+   "plies": 9,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nd4",
+    "c3",
+    "Nxf3+",
+    "Qxf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "c6d4",
+    "c2c3",
+    "d4f3",
+    "d1f3"
+   ],
+   "fen": "r1bqkbnr/pppp1ppp/8/4p3/2B1P3/2P2Q2/PP1P1PPP/RNB1K2R b KQkq - 0 5",
+   "name": "Italian Game",
+   "name_ar": "الافتتاح الإيطالي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 903,
+    "his_line_name": "Italian Game",
+    "his_family": "Italian Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nd4",
+     "line_move_uci": "c6d4",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 548
+      },
+      {
+       "move_san": "Nf6",
+       "lines": 375
+      },
+      {
+       "move_san": "Be7",
+       "lines": 30
+      },
+      {
+       "move_san": "d6",
+       "lines": 9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Nxe4",
+    "Bxf7+",
+    "Ke7",
+    "d4",
+    "Nxg5",
+    "Bxg5+",
+    "Kxf7",
+    "Bxd8"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f6e4",
+    "c4f7",
+    "e8e7",
+    "d2d4",
+    "e4g5",
+    "c1g5",
+    "e7f7",
+    "g5d8"
+   ],
+   "fen": "r1bB1b1r/pppp1kpp/2n5/4p3/3P4/8/PPP2PPP/RN1QK2R b KQ - 0 8",
+   "name": "Italian Game: Knight Attack",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 931,
+    "his_line_name": "Italian Game: Knight Attack",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nxe4",
+     "line_move_uci": "f6e4",
+     "his_moves": [
+      {
+       "move_san": "d5",
+       "lines": 75
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Nxe4",
+    "Bxf7+",
+    "Ke7",
+    "d4",
+    "Nxd4",
+    "c3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f6e4",
+    "c4f7",
+    "e8e7",
+    "d2d4",
+    "c6d4",
+    "c2c3"
+   ],
+   "fen": "r1bq1b1r/ppppkBpp/8/4p1N1/3nn3/2P5/PP3PPP/RNBQK2R b KQ - 0 7",
+   "name": "Italian Game: Knight Attack",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 931,
+    "his_line_name": "Italian Game: Knight Attack",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nxe4",
+     "line_move_uci": "f6e4",
+     "his_moves": [
+      {
+       "move_san": "d5",
+       "lines": 75
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 4,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "Ng5",
+    "Nxe4",
+    "Bxf7+",
+    "Ke7",
+    "d4",
+    "h6",
+    "Nxe4",
+    "Kxf7",
+    "d5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "f3g5",
+    "f6e4",
+    "c4f7",
+    "e8e7",
+    "d2d4",
+    "h7h6",
+    "g5e4",
+    "e7f7",
+    "d4d5"
+   ],
+   "fen": "r1bq1b1r/pppp1kp1/2n4p/3Pp3/4N3/8/PPP2PPP/RNBQK2R b KQ - 0 8",
+   "name": "Italian Game: Knight Attack",
+   "name_ar": "الافتتاح الإيطالي: هجوم الفرس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 931,
+    "his_line_name": "Italian Game: Knight Attack",
+    "his_family": "Italian Game",
+    "his_eco": "C57",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nxe4",
+     "line_move_uci": "f6e4",
+     "his_moves": [
+      {
+       "move_san": "d5",
+       "lines": 75
+      },
+      {
+       "move_san": "Bc5",
+       "lines": 18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 27,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Nxe4",
+    "O-O",
+    "Nxc3",
+    "bxc3",
+    "Bxc3",
+    "Ba3",
+    "Bxa1",
+    "Re1+",
+    "Ne7",
+    "Bxe7",
+    "Qxe7",
+    "Rxe7+",
+    "Kxe7",
+    "Qxa1"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "f6e4",
+    "e1g1",
+    "e4c3",
+    "b2c3",
+    "b4c3",
+    "c1a3",
+    "c3a1",
+    "f1e1",
+    "c6e7",
+    "a3e7",
+    "d8e7",
+    "e1e7",
+    "e8e7",
+    "d1a1"
+   ],
+   "fen": "r1b4r/ppppkppp/8/8/2BP4/5N2/P4PPP/Q5K1 b - - 0 14",
+   "name": "Giuoco Piano Game: Center Attack, Greco Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز، هجوم غريكو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11143,
+    "his_line_name": "Giuoco Piano Game: Center Attack, Greco Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O",
+    "branch": {
+     "ply": 15,
+     "line_move_san": "Nxc3",
+     "line_move_uci": "e4c3",
+     "his_moves": [
+      {
+       "move_san": "Bxc3",
+       "lines": 14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 29,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Nxe4",
+    "O-O",
+    "Nxc3",
+    "bxc3",
+    "Bxc3",
+    "Ba3",
+    "d6",
+    "Rc1",
+    "Ba5",
+    "Qa4",
+    "O-O",
+    "d5",
+    "Bb6",
+    "dxc6",
+    "bxc6",
+    "Bd3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "f6e4",
+    "e1g1",
+    "e4c3",
+    "b2c3",
+    "b4c3",
+    "c1a3",
+    "d7d6",
+    "a1c1",
+    "c3a5",
+    "d1a4",
+    "e8g8",
+    "d4d5",
+    "a5b6",
+    "d5c6",
+    "b7c6",
+    "c4d3"
+   ],
+   "fen": "r1bq1rk1/p1p2ppp/1bpp4/8/Q7/B2B1N2/P4PPP/2R2RK1 b - - 1 15",
+   "name": "Giuoco Piano Game: Center Attack, Greco Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز، هجوم غريكو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11143,
+    "his_line_name": "Giuoco Piano Game: Center Attack, Greco Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O",
+    "branch": {
+     "ply": 15,
+     "line_move_san": "Nxc3",
+     "line_move_uci": "e4c3",
+     "his_moves": [
+      {
+       "move_san": "Bxc3",
+       "lines": 14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 25,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Nxe4",
+    "O-O",
+    "Nxc3",
+    "bxc3",
+    "Bxc3",
+    "Ba3",
+    "d6",
+    "Rc1",
+    "Bb4",
+    "Bxb4",
+    "Nxb4",
+    "Qe1+"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "f6e4",
+    "e1g1",
+    "e4c3",
+    "b2c3",
+    "b4c3",
+    "c1a3",
+    "d7d6",
+    "a1c1",
+    "c3b4",
+    "a3b4",
+    "c6b4",
+    "d1e1"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/3p4/8/1nBP4/5N2/P4PPP/2R1QRK1 b kq - 1 13",
+   "name": "Giuoco Piano Game: Center Attack, Greco Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز، هجوم غريكو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11143,
+    "his_line_name": "Giuoco Piano Game: Center Attack, Greco Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O",
+    "branch": {
+     "ply": 15,
+     "line_move_san": "Nxc3",
+     "line_move_uci": "e4c3",
+     "his_moves": [
+      {
+       "move_san": "Bxc3",
+       "lines": 14
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 5,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Bxc3+",
+    "bxc3",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "b4c3",
+    "b2c3",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "e1g1"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/2n5/3n4/2BP4/2P2N2/P4PPP/R1BQ1RK1 b kq - 1 10",
+   "name": "Giuoco Piano Game: Center Attack, Greco Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز، هجوم غريكو",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3259,
+    "his_line_name": "Giuoco Piano Game: Center Attack, Greco Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3",
+    "branch": {
+     "ply": 13,
+     "line_move_san": "Bxc3+",
+     "line_move_uci": "b4c3",
+     "his_moves": [
+      {
+       "move_san": "Nxe4",
+       "lines": 16
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 24,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 6,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "d6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb6",
+    "Nc3",
+    "Nf6",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "d7d6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b6",
+    "b1c3",
+    "g8f6",
+    "e1g1"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/1bnp1n2/8/2BPP3/2N2N2/PP3PPP/R1BQ1RK1 b kq - 4 8",
+   "name": "Giuoco Piano Game: Main Line",
+   "name_ar": "لعبة جوكو بيانو: الخط الرئيسي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 11120,
+    "his_line_name": "Giuoco Piano Game: Main Line",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C53",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 d6 5.d4",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "exd4",
+     "line_move_uci": "e5d4",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 25,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb6",
+    "e5",
+    "Ng4",
+    "h3",
+    "Nh6",
+    "d5",
+    "Na5",
+    "Bg5",
+    "f6",
+    "exf6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b6",
+    "e4e5",
+    "f6g4",
+    "h2h3",
+    "g4h6",
+    "d4d5",
+    "c6a5",
+    "c1g5",
+    "f7f6",
+    "e5f6"
+   ],
+   "fen": "r1bqk2r/pppp2pp/1b3P1n/n2P2B1/2B5/5N1P/PP3PP1/RN1QK2R b KQkq - 0 11",
+   "name": "Giuoco Piano Game: Center Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 877,
+    "his_line_name": "Giuoco Piano Game: Center Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "Bb6",
+     "line_move_uci": "c5b6",
+     "his_moves": [
+      {
+       "move_san": "Bb4+",
+       "lines": 50
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 26,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 7,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb6",
+    "e5",
+    "Qe7",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b6",
+    "e4e5",
+    "d8e7",
+    "e1g1"
+   ],
+   "fen": "r1b1k2r/ppppqppp/1bn2n2/4P3/2BP4/5N2/PP3PPP/RNBQ1RK1 b kq - 2 8",
+   "name": "Giuoco Piano Game: Center Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 877,
+    "his_line_name": "Giuoco Piano Game: Center Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4",
+    "branch": {
+     "ply": 11,
+     "line_move_san": "Bb6",
+     "line_move_uci": "c5b6",
+     "his_moves": [
+      {
+       "move_san": "Bb4+",
+       "lines": 50
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 27,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 8,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "h6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "d6",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "h7h6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "d7d6",
+    "e1g1"
+   ],
+   "fen": "r1bqk1nr/ppp2pp1/2np3p/8/1bBPP3/2N2N2/PP3PPP/R1BQ1RK1 b kq - 1 8",
+   "name": "Giuoco Piano Game: Main Line",
+   "name_ar": "لعبة جوكو بيانو: الخط الرئيسي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 867,
+    "his_line_name": "Giuoco Piano Game: Main Line",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C53",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "h6",
+     "line_move_uci": "h7h6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 208
+      },
+      {
+       "move_san": "Qe7",
+       "lines": 20
+      },
+      {
+       "move_san": "d6",
+       "lines": 2
+      },
+      {
+       "move_san": "Bb6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 28,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 9,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "h6",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "h7h6",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4"
+   ],
+   "fen": "r1bqkb1r/pppp1pp1/2n2n1p/8/2BPP3/5N2/PP3PPP/RNBQK2R b KQkq - 0 6",
+   "name": "Italian Game",
+   "name_ar": "الافتتاح الإيطالي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 903,
+    "his_line_name": "Italian Game",
+    "his_family": "Italian Game",
+    "his_eco": "C50",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "h6",
+     "line_move_uci": "h7h6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 548
+      },
+      {
+       "move_san": "Nf6",
+       "lines": 375
+      },
+      {
+       "move_san": "Be7",
+       "lines": 30
+      },
+      {
+       "move_san": "d6",
+       "lines": 9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 29,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 37,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Nxe4",
+    "O-O",
+    "Bxc3",
+    "d5",
+    "Ne5",
+    "bxc3",
+    "Nxc4",
+    "Qd4",
+    "Ncd6",
+    "Qxg7",
+    "Qf6",
+    "Qxf6",
+    "Nxf6",
+    "Re1+",
+    "Kf8",
+    "Bh6+",
+    "Kg8",
+    "Re5",
+    "Nde4",
+    "Nd2",
+    "d6",
+    "Nxe4",
+    "Nxe4",
+    "Re8#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "f6e4",
+    "e1g1",
+    "b4c3",
+    "d4d5",
+    "c6e5",
+    "b2c3",
+    "e5c4",
+    "d1d4",
+    "c4d6",
+    "d4g7",
+    "d8f6",
+    "g7f6",
+    "e4f6",
+    "f1e1",
+    "e8f8",
+    "c1h6",
+    "f8g8",
+    "e1e5",
+    "d6e4",
+    "f3d2",
+    "d7d6",
+    "d2e4",
+    "f6e4",
+    "e5e8"
+   ],
+   "fen": "r1b1R1kr/ppp2p1p/3p3B/3P4/4n3/2P5/P4PPP/R5K1 b - - 1 19",
+   "name": "Giuoco Piano Game: Center Attack, Greco, Møller Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز، غريكو، هجوم مولر",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 876,
+    "his_line_name": "Giuoco Piano Game: Center Attack, Greco, Møller Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O Bxc3 9.d5",
+    "branch": {
+     "ply": 17,
+     "line_move_san": "Ne5",
+     "line_move_uci": "c6e5",
+     "his_moves": [
+      {
+       "move_san": "Bf6",
+       "lines": 12
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 30,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 41,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Nxe4",
+    "O-O",
+    "Bxc3",
+    "d5",
+    "Bf6",
+    "Re1",
+    "Ne7",
+    "Rxe4",
+    "d6",
+    "Bg5",
+    "Bxg5",
+    "Nxg5",
+    "h6",
+    "Bb5+",
+    "Kf8",
+    "Qh5",
+    "g6",
+    "Qf3",
+    "hxg5",
+    "Qf6",
+    "Rh4",
+    "Rxh4",
+    "gxh4",
+    "Re1",
+    "Bd7",
+    "Rxe7",
+    "Qxe7",
+    "Qh8#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "f6e4",
+    "e1g1",
+    "b4c3",
+    "d4d5",
+    "c3f6",
+    "f1e1",
+    "c6e7",
+    "e1e4",
+    "d7d6",
+    "c1g5",
+    "f6g5",
+    "f3g5",
+    "h7h6",
+    "c4b5",
+    "e8f8",
+    "d1h5",
+    "g7g6",
+    "h5f3",
+    "h6g5",
+    "f3f6",
+    "h8h4",
+    "e4h4",
+    "g5h4",
+    "a1e1",
+    "c8d7",
+    "e1e7",
+    "d8e7",
+    "f6h8"
+   ],
+   "fen": "r4k1Q/pppbqp2/3p2p1/1B1P4/7p/8/PP3PPP/6K1 b - - 1 21",
+   "name": "Giuoco Piano Game: Center Attack, Greco, Møller Attack",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز، غريكو، هجوم مولر",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 57906,
+    "his_line_name": "Giuoco Piano Game: Center Attack, Greco, Møller Attack",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O Bxc3 9.d5 Bf6 10.Re1 Ne7 11.Rxe4 d6 12.Bg5 Bxg5 13.Nxg5 h6",
+    "branch": {
+     "ply": 26,
+     "line_move_san": "Bb5+",
+     "line_move_uci": "c4b5",
+     "his_moves": [
+      {
+       "move_san": "Qe2",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 31,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 10,
+   "plies": 31,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "Nf6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Nxe4",
+    "O-O",
+    "Bxc3",
+    "d5",
+    "Bf6",
+    "Re1",
+    "Ne7",
+    "Rxe4",
+    "d6",
+    "Bg5",
+    "Bxg5",
+    "Nxg5",
+    "O-O",
+    "Nxh7",
+    "Kxh7",
+    "Qh5+",
+    "Kg8",
+    "Rh4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "g8f6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "f6e4",
+    "e1g1",
+    "b4c3",
+    "d4d5",
+    "c3f6",
+    "f1e1",
+    "c6e7",
+    "e1e4",
+    "d7d6",
+    "c1g5",
+    "f6g5",
+    "f3g5",
+    "e8g8",
+    "g5h7",
+    "g8h7",
+    "d1h5",
+    "h7g8",
+    "e4h4"
+   ],
+   "fen": "r1bq1rk1/ppp1npp1/3p4/3P3Q/2B4R/8/PP3PPP/R5K1 b - - 3 16",
+   "name": "Giuoco Piano Game: Center Attack, Greco, Møller, Herzog Variation",
+   "name_ar": "لعبة جوكو بيانو: هجوم المركز، غريكو، مولر، تنويعة هيرتزوغ",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 3263,
+    "his_line_name": "Giuoco Piano Game: Center Attack, Greco, Møller, Herzog Variation",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C54",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O Bxc3 9.d5 Bf6 10.Re1 Ne7 11.Rxe4 d6 12.Bg5 Bxg5 13.Nxg5 O-O 14.Nxh7",
+    "branch": {
+     "ply": 27,
+     "line_move_san": "Kxh7",
+     "line_move_uci": "g8h7",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 32,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 11,
+   "plies": 33,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "c3",
+    "h6",
+    "d4",
+    "exd4",
+    "cxd4",
+    "Bb4+",
+    "Nc3",
+    "Nf6",
+    "e5",
+    "Ne4",
+    "O-O",
+    "Nxc3",
+    "bxc3",
+    "Bxc3",
+    "Qb3",
+    "Bxa1",
+    "Bxf7+",
+    "Kf8",
+    "Ba3+",
+    "d6",
+    "exd6",
+    "cxd6",
+    "Bg6",
+    "Qf6",
+    "Bxd6+",
+    "Ne7",
+    "Re1"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "c2c3",
+    "h7h6",
+    "d2d4",
+    "e5d4",
+    "c3d4",
+    "c5b4",
+    "b1c3",
+    "g8f6",
+    "e4e5",
+    "f6e4",
+    "e1g1",
+    "e4c3",
+    "b2c3",
+    "b4c3",
+    "d1b3",
+    "c3a1",
+    "c4f7",
+    "e8f8",
+    "c1a3",
+    "d7d6",
+    "e5d6",
+    "c7d6",
+    "f7g6",
+    "d8f6",
+    "a3d6",
+    "c6e7",
+    "f1e1"
+   ],
+   "fen": "r1b2k1r/pp2n1p1/3B1qBp/8/3P4/1Q3N2/P4PPP/b3R1K1 b - - 2 17",
+   "name": "Giuoco Piano Game: Main Line",
+   "name_ar": "لعبة جوكو بيانو: الخط الرئيسي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 867,
+    "his_line_name": "Giuoco Piano Game: Main Line",
+    "his_family": "Giuoco Piano Game",
+    "his_eco": "C53",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "h6",
+     "line_move_uci": "h7h6",
+     "his_moves": [
+      {
+       "move_san": "Nf6",
+       "lines": 208
+      },
+      {
+       "move_san": "Qe7",
+       "lines": 20
+      },
+      {
+       "move_san": "d6",
+       "lines": 2
+      },
+      {
+       "move_san": "Bb6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

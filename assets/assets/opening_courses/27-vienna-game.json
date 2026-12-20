@@ -1,0 +1,1620 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 27,
+  "course_slug": "vienna-game",
+  "course_id": "30dec1dc-cc76-406e-8473-c408613c62b8",
+  "course_url": "https://www.chessigma.com/openings/vienna-game",
+  "community_course": false,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "vienna-game",
+  "order": 27,
+  "name": "Vienna Game",
+  "name_ar": "افتتاح فيينا",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": "C25-C28",
+  "eco_his_book": [
+   "C23",
+   "C25"
+  ],
+  "step_count": 25,
+  "line_step_count": 24,
+  "section_count": 1
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Max Lange",
+   "title_ar": "ماكس لانغه",
+   "step_from": 1,
+   "step_to": 25,
+   "step_count": 25
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "intro",
+   "kind_label": "مقدمة",
+   "section": 0,
+   "plies": 0,
+   "moves_san": [],
+   "moves_uci": [],
+   "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "name": null,
+   "name_ar": "مقدمة الافتتاح",
+   "name_source": "intro",
+   "naming": {
+    "type": "introduction"
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qxf2+",
+    "Kd1",
+    "d6",
+    "Qxg7",
+    "Be6",
+    "Nxc7+",
+    "Kd7",
+    "Nxe6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6f2",
+    "e1d1",
+    "d7d6",
+    "g4g7",
+    "c8e6",
+    "d5c7",
+    "e8d7",
+    "c7e6"
+   ],
+   "fen": "r5nr/pp1k1pQp/2npN3/2b1p3/2B1P3/8/PPPP1qPP/R1BK2NR b - - 0 9",
+   "name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+   "name_ar": "افتتاح فيينا: ماكس لانغه، غامبيت مايتنر-ميزس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2646,
+    "his_line_name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+    "his_family": "Vienna Game",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4 Qf6 5.Nd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Qxf2+",
+     "line_move_uci": "f6f2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qxf2+",
+    "Kd1",
+    "d6",
+    "Qxg7",
+    "Be6",
+    "Nxc7+",
+    "Kd8",
+    "Nxe6+",
+    "fxe6",
+    "Nf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6f2",
+    "e1d1",
+    "d7d6",
+    "g4g7",
+    "c8e6",
+    "d5c7",
+    "e8d8",
+    "c7e6",
+    "f7e6",
+    "g1f3"
+   ],
+   "fen": "r2k2nr/pp4Qp/2npp3/2b1p3/2B1P3/5N2/PPPP1qPP/R1BK3R b - - 1 10",
+   "name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+   "name_ar": "افتتاح فيينا: ماكس لانغه، غامبيت مايتنر-ميزس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2646,
+    "his_line_name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+    "his_family": "Vienna Game",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4 Qf6 5.Nd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Qxf2+",
+     "line_move_uci": "f6f2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "Nf6",
+    "Qxg7",
+    "Rg8",
+    "Qh6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "g8f6",
+    "g4g7",
+    "h8g8",
+    "g7h6"
+   ],
+   "fen": "r1bqk1r1/pppp1p1p/2n2n1Q/2b1p3/2B1P3/2N5/PPPP1PPP/R1B1K1NR b KQq - 2 6",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9579,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Qf6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qxf2+",
+    "Kd1",
+    "d6",
+    "Qxg7",
+    "Nd4",
+    "Ne2",
+    "Nxe2",
+    "Bxe2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6f2",
+    "e1d1",
+    "d7d6",
+    "g4g7",
+    "c6d4",
+    "g1e2",
+    "d4e2",
+    "c4e2"
+   ],
+   "fen": "r1b1k1nr/ppp2pQp/3p4/2bNp3/4P3/8/PPPPBqPP/R1BK3R b kq - 0 9",
+   "name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+   "name_ar": "افتتاح فيينا: ماكس لانغه، غامبيت مايتنر-ميزس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2646,
+    "his_line_name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+    "his_family": "Vienna Game",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4 Qf6 5.Nd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Qxf2+",
+     "line_move_uci": "f6f2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 6,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qxf2+",
+    "Kd1",
+    "Qf1+",
+    "Bxf1"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6f2",
+    "e1d1",
+    "f2f1",
+    "c4f1"
+   ],
+   "fen": "r1b1k1nr/pppp1ppp/2n5/2bNp3/4P1Q1/8/PPPP2PP/R1BK1BNR b kq - 0 7",
+   "name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+   "name_ar": "افتتاح فيينا: ماكس لانغه، غامبيت مايتنر-ميزس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2646,
+    "his_line_name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+    "his_family": "Vienna Game",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4 Qf6 5.Nd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Qxf2+",
+     "line_move_uci": "f6f2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 7,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qxf2+",
+    "Kd1",
+    "g6",
+    "Nh3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6f2",
+    "e1d1",
+    "g7g6",
+    "g1h3"
+   ],
+   "fen": "r1b1k1nr/pppp1p1p/2n3p1/2bNp3/2B1P1Q1/7N/PPPP1qPP/R1BK3R b kq - 1 7",
+   "name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+   "name_ar": "افتتاح فيينا: ماكس لانغه، غامبيت مايتنر-ميزس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2646,
+    "his_line_name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+    "his_family": "Vienna Game",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4 Qf6 5.Nd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Qxf2+",
+     "line_move_uci": "f6f2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 8,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 13,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "Qf6",
+    "Nd5",
+    "Qxf2+",
+    "Kd1",
+    "Kf8",
+    "Nh3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "d8f6",
+    "c3d5",
+    "f6f2",
+    "e1d1",
+    "e8f8",
+    "g1h3"
+   ],
+   "fen": "r1b2knr/pppp1ppp/2n5/2bNp3/2B1P1Q1/7N/PPPP1qPP/R1BK3R b - - 3 7",
+   "name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+   "name_ar": "افتتاح فيينا: ماكس لانغه، غامبيت مايتنر-ميزس",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 2646,
+    "his_line_name": "Vienna Game: Max Lange, Meitner-Mieses Gambit",
+    "his_family": "Vienna Game",
+    "his_eco": "C23",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4 Qf6 5.Nd5",
+    "branch": {
+     "ply": 9,
+     "line_move_san": "Qxf2+",
+     "line_move_uci": "f6f2",
+     "his_moves": []
+    }
+   }
+  },
+  {
+   "step": 9,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "g6",
+    "Qf3",
+    "Qf6",
+    "Nd5",
+    "Qxf3",
+    "Nxf3",
+    "Bb6",
+    "d3",
+    "Nge7",
+    "Nf6+",
+    "Kf8",
+    "Bh6#"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "g7g6",
+    "g4f3",
+    "d8f6",
+    "c3d5",
+    "f6f3",
+    "g1f3",
+    "c5b6",
+    "d2d3",
+    "g8e7",
+    "d5f6",
+    "e8f8",
+    "c1h6"
+   ],
+   "fen": "r1b2k1r/ppppnp1p/1bn2NpB/4p3/2B1P3/3P1N2/PPP2PPP/R3K2R b KQ - 4 10",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9579,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "g6",
+     "line_move_uci": "g7g6",
+     "his_moves": [
+      {
+       "move_san": "Qf6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 10,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "g6",
+    "Qf3",
+    "Nf6",
+    "Nge2",
+    "O-O",
+    "d3",
+    "d6",
+    "Bg5",
+    "Kg7",
+    "Nd5",
+    "Bg4",
+    "Bxf6+",
+    "Kg8",
+    "Qxg4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "g7g6",
+    "g4f3",
+    "g8f6",
+    "g1e2",
+    "e8g8",
+    "d2d3",
+    "d7d6",
+    "c1g5",
+    "g8g7",
+    "c3d5",
+    "c8g4",
+    "g5f6",
+    "g7g8",
+    "f3g4"
+   ],
+   "fen": "r2q1rk1/ppp2p1p/2np1Bp1/2bNp3/2B1P1Q1/3P4/PPP1NPPP/R3K2R b KQ - 0 11",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9579,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "g6",
+     "line_move_uci": "g7g6",
+     "his_moves": [
+      {
+       "move_san": "Qf6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 11,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 23,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "g6",
+    "Qf3",
+    "Qf6",
+    "Nd5",
+    "Qxf3",
+    "Nxf3",
+    "Bb6",
+    "d3",
+    "d6",
+    "Be3",
+    "Bxe3",
+    "Nxc7+",
+    "Kd7",
+    "Nxa8",
+    "Bc5",
+    "c3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "g7g6",
+    "g4f3",
+    "d8f6",
+    "c3d5",
+    "f6f3",
+    "g1f3",
+    "c5b6",
+    "d2d3",
+    "d7d6",
+    "c1e3",
+    "b6e3",
+    "d5c7",
+    "e8d7",
+    "c7a8",
+    "e3c5",
+    "c2c3"
+   ],
+   "fen": "N1b3nr/pp1k1p1p/2np2p1/2b1p3/2B1P3/2PP1N2/PP3PPP/R3K2R b KQ - 0 12",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9579,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "g6",
+     "line_move_uci": "g7g6",
+     "his_moves": [
+      {
+       "move_san": "Qf6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 12,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 23,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "g6",
+    "Qf3",
+    "Qf6",
+    "Nd5",
+    "Qxf3",
+    "Nxf3",
+    "Bb6",
+    "d3",
+    "d6",
+    "Be3",
+    "Be6",
+    "Bxb6",
+    "Bxd5",
+    "exd5",
+    "axb6",
+    "dxc6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "g7g6",
+    "g4f3",
+    "d8f6",
+    "c3d5",
+    "f6f3",
+    "g1f3",
+    "c5b6",
+    "d2d3",
+    "d7d6",
+    "c1e3",
+    "c8e6",
+    "e3b6",
+    "e6d5",
+    "e4d5",
+    "a7b6",
+    "d5c6"
+   ],
+   "fen": "r3k1nr/1pp2p1p/1pPp2p1/4p3/2B5/3P1N2/PPP2PPP/R3K2R b KQkq - 0 12",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9579,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "g6",
+     "line_move_uci": "g7g6",
+     "his_moves": [
+      {
+       "move_san": "Qf6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 13,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bc5",
+    "Qg4",
+    "g6",
+    "Qf3",
+    "Nf6",
+    "Nge2",
+    "O-O",
+    "d3",
+    "Nd4",
+    "Nxd4",
+    "exd4",
+    "Nd5",
+    "Nxd5",
+    "Bxd5",
+    "c6",
+    "Bb3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8c5",
+    "d1g4",
+    "g7g6",
+    "g4f3",
+    "g8f6",
+    "g1e2",
+    "e8g8",
+    "d2d3",
+    "c6d4",
+    "e2d4",
+    "e5d4",
+    "c3d5",
+    "f6d5",
+    "c4d5",
+    "c7c6",
+    "d5b3"
+   ],
+   "fen": "r1bq1rk1/pp1p1p1p/2p3p1/2b5/3pP3/1B1P1Q2/PPP2PPP/R1B1K2R b KQ - 1 11",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9579,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Bc5 4.Qg4",
+    "branch": {
+     "ply": 7,
+     "line_move_san": "g6",
+     "line_move_uci": "g7g6",
+     "his_moves": [
+      {
+       "move_san": "Qf6",
+       "lines": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 14,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 19,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "f4",
+    "d6",
+    "Nf3",
+    "Bg4",
+    "Na4",
+    "Bb6",
+    "Nxb6",
+    "axb6",
+    "c3",
+    "O-O",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "f2f4",
+    "d7d6",
+    "g1f3",
+    "c8g4",
+    "c3a4",
+    "c5b6",
+    "a4b6",
+    "a7b6",
+    "c2c3",
+    "e8g8",
+    "e1g1"
+   ],
+   "fen": "r2q1rk1/1pp2ppp/1pnp1n2/4p3/2B1PPb1/2PP1N2/PP4PP/R1BQ1RK1 b - - 2 10",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 15,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 25,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "f4",
+    "d6",
+    "Nf3",
+    "Bg4",
+    "Na4",
+    "Nd4",
+    "Nxc5",
+    "dxc5",
+    "c3",
+    "Nxf3+",
+    "gxf3",
+    "Bh3",
+    "Rg1",
+    "g6",
+    "fxe5",
+    "Nh5",
+    "Bg5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "f2f4",
+    "d7d6",
+    "g1f3",
+    "c8g4",
+    "c3a4",
+    "c6d4",
+    "a4c5",
+    "d6c5",
+    "c2c3",
+    "d4f3",
+    "g2f3",
+    "g4h3",
+    "h1g1",
+    "g7g6",
+    "f4e5",
+    "f6h5",
+    "c1g5"
+   ],
+   "fen": "r2qk2r/ppp2p1p/6p1/2p1P1Bn/2B1P3/2PP1P1b/PP5P/R2QK1R1 b Qkq - 2 13",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 16,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 9,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "d6",
+    "d3",
+    "Nf6",
+    "Nf3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "d7d6",
+    "d2d3",
+    "g8f6",
+    "g1f3"
+   ],
+   "fen": "r1bqkb1r/ppp2ppp/2np1n2/4p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R b KQkq - 2 5",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "d6",
+     "line_move_uci": "d7d6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 17,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 9,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "d6",
+    "f4"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "d7d6",
+    "f2f4"
+   ],
+   "fen": "r1bqkb1r/ppp2ppp/2np1n2/4p3/2B1PP2/2NP4/PPP3PP/R1BQK1NR b KQkq - 0 5",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 18,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bb4",
+    "Ne2",
+    "O-O",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8b4",
+    "g1e2",
+    "e8g8",
+    "e1g1"
+   ],
+   "fen": "r1bq1rk1/pppp1ppp/2n2n2/4p3/1bB1P3/2NP4/PPP1NPPP/R1BQ1RK1 b - - 4 6",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 19,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bb4",
+    "Ne2",
+    "d5",
+    "exd5",
+    "Nxd5",
+    "O-O",
+    "Nxc3",
+    "bxc3",
+    "Bd6",
+    "Ng3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8b4",
+    "g1e2",
+    "d7d5",
+    "e4d5",
+    "f6d5",
+    "e1g1",
+    "d5c3",
+    "b2c3",
+    "b4d6",
+    "e2g3"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/2nb4/4p3/2B5/2PP2N1/P1P2PPP/R1BQ1RK1 b kq - 2 9",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 20,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bb4",
+    "Ne2",
+    "d6",
+    "O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8b4",
+    "g1e2",
+    "d7d6",
+    "e1g1"
+   ],
+   "fen": "r1bqk2r/ppp2ppp/2np1n2/4p3/1bB1P3/2NP4/PPP1NPPP/R1BQ1RK1 b kq - 1 6",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 21,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bb4",
+    "Ne2",
+    "Bxc3+",
+    "Nxc3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8b4",
+    "g1e2",
+    "b4c3",
+    "e2c3"
+   ],
+   "fen": "r1bqk2r/pppp1ppp/2n2n2/4p3/2B1P3/2NP4/PPP2PPP/R1BQK2R b KQkq - 0 6",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 22,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Bb4",
+    "Nge2"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "f8b4",
+    "g1e2"
+   ],
+   "fen": "r1bqk1nr/pppp1ppp/2n5/4p3/1bB1P3/2N5/PPPPNPPP/R1BQK2R b KQkq - 5 4",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Bb4",
+     "line_move_uci": "f8b4",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 23,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 21,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "f4",
+    "d6",
+    "Nf3",
+    "O-O",
+    "f5",
+    "a6",
+    "Bg5",
+    "h6",
+    "Bh4",
+    "Nd4",
+    "Nxd4",
+    "Bxd4",
+    "Nd5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "f2f4",
+    "d7d6",
+    "g1f3",
+    "e8g8",
+    "f4f5",
+    "a7a6",
+    "c1g5",
+    "h7h6",
+    "g5h4",
+    "c6d4",
+    "f3d4",
+    "c5d4",
+    "c3d5"
+   ],
+   "fen": "r1bq1rk1/1pp2pp1/p2p1n1p/3NpP2/2BbP2B/3P4/PPP3PP/R2QK2R b KQ - 1 11",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 24,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 23,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "f4",
+    "d6",
+    "Nf3",
+    "O-O",
+    "f5",
+    "a6",
+    "Bg5",
+    "h6",
+    "Bh4",
+    "b5",
+    "Bb3",
+    "Nd4",
+    "Nxd4",
+    "Bxd4",
+    "Nd5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "f2f4",
+    "d7d6",
+    "g1f3",
+    "e8g8",
+    "f4f5",
+    "a7a6",
+    "c1g5",
+    "h7h6",
+    "g5h4",
+    "b7b5",
+    "c4b3",
+    "c6d4",
+    "f3d4",
+    "c5d4",
+    "c3d5"
+   ],
+   "fen": "r1bq1rk1/2p2pp1/p2p1n1p/1p1NpP2/3bP2B/1B1P4/PPP3PP/R2QK2R b KQ - 1 12",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 25,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nc3",
+    "Nc6",
+    "Bc4",
+    "Nf6",
+    "d3",
+    "Bc5",
+    "f4",
+    "exf4",
+    "Bxf4",
+    "O-O",
+    "Qd2",
+    "d6",
+    "O-O-O"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "b1c3",
+    "b8c6",
+    "f1c4",
+    "g8f6",
+    "d2d3",
+    "f8c5",
+    "f2f4",
+    "e5f4",
+    "c1f4",
+    "e8g8",
+    "d1d2",
+    "d7d6",
+    "e1c1"
+   ],
+   "fen": "r1bq1rk1/ppp2ppp/2np1n2/2b5/2B1PB2/2NP4/PPPQ2PP/2KR2NR b - - 1 8",
+   "name": "Vienna Game: Max Lange Defense",
+   "name_ar": "افتتاح فيينا: دفاع ماكس لانغه",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 9577,
+    "his_line_name": "Vienna Game: Max Lange Defense",
+    "his_family": "Vienna Game",
+    "his_eco": "C25",
+    "his_line_moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+    "branch": {
+     "ply": 5,
+     "line_move_san": "Nf6",
+     "line_move_uci": "g8f6",
+     "his_moves": [
+      {
+       "move_san": "Bc5",
+       "lines": 7
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

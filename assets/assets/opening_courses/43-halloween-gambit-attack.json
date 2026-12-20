@@ -1,0 +1,469 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 43,
+  "course_slug": "halloween-gambit-attack-c37917",
+  "course_id": "a654d44d-b6cb-4a3c-a0d0-0f0d4b0587cd",
+  "course_url": "https://www.chessigma.com/openings/halloween-gambit-attack-c37917",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "halloween-gambit-attack-c37917",
+  "order": 43,
+  "name": "Halloween Gambit",
+  "name_ar": "غامبيت هالوين",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "C47"
+  ],
+  "step_count": 5,
+  "line_step_count": 5,
+  "section_count": 1
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Four Knights Game",
+   "title_ar": "لعبة الفرسان الأربعة",
+   "step_from": 1,
+   "step_to": 5,
+   "step_count": 5
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 7,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Nxe5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f3e5"
+   ],
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/4N3/4P3/2N5/PPPP1PPP/R1BQKB1R b KQkq - 0 4",
+   "name": "Four Knights Game",
+   "name_ar": "لعبة الفرسان الأربعة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 548,
+    "his_line_name": "Four Knights Game",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nxe5",
+     "line_move_uci": "f3e5",
+     "his_moves": [
+      {
+       "move_san": "Bb5",
+       "lines": 141
+      },
+      {
+       "move_san": "d4",
+       "lines": 117
+      },
+      {
+       "move_san": "g3",
+       "lines": 30
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 11
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 11,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Nxe5",
+    "Nxe5",
+    "d4",
+    "Nc6",
+    "d5"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f3e5",
+    "c6e5",
+    "d2d4",
+    "e5c6",
+    "d4d5"
+   ],
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/3P4/4P3/2N5/PPP2PPP/R1BQKB1R b KQkq - 0 6",
+   "name": "Four Knights Game",
+   "name_ar": "لعبة الفرسان الأربعة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 548,
+    "his_line_name": "Four Knights Game",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nxe5",
+     "line_move_uci": "f3e5",
+     "his_moves": [
+      {
+       "move_san": "Bb5",
+       "lines": 141
+      },
+      {
+       "move_san": "d4",
+       "lines": 117
+      },
+      {
+       "move_san": "g3",
+       "lines": 30
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 11
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 17,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Nxe5",
+    "Nxe5",
+    "d4",
+    "Nc6",
+    "d5",
+    "Ne5",
+    "f4",
+    "Ng6",
+    "e5",
+    "Ng8",
+    "d6"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f3e5",
+    "c6e5",
+    "d2d4",
+    "e5c6",
+    "d4d5",
+    "c6e5",
+    "f2f4",
+    "e5g6",
+    "e4e5",
+    "f6g8",
+    "d5d6"
+   ],
+   "fen": "r1bqkbnr/pppp1ppp/3P2n1/4P3/5P2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 9",
+   "name": "Four Knights Game",
+   "name_ar": "لعبة الفرسان الأربعة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 548,
+    "his_line_name": "Four Knights Game",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nxe5",
+     "line_move_uci": "f3e5",
+     "his_moves": [
+      {
+       "move_san": "Bb5",
+       "lines": 141
+      },
+      {
+       "move_san": "d4",
+       "lines": 117
+      },
+      {
+       "move_san": "g3",
+       "lines": 30
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 11
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 27,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Nxe5",
+    "Nxe5",
+    "d4",
+    "Nc6",
+    "d5",
+    "Ne5",
+    "f4",
+    "Ng6",
+    "e5",
+    "Ng8",
+    "d6",
+    "cxd6",
+    "exd6",
+    "Qe7+",
+    "dxe7",
+    "f6",
+    "Nd5",
+    "Nxf4",
+    "Qe2",
+    "Nh5",
+    "g3"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f3e5",
+    "c6e5",
+    "d2d4",
+    "e5c6",
+    "d4d5",
+    "c6e5",
+    "f2f4",
+    "e5g6",
+    "e4e5",
+    "f6g8",
+    "d5d6",
+    "c7d6",
+    "e5d6",
+    "d8e7",
+    "d6e7",
+    "f7f6",
+    "c3d5",
+    "g6f4",
+    "d1e2",
+    "f4h5",
+    "g2g3"
+   ],
+   "fen": "r1b1kbnr/pp1pP1pp/5p2/3N3n/8/6P1/PPP1Q2P/R1B1KB1R b KQkq - 0 14",
+   "name": "Four Knights Game",
+   "name_ar": "لعبة الفرسان الأربعة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 548,
+    "his_line_name": "Four Knights Game",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nxe5",
+     "line_move_uci": "f3e5",
+     "his_moves": [
+      {
+       "move_san": "Bb5",
+       "lines": 141
+      },
+      {
+       "move_san": "d4",
+       "lines": 117
+      },
+      {
+       "move_san": "g3",
+       "lines": 30
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 11
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 37,
+   "moves_san": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Nc3",
+    "Nf6",
+    "Nxe5",
+    "Nxe5",
+    "d4",
+    "Nc6",
+    "d5",
+    "Ne5",
+    "f4",
+    "Ng6",
+    "e5",
+    "Ng8",
+    "d6",
+    "cxd6",
+    "exd6",
+    "Qe7+",
+    "dxe7",
+    "f6",
+    "Nd5",
+    "Nxf4",
+    "Qe2",
+    "Nh5",
+    "g3",
+    "Nxg3",
+    "exf8=Q+",
+    "Kxf8",
+    "Qe7+",
+    "Nxe7",
+    "Nxe7",
+    "Kxe7",
+    "Rg1",
+    "Nxf1",
+    "Rxf1"
+   ],
+   "moves_uci": [
+    "e2e4",
+    "e7e5",
+    "g1f3",
+    "b8c6",
+    "b1c3",
+    "g8f6",
+    "f3e5",
+    "c6e5",
+    "d2d4",
+    "e5c6",
+    "d4d5",
+    "c6e5",
+    "f2f4",
+    "e5g6",
+    "e4e5",
+    "f6g8",
+    "d5d6",
+    "c7d6",
+    "e5d6",
+    "d8e7",
+    "d6e7",
+    "f7f6",
+    "c3d5",
+    "g6f4",
+    "d1e2",
+    "f4h5",
+    "g2g3",
+    "h5g3",
+    "e7f8q",
+    "e8f8",
+    "e2e7",
+    "g8e7",
+    "d5e7",
+    "f8e7",
+    "h1g1",
+    "g3f1",
+    "g1f1"
+   ],
+   "fen": "r1b4r/pp1pk1pp/5p2/8/8/8/PPP4P/R1B1KR2 b Q - 0 19",
+   "name": "Four Knights Game",
+   "name_ar": "لعبة الفرسان الأربعة",
+   "name_source": "his_book",
+   "naming": {
+    "type": "branch_off_his_line",
+    "his_line_id": 548,
+    "his_line_name": "Four Knights Game",
+    "his_family": "Four Knights Game",
+    "his_eco": "C47",
+    "his_line_moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6",
+    "branch": {
+     "ply": 6,
+     "line_move_san": "Nxe5",
+     "line_move_uci": "f3e5",
+     "his_moves": [
+      {
+       "move_san": "Bb5",
+       "lines": 141
+      },
+      {
+       "move_san": "d4",
+       "lines": 117
+      },
+      {
+       "move_san": "g3",
+       "lines": 30
+      },
+      {
+       "move_san": "Bc4",
+       "lines": 11
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

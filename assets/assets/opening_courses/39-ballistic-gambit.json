@@ -1,0 +1,421 @@
+{
+ "format": "chesskish.course/1",
+ "generated": "2026-12-14",
+ "source": {
+  "catalogue": "chessigma.com/openings",
+  "catalogue_read_on": "2026-12-13",
+  "course_order": 39,
+  "course_slug": "ballistic-gambit-1bcaf6",
+  "course_id": "cab36c62-6633-48d8-b7f8-755a217c9752",
+  "course_url": "https://www.chessigma.com/openings/ballistic-gambit-1bcaf6",
+  "community_course": true,
+  "coverage_file": "chesskish-coverage-all.json"
+ },
+ "opening": {
+  "id": "ballistic-gambit-1bcaf6",
+  "order": 39,
+  "name": "Tennison Gambit",
+  "name_ar": "غامبيت تينيسون",
+  "side": "white",
+  "side_ar": "الأبيض",
+  "eco_catalogue": null,
+  "eco_his_book": [
+   "A06"
+  ],
+  "step_count": 5,
+  "line_step_count": 5,
+  "section_count": 3
+ },
+ "sections": [
+  {
+   "index": 0,
+   "title": "Réti Opening",
+   "title_ar": "افتتاح ريتي",
+   "step_from": 1,
+   "step_to": 1,
+   "step_count": 1
+  },
+  {
+   "index": 1,
+   "title": "Tennison Gambit",
+   "title_ar": "غامبيت تينيسون",
+   "step_from": 2,
+   "step_to": 2,
+   "step_count": 1
+  },
+  {
+   "index": 2,
+   "title": "Réti Opening",
+   "title_ar": "افتتاح ريتي",
+   "step_from": 3,
+   "step_to": 5,
+   "step_count": 3
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 0,
+   "plies": 15,
+   "moves_san": [
+    "Nf3",
+    "d5",
+    "e4",
+    "dxe4",
+    "Ng5",
+    "Nf6",
+    "d3",
+    "exd3",
+    "Bxd3",
+    "h6",
+    "Nxf7",
+    "Kxf7",
+    "Bg6+",
+    "Kxg6",
+    "Qxd8"
+   ],
+   "moves_uci": [
+    "g1f3",
+    "d7d5",
+    "e2e4",
+    "d5e4",
+    "f3g5",
+    "g8f6",
+    "d2d3",
+    "e4d3",
+    "f1d3",
+    "h7h6",
+    "g5f7",
+    "e8f7",
+    "d3g6",
+    "f7g6",
+    "d1d8"
+   ],
+   "fen": "rnbQ1b1r/ppp1p1p1/5nkp/8/8/8/PPP2PPP/RNB1K2R b KQ - 0 8",
+   "name": "Réti Opening",
+   "name_ar": "افتتاح ريتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 2697,
+    "his_line_name": "Réti Opening",
+    "his_family": "Réti Opening",
+    "his_eco": "A06",
+    "his_line_moves": "1.Nf3 d5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "e4",
+     "line_move_uci": "e2e4",
+     "his_moves": [
+      {
+       "move_san": "g3",
+       "lines": 680
+      },
+      {
+       "move_san": "c4",
+       "lines": 114
+      },
+      {
+       "move_san": "b3",
+       "lines": 76
+      },
+      {
+       "move_san": "e3",
+       "lines": 30
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 2,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 1,
+   "plies": 3,
+   "moves_san": [
+    "Nf3",
+    "e5",
+    "Nxe5"
+   ],
+   "moves_uci": [
+    "g1f3",
+    "e7e5",
+    "f3e5"
+   ],
+   "fen": "rnbqkbnr/pppp1ppp/8/4N3/8/8/PPPPPPPP/RNBQKB1R b KQkq - 0 2",
+   "name": "Tennison Gambit",
+   "name_ar": "غامبيت تينيسون",
+   "name_source": "opening_root",
+   "naming": {
+    "type": "new",
+    "his_line_id": null,
+    "his_line_name": null,
+    "his_family": null,
+    "his_eco": null,
+    "his_line_moves": null,
+    "branch": {
+     "ply": 2,
+     "line_move_san": "Nxe5",
+     "line_move_uci": "f3e5",
+     "his_moves": [
+      {
+       "move_san": "e4",
+       "lines": 1
+      },
+      {
+       "move_san": "Nc3",
+       "lines": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 3,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 17,
+   "moves_san": [
+    "Nf3",
+    "d5",
+    "e4",
+    "dxe4",
+    "Ng5",
+    "Nf6",
+    "d3",
+    "exd3",
+    "Bxd3",
+    "h6",
+    "Nxf7",
+    "Kxf7",
+    "Bg6+",
+    "Kxg6",
+    "Qxd8",
+    "Nc6",
+    "Qd1"
+   ],
+   "moves_uci": [
+    "g1f3",
+    "d7d5",
+    "e2e4",
+    "d5e4",
+    "f3g5",
+    "g8f6",
+    "d2d3",
+    "e4d3",
+    "f1d3",
+    "h7h6",
+    "g5f7",
+    "e8f7",
+    "d3g6",
+    "f7g6",
+    "d1d8",
+    "b8c6",
+    "d8d1"
+   ],
+   "fen": "r1b2b1r/ppp1p1p1/2n2nkp/8/8/8/PPP2PPP/RNBQK2R b KQ - 2 9",
+   "name": "Réti Opening",
+   "name_ar": "افتتاح ريتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 2697,
+    "his_line_name": "Réti Opening",
+    "his_family": "Réti Opening",
+    "his_eco": "A06",
+    "his_line_moves": "1.Nf3 d5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "e4",
+     "line_move_uci": "e2e4",
+     "his_moves": [
+      {
+       "move_san": "g3",
+       "lines": 680
+      },
+      {
+       "move_san": "c4",
+       "lines": 114
+      },
+      {
+       "move_san": "b3",
+       "lines": 76
+      },
+      {
+       "move_san": "e3",
+       "lines": 30
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 4,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 19,
+   "moves_san": [
+    "Nf3",
+    "d5",
+    "e4",
+    "dxe4",
+    "Ng5",
+    "Nf6",
+    "d3",
+    "exd3",
+    "Bxd3",
+    "h6",
+    "Nxf7",
+    "Kxf7",
+    "Bg6+",
+    "Kxg6",
+    "Qxd8",
+    "Nc6",
+    "Qd1",
+    "Bf5",
+    "O-O"
+   ],
+   "moves_uci": [
+    "g1f3",
+    "d7d5",
+    "e2e4",
+    "d5e4",
+    "f3g5",
+    "g8f6",
+    "d2d3",
+    "e4d3",
+    "f1d3",
+    "h7h6",
+    "g5f7",
+    "e8f7",
+    "d3g6",
+    "f7g6",
+    "d1d8",
+    "b8c6",
+    "d8d1",
+    "c8f5",
+    "e1g1"
+   ],
+   "fen": "r4b1r/ppp1p1p1/2n2nkp/5b2/8/8/PPP2PPP/RNBQ1RK1 b - - 4 10",
+   "name": "Réti Opening",
+   "name_ar": "افتتاح ريتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 2697,
+    "his_line_name": "Réti Opening",
+    "his_family": "Réti Opening",
+    "his_eco": "A06",
+    "his_line_moves": "1.Nf3 d5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "e4",
+     "line_move_uci": "e2e4",
+     "his_moves": [
+      {
+       "move_san": "g3",
+       "lines": 680
+      },
+      {
+       "move_san": "c4",
+       "lines": 114
+      },
+      {
+       "move_san": "b3",
+       "lines": 76
+      },
+      {
+       "move_san": "e3",
+       "lines": 30
+      }
+     ]
+    }
+   }
+  },
+  {
+   "step": 5,
+   "kind": "line",
+   "kind_label": "خط",
+   "section": 2,
+   "plies": 17,
+   "moves_san": [
+    "Nf3",
+    "d5",
+    "e4",
+    "dxe4",
+    "Ng5",
+    "Nf6",
+    "d3",
+    "exd3",
+    "Bxd3",
+    "h6",
+    "Nxf7",
+    "Kxf7",
+    "Bg6+",
+    "Kxg6",
+    "Qxd8",
+    "e5",
+    "Qd3+"
+   ],
+   "moves_uci": [
+    "g1f3",
+    "d7d5",
+    "e2e4",
+    "d5e4",
+    "f3g5",
+    "g8f6",
+    "d2d3",
+    "e4d3",
+    "f1d3",
+    "h7h6",
+    "g5f7",
+    "e8f7",
+    "d3g6",
+    "f7g6",
+    "d1d8",
+    "e7e5",
+    "d8d3"
+   ],
+   "fen": "rnb2b1r/ppp3p1/5nkp/4p3/8/3Q4/PPP2PPP/RNB1K2R b KQ - 1 9",
+   "name": "Réti Opening",
+   "name_ar": "افتتاح ريتي",
+   "name_source": "his_book",
+   "naming": {
+    "type": "new",
+    "his_line_id": 2697,
+    "his_line_name": "Réti Opening",
+    "his_family": "Réti Opening",
+    "his_eco": "A06",
+    "his_line_moves": "1.Nf3 d5",
+    "branch": {
+     "ply": 2,
+     "line_move_san": "e4",
+     "line_move_uci": "e2e4",
+     "his_moves": [
+      {
+       "move_san": "g3",
+       "lines": 680
+      },
+      {
+       "move_san": "c4",
+       "lines": 114
+      },
+      {
+       "move_san": "b3",
+       "lines": 76
+      },
+      {
+       "move_san": "e3",
+       "lines": 30
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

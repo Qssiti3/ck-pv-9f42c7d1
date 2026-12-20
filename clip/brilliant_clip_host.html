@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>chessKish Brilliant clip host</title>
+<style>
+  html, body { margin: 0; background: #fff; }
+  canvas { display: block; width: 1px; height: 1px; opacity: 0; }
+</style>
+</head>
+<body>
+<!--
+  chessKish Brilliant clip host (web only, production).
+
+  Loaded in a hidden same-origin iframe by brilliant_clip_export_web.dart. It
+  owns the canvas, the WebCodecs encoder and the MP4 muxer. No network calls, no
+  test hooks, no fixture data: the record arrives in the message.
+
+  Protocol (same origin only, every request carries an id):
+    in : {type:'chesskish-brilliant-clip',        id, record}
+    out: {type:'chesskish-brilliant-clip-done',   id, blobUrl, mime, bytes, duration, codec, positions, audio}
+         {type:'chesskish-brilliant-clip-error',  id, code, message}
+    in : {type:'chesskish-brilliant-clip-caps',   id}
+    out: {type:'chesskish-brilliant-clip-caps',   id, webcodecs, h264, codec}
+    in : {type:'chesskish-brilliant-clip-revoke', id, blobUrl}
+    out: {type:'chesskish-brilliant-clip-revoked', id}
+
+  record = {
+    game:      {white, black, event, date, result},
+    brilliant: {ply, san, uci},
+    frames:    [ArrayBuffer, ...],   // positions after plies B-2 .. B+2, PNG
+    crop:      {x, y, w, h},         // base window inside the frames, in frame px
+    beat:      {name, avatar},       // avatar: base64 PNG, or null
+    audio:     {data, mime, name},   // the user's own track, base64, or absent
+    timing:    {beat, holds}         // optional override
+  }
+-->
+<canvas id="cv" width="1080" height="1080"></canvas>
+<script type="module">
+import { buildClip, clipCapabilities, clipAudioCapabilities } from './brilliant_clip_build.js';
+
+const cv = document.getElementById('cv');
+const ORIGIN = window.location.origin;
+const inFrame = window.parent && window.parent !== window;
+
+function reply(msg) {
+  if (inFrame) window.parent.postMessage(msg, ORIGIN);
+}
+
+function message(err) {
+  if (err && err.name === 'ClipUnsupported') return { code: err.reason, message: err.message };
+  return { code: 'encode', message: String((err && err.message) || err) };
+}
+
+window.addEventListener('message', async (ev) => {
+  // Origin says which site, source says which window, id says which request.
+  if (ev.origin !== ORIGIN) return;
+  if (inFrame && ev.source !== window.parent) return;
+  const d = ev.data || {};
+  if (typeof d.type !== 'string' || !d.type.startsWith('chesskish-brilliant-clip')) return;
+  const id = d.id;
+
+  try {
+    if (d.type === 'chesskish-brilliant-clip-caps') {
+      const caps = await clipCapabilities();
+      const audio = await clipAudioCapabilities();
+      reply({ type: 'chesskish-brilliant-clip-caps', id, ...caps, audio });
+      return;
+    }
+    if (d.type === 'chesskish-brilliant-clip-revoke') {
+      if (typeof d.blobUrl === 'string' && d.blobUrl.startsWith('blob:')) URL.revokeObjectURL(d.blobUrl);
+      reply({ type: 'chesskish-brilliant-clip-revoked', id });
+      return;
+    }
+    if (d.type === 'chesskish-brilliant-clip') {
+      const record = typeof d.record === 'string' ? JSON.parse(d.record) : d.record;
+      const res = await buildClip(record, cv);
+      const blobUrl = URL.createObjectURL(res.blob);
+      reply({
+        type: 'chesskish-brilliant-clip-done', id, blobUrl,
+        mime: res.mime, bytes: res.bytes, duration: res.duration,
+        codec: res.codec, positions: res.positions, audio: res.audio,
+      });
+    }
+  } catch (err) {
+    reply({ type: 'chesskish-brilliant-clip-error', id, ...message(err) });
+  }
+});
+</script>
+</body>
+</html>
