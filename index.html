@@ -14,7 +14,7 @@
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
   -->
-  <base href="/ck-pv-9f42c7d1/">
+  <base href="/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
@@ -701,7 +701,7 @@
         by a navigation — which is what "the page reloads by itself" looks like.
 
     ⚠️ The `http:`/`https:` test is not redundant with the `error` handler, and
-    removing it reintroduces a real bug. This document has `<base href="/ck-pv-9f42c7d1/">`, so
+    removing it reintroduces a real bug. This document has `<base href="/">`, so
     under `file://` every relative URL resolves against the *drive root*: a local
     open of `…/build/web/index.html` would try to fetch `file:///C:/?open=1` and
     — on the browsers that answer a missing local file with success — navigate
@@ -817,7 +817,7 @@
       var forward = function () {
         // Keep the deep-link path and its query: the SPA rewrites boot this
         // shell at /puzzles, /more/games, ... too, and a bare '?open=1'
-        // resolves against <base href="/ck-pv-9f42c7d1/">, dropping the path and args
+        // resolves against <base href="/">, dropping the path and args
         // like ?username= before the app ever sees them.
         window.location.replace(
           window.location.pathname +

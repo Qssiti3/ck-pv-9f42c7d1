@@ -1,2 +1,27 @@
+# chessKish — https://www.chesskish.com
+#
+# This file must exist as a real file in the deployed output. Before it did, the
+# catch-all rewrite in vercel.json answered /robots.txt with the app shell: a
+# 200 whose Content-Type was text/html, so crawlers treated the site as having
+# no robots.txt at all. Vercel resolves real files before it applies rewrites
+# (verified: /favicon.png is served as image/png), so simply shipping the file
+# is enough.
+#
+# Note: JavaScript and CSS are deliberately NOT disallowed. The application is
+# a canvas app, so anything that stops a crawler from fetching the bundle also
+# stops it from rendering the page.
+
 User-agent: *
-Disallow: /
+Allow: /
+
+# Serverless config endpoints return JSON, never pages.
+Disallow: /api/
+
+# The OAuth round trip lands back on / with a single-use code in the query
+# string. Those URLs are dead the moment they are used, so they must never be
+# indexed or shared.
+Disallow: /*?code=
+Disallow: /*?error=
+Disallow: /*?state=
+
+Sitemap: https://www.chesskish.com/sitemap.xml
